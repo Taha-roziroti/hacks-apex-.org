@@ -16,7 +16,7 @@ slug: "/"
 
 Windows 10 or 11, 64-bit. HVCI, Core Isolation, TPM, and Secure Boot must be **ON**.
 
-[Cloud DMA requirements write-up](/apex-legends-cloud-dma/) is required for full functionality on supported builds.
+[Cloud DMA requirements write-up](/apex-legends-cloud-dma/) is required for full functionality on compatible builds.
 
 <img src="/images/showcase/apex-esp-outdoor-knocked-highlight.webp" alt="Apex Legends outdoor map with an enemy highlighted in green and a knocked player outlined in blue." width="1024" height="576" loading="lazy" decoding="async" />
 
@@ -27,7 +27,4 @@ Windows 10 or 11, 64-bit. HVCI, Core Isolation, TPM, and Secure Boot must be **O
 - [HWID utility write-up](/apex-legends-hwid-spoofer/)
 - [Skin Changer cosmetic page](/apex-legends-skin-changer/)
 - [Game Accounts listing](/apex-legends-game-accounts/)
-
-## Support
-
-We provide **24/7 support** on the product listing. For a second layout of the same specs, see the [software review write-up](/apex-legends-cheats-review/).
+- [Software review write-up](/apex-legends-cheats-review/) (second layout of the same specs)

@@ -1,9 +1,12 @@
 ---
-import MarkdownSeoPage from '../../../components/content/MarkdownSeoPage.astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import ForumThreadDetail from '../../../components/forum/ForumThreadDetail.astro';
 import { FORUM_THREAD_SLUGS } from '../../../data/forumThreads';
 import { getForumPost } from '../../../data/forum';
 import { getPageSeoEntry } from '../../../config/pageSeo';
-import { discussionForumPostingSchema } from '../../../utils/schema';
+import { discussionForumPostingSchema, breadcrumbSchema, webPageSchema } from '../../../utils/schema';
+import { ogImageForPath } from '../../../data/site';
 
 export function getStaticPaths() {
   return FORUM_THREAD_SLUGS.map((slug) => ({ params: { slug } }));
@@ -13,27 +16,49 @@ const { slug } = Astro.params;
 const route = `/forum/${slug}/`;
 const seo = getPageSeoEntry(route);
 const post = slug ? getForumPost(slug) : undefined;
-const title = seo?.title ?? post?.title ?? 'Forum discussion';
-const description = seo?.description ?? post?.excerpt ?? '';
 
-const extraJsonLd = [
+if (!post) {
+  throw new Error(`Unknown forum thread: ${slug}`);
+}
+
+const title = seo?.title ?? post.title;
+const description = seo?.description ?? post.excerpt;
+
+const breadcrumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Apex forum', path: '/forum/' },
+  { name: post.title, path: route },
+];
+
+const jsonLd = [
+  webPageSchema({ name: title, description, url: route }),
+  breadcrumbSchema(breadcrumbs),
   discussionForumPostingSchema({
-    name: title,
-    text: description,
+    name: post.title,
+    text: [post.excerpt, ...post.body].join(' '),
     url: route,
-    author: post?.author ?? 'Community',
-    comments: post?.commentsCount ?? 0,
+    author: post.author,
+    comments: post.commentsCount,
   }),
 ];
 ---
 
-<MarkdownSeoPage
-  id={route}
-  breadcrumbs={[
-    { name: 'Home', path: '/' },
-    { name: 'Apex forum', path: '/forum/' },
-    { name: title, path: route },
-  ]}
-  useProductShell={false}
-  extraJsonLd={extraJsonLd}
-/>
+<BaseLayout
+  title={title}
+  description={description}
+  ogImage={ogImageForPath(route)}
+  ogType="article"
+  articlePublishedTime={post.postedAt}
+  jsonLd={jsonLd}
+>
+  <div class="py-10 md:py-14">
+    <div class="mx-auto max-w-6xl px-5">
+      <Breadcrumbs items={breadcrumbs} class="mb-8" />
+      <ForumThreadDetail post={post} />
+    </div>
+  </div>
+  <script>
+    import { initForumVotes } from '../../../scripts/forum-votes.ts';
+    initForumVotes();
+  </script>
+</BaseLayout>

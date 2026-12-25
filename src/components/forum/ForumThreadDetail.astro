@@ -1,0 +1,136 @@
+---
+import '../../styles/forum.css';
+import type { ForumPost } from '../../data/forum';
+import { forumPosts } from '../../data/forum';
+import { authorInitial, formatForumTimestamp } from '../../utils/forumDisplay';
+import { withTrailingSlash } from '../../utils/path';
+import ForumVote from './ForumVote.astro';
+import ForumComment from './ForumComment.astro';
+import Icon from '../icons/Icon.astro';
+
+interface Props {
+  post: ForumPost;
+}
+
+const { post } = Astro.props;
+const opInitial = authorInitial(post.author);
+const related = forumPosts.filter((p) => p.slug !== post.slug).slice(0, 3);
+const started = post.postedAt ? formatForumTimestamp(post.postedAt) : post.age;
+---
+
+<div class="forum-page">
+  <div class="forum-layout forum-layout--detail">
+    <div class="forum-main">
+      <article class="forum-detail-card" data-forum-vote data-post-slug={post.slug} data-upvotes={post.upvotes}>
+        <ForumVote slug={post.slug} upvotes={post.upvotes} detail />
+        <div class="forum-detail-content">
+          <div class="forum-post-meta">
+            <span class:list={['forum-community-avatar', `tone-${post.categoryTone}`]}>{opInitial}</span>
+            <span class="forum-community-name">{post.author}</span>
+            <span>·</span>
+            <span>{started}</span>
+            {post.flair ? <span class:list={['forum-flair', `tone-${post.categoryTone}`]}>{post.flair}</span> : null}
+          </div>
+          <h1>{post.title}</h1>
+          <div class="forum-detail-copy">
+            {post.body.map((para) => (
+              <p>{para}</p>
+            ))}
+          </div>
+          {post.sourcePath ? (
+            <p class="forum-source forum-source--detail">
+              Related on-site doc:{' '}
+              <a href={post.sourcePath}>{post.sourceTitle ?? 'Open product page'}</a>
+            </p>
+          ) : null}
+          <div class="forum-post-actions forum-post-actions--detail">
+            <span>
+              <Icon name="messageCircle" size={14} aria-hidden="true" />
+              {post.flair ?? post.category} archive · {post.commentsCount} replies
+            </span>
+            <span>
+              <Icon name="arrowUpRight" size={14} aria-hidden="true" />
+              Link only
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <section class="forum-comments" aria-label="Replies">
+        <div class="forum-comments__heading">
+          <h2>
+            Replies <span>({post.commentsCount})</span>
+          </h2>
+          <span>Sorted by age</span>
+        </div>
+        {post.comments.map((comment) => (
+          <ForumComment comment={comment} />
+        ))}
+      </section>
+
+      <p class="forum-static-note">
+        Static archive thread—votes are stored in your browser only. New posts are not wired to a backend on this site.
+      </p>
+    </div>
+
+    <aside class="forum-sidebar">
+      <div class="forum-side-card forum-about">
+        <div class="forum-side-card__banner" aria-hidden="true"></div>
+        <div class="forum-about__content">
+          <div class="forum-about__title">
+            <span class="forum-community-avatar tone-purple">r/</span>
+            <h2>{post.category}</h2>
+          </div>
+          <p>
+            Keep posts on-topic for this lane. Cite EA pages or our listing when you argue specs—guesswork belongs in DMs, not here.
+          </p>
+          <div class="forum-stats">
+            <span>
+              <i aria-hidden="true"></i> <b>{post.commentsCount}</b> replies
+            </span>
+            <span>
+              <i aria-hidden="true"></i> thread open
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="forum-side-card">
+        <h3 class="forum-side-heading">Other lanes</h3>
+        <ul class="forum-community-list">
+          {
+            related.map((item) => (
+              <li>
+                <div class="forum-related-row">
+                  <span
+                    class:list={['forum-community-avatar', `tone-${item.categoryTone}`]}
+                    aria-hidden="true"
+                  >
+                    {authorInitial(item.author)}
+                  </span>
+                  <span>
+                    <a href={withTrailingSlash(`/forum/${item.slug}`)}>
+                      From {post.flair ?? post.category} — open {item.flair ?? item.category} lane
+                    </a>
+                    <small>{item.lastReplyLabel ?? item.age}</small>
+                  </span>
+                </div>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+
+      <div class="forum-side-card">
+        <h3 class="forum-side-heading">Lane rules</h3>
+        <ol class="forum-rules">
+          <li>No “undetected forever” claims without a dated source.</li>
+          <li>Account appeals go through EA—we cannot pull case IDs.</li>
+          <li>Harassment and doxxing get removed on sight (when moderation is live).</li>
+        </ol>
+      </div>
+
+      <p class="forum-sidebar-foot">HacksApex forum · read-only snapshot</p>
+    </aside>
+  </div>
+</div>

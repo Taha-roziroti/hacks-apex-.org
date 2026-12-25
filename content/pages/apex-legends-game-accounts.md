@@ -1,6 +1,6 @@
 ---
 title: "Apex Legends Game Accounts | Product Details"
-description: "Our Apex account listings: what we publish about delivery, credentials format, and support windows—read before checkout."
+description: "Our Apex account listings: what we publish about delivery, credentials format, and handoff windows—read before checkout."
 slug: "/apex-legends-game-accounts/"
 ---
 
@@ -13,7 +13,7 @@ We sell **Game Accounts** as a separate SKU from software licenses. This page re
 - Platform (PC / Origin or EA app, per line item)
 - Rank band or level snapshot when the listing includes it
 - Delivery channel (encrypted email or Discord ticket—stated on checkout)
-- Support window for credential handoff
+- Handoff window for credential delivery
 
 ## Buyer checklist
 

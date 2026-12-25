@@ -20,7 +20,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   ),
   '/apex-legends-hwid-spoofer/': t(
     'Apex Legends HWID Spoofer: Product Details',
-    'Review our Apex HWID utility information, hardware cleaner, TPM 2.0 support, and compatibility categories.',
+    'Review our Apex HWID utility information, hardware cleaner, TPM 2.0 compatibility, and compatibility categories.',
   ),
   '/apex-legends-skin-changer/': t(
     'Apex Legends Skin Changer | Product Details',
@@ -28,7 +28,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   ),
   '/apex-legends-game-accounts/': t(
     'Apex Legends Game Accounts | Product Details',
-    'Our Apex account listings: delivery format, credentials handoff, and support windows—read before checkout.',
+    'Our Apex account listings: delivery format, credentials handoff, and handoff windows—read before checkout.',
   ),
   '/apex-legends-cheats-review/': t(
     'Apex Software Review | Features & Specs',
@@ -36,35 +36,35 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   ),
   '/blog/': t(
     'Apex Guides | Anti-Cheat & Setup',
-    'Short guides on Javelin, Cloud DMA, ESP and aim terminology, and account enforcement—tied to the software we sell.',
+    'Long-form guides on Javelin, EA enforcement, ESP and aim labels, Cloud DMA on one PC, and ban vocabulary—for buyers with real concerns.',
   ),
   '/blog/apex-legends-javelin-anticheat-explained/': t(
     'Apex Legends Javelin Anti-Cheat Explained',
-    "Learn about Apex Legends Javelin Anti-Cheat, EA's September 2026 announcement and the change to the PC anti-cheat system.",
+    'EA’s Sept 2026 Javelin migration on Apex PC—timeline, EAC context, compatibility tables, and what we refuse to guess.',
   ),
   '/blog/can-you-get-banned-for-apex-legends-cheats/': t(
     'Apex Legends Cheat Ban Risk: EA Rules',
-    "Read EA's Apex Legends rules on third-party cheats, account enforcement and official support resources.",
+    'EA can restrict accounts using third-party advantage tools—policy, reports, appeals, and why stealth marketing fails.',
   ),
   '/blog/what-is-apex-legends-aimbot/': t(
     'Advanced Aimbot | What We Mean by It',
-    'Aimbot is generic third-party talk; our SKU only promises the Advanced Aimbot toggle name on the Apex product page.',
+    'Searchers say aimbot; our SKU lists Advanced Aimbot by name. Labels, patch drift, pairing with No Recoil, and limits of public docs.',
   ),
   '/blog/apex-legends-esp-explained/': t(
     'ESP Labels on Our Apex Build',
-    'ESP is industry slang for extra on-screen info; we split it into player, weapon, health, distance, box, skeleton, and loot toggles.',
+    'ESP slang vs our toggle names—player, weapon, loot, boxes, skeletons, clutter, and policy limits in plain language.',
   ),
   '/blog/what-is-cloud-dma/': t(
     'What Is Cloud DMA? Hyper-V on One PC',
-    'Cloud DMA is our single-PC Hyper-V stack: installer flow, RAM and firmware requirements, and how GREENWARD fits the cart.',
+    'Cloud DMA here is single-PC Hyper-V with firmware gates, installer phases, and GREENWARD, Static Server, and AWS add-ons.',
   ),
   '/blog/apex-account-ban-vs-hwid-ban/': t(
     "Apex Account Ban vs HWID Ban: What's Different?",
-    'Understand the terminology behind Apex account bans and hardware identification bans, with links to official EA account support.',
+    'Account bans vs hardware ID vocabulary, our HWID field table, TPM notes, Javelin rows, and where EA decides appeals.',
   ),
   '/forum/': t(
     'Apex Forum | Setup & Enforcement',
-    'Community threads on Cloud DMA specs, Javelin news, HWID wording, and EA account appeals—cite sources, stay on topic.',
+    'Archived threads on Cloud DMA specs, Javelin sources, HWID tables, and EA appeals—with dated replies and blunt tone.',
   ),
   '/forum/apex-cheat-detection-reports/': t(
     'Anti-Cheat News & Sources | Forum',
@@ -83,8 +83,8 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     'Community thread for account-ban wording—EA handles appeals; we only sell software and document EA links.',
   ),
   '/about/': t(
-    'About HacksApex | Publisher Info',
-    'Who publishes HacksApex.org, what product information we list, and how to request corrections.',
+    'About HacksApex | PC Software & Guides',
+    'What HacksApex sells for Apex PC, how modules are used, Discord delivery, Cloud DMA add-ons, and honest enforcement context.',
   ),
   '/privacy/': t(
     'HacksApex Privacy Policy',

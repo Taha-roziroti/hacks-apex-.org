@@ -12,7 +12,6 @@
   .guide-page-shell h1 {
     font-size: 1.75rem;
   }
-  .support-page-shell,
   .contact-page-shell,
   .faq-page-shell,
   .home-page-shell,
@@ -49,12 +48,6 @@
   .money-page-shell--guide :where(h1) {
     font-size: 1.75rem;
   }
-  .support-section__inner {
-    padding-inline: 1rem;
-  }
-  .support-section__cards {
-    grid-template-columns: 1fr;
-  }
   .share-links {
     padding-inline: 1rem;
   }
@@ -72,7 +65,6 @@
   .guide-page-shell {
     padding-inline: 1.25rem;
   }
-  .support-page-shell .mx-auto,
   .contact-page-shell .mx-auto,
   .faq-page-shell .mx-auto,
   .blog-page-shell .mx-auto,
@@ -92,9 +84,6 @@
   }
   .forum-sidebar {
     order: -1;
-  }
-  .support-section__cards {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 

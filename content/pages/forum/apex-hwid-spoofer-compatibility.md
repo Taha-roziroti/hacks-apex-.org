@@ -4,8 +4,6 @@ description: "Discuss our HWID utility categories and anti-cheat buckets—compa
 slug: "/forum/apex-hwid-spoofer-compatibility/"
 ---
 
-# HWID labels
+# HWID labels lane
 
-Talk about the **compatibility table** on our [HWID compatibility table page](/apex-legends-hwid-spoofer/)—EAC vs Javelin rows, hardware ID fields, TPM 2.0. Quote the listing; don’t treat rumors as specs.
-
-<img src="/images/showcase/apex-fps-combat-tracers-indoor.webp" alt="First-person Apex Legends view with muzzle flash, flying shell casings and enemy markers down a corridor." width="1024" height="577" loading="lazy" decoding="async" />
+Use the thread for TPM firmware gripes, EAC vs Javelin row confusion, and symptom posts that separate account locks from same-PC failures.

@@ -7,7 +7,7 @@ import { ogImageForPath } from '../data/site';
 import { PLACEHOLDER_COPY } from '../data/placeholders';
 import { faqPageSchemaFromPairs, itemListSchema, webPageSchema } from '../utils/schema';
 import { faqItemsFromMarkdown } from '../utils/markdownFaq';
-import { HERO_SECTION_LCP_PRELOAD } from '../data/showcaseImages';
+import { HERO_SHOWCASE_SLIDES } from '../data/showcaseImages';
 
 const homeEntry = await loadContentPage('/');
 const home = homeEntry.data as { title: string; description: string; slug: string };
@@ -49,7 +49,7 @@ const jsonLd = [
     slot="head"
     rel="preload"
     as="image"
-    href={HERO_SECTION_LCP_PRELOAD}
+    href={HERO_SHOWCASE_SLIDES[0]!.src}
     type="image/webp"
     fetchpriority="high"
   />

@@ -1,12 +1,58 @@
 ---
-import MarkdownSeoPage from '../components/content/MarkdownSeoPage.astro';
+import '../styles/content-markdown.css';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { Button } from '@/components/starwind/button';
+import { loadContentPage } from '../utils/loadContentPage';
+import { render } from 'astro:content';
+import { injectAffiliateLinksInEntry } from '../utils/affiliateLinks';
+import { getPageSeoEntry } from '../config/pageSeo';
+import { breadcrumbSchema, webPageSchema } from '../utils/schema';
+import { ogImageForPath } from '../data/site';
+import { CHECKOUT_HUB_PATH } from '../config/checkout';
+import { ROUTES } from '../utils/path';
+
+const seo = getPageSeoEntry('/about/')!;
+const entry = await loadContentPage('/about/');
+const data = entry.data as { title: string; description: string; slug: string };
+const { Content } = await render(injectAffiliateLinksInEntry(entry, '/about/'));
+
+const breadcrumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'About', path: '/about/' },
+];
+
+const jsonLd = [
+  webPageSchema({ name: seo.title, description: seo.description, url: '/about/' }),
+  breadcrumbSchema(breadcrumbs),
+];
 ---
 
-<MarkdownSeoPage
-  id="/about/"
-  breadcrumbs={[
-    { name: 'Home', path: '/' },
-    { name: 'About', path: '/about/' },
-  ]}
-  useProductShell={false}
-/>
+<BaseLayout
+  title={seo.title}
+  description={seo.description}
+  ogImage={ogImageForPath('/about/')}
+  jsonLd={jsonLd}
+>
+  <article class="legal-page-shell content-markdown border-b border-border bg-muted/20 py-10 md:py-14">
+    <div class="mx-auto max-w-3xl px-5">
+      <Breadcrumbs items={breadcrumbs} class="mb-6 md:mb-8" />
+      <div class="content-markdown about-page-shell max-w-none" data-content-body>
+        <Content />
+      </div>
+      <div
+        class="not-prose mt-12 flex flex-col items-stretch gap-3 border-t border-border pt-8 sm:flex-row sm:flex-wrap sm:justify-center"
+      >
+        <Button as="a" href={CHECKOUT_HUB_PATH} variant="primary" size="lg" class="sm:min-w-[12rem]">
+          Buy now
+        </Button>
+        <Button as="a" href={ROUTES.review} variant="outline" size="lg" class="sm:min-w-[12rem]">
+          Compare modules
+        </Button>
+        <Button as="a" href={ROUTES.blog} variant="outline" size="sm" class="sm:w-auto w-full">
+          Read buyer guides
+        </Button>
+      </div>
+    </div>
+  </article>
+</BaseLayout>

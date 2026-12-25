@@ -9,7 +9,7 @@ export const PLACEHOLDER_COPY = {
   eyebrow: 'Apex Legends',
   subtitle: 'Cheats and add-ons for PC—read each product page, then open checkout.',
   feature: 'Apex Legends software overview',
-  cta: 'Open checkout',
+  cta: 'Buy now',
   productName: 'Apex Legends software',
   siteName: 'HacksApex',
 } as const;

@@ -1,0 +1,42 @@
+---
+import type { ForumPost } from '../../data/forum';
+import { authorInitial, formatForumTimestamp } from '../../utils/forumDisplay';
+import { withTrailingSlash } from '../../utils/path';
+import ForumVote from './ForumVote.astro';
+import Icon from '../icons/Icon.astro';
+
+interface Props {
+  post: ForumPost;
+}
+
+const { post } = Astro.props;
+const href = withTrailingSlash(`/forum/${post.slug}`);
+const initial = authorInitial(post.author);
+const stamp = post.postedAt ? formatForumTimestamp(post.postedAt) : post.age;
+---
+
+<article class="forum-post-card" data-forum-card data-forum-card-slug={post.slug} data-upvotes={post.upvotes}>
+  <ForumVote slug={post.slug} upvotes={post.upvotes} />
+  <div class="forum-post-card__body">
+    <div class="forum-post-meta">
+      <span class:list={['forum-community-avatar', `tone-${post.categoryTone}`]}>{initial}</span>
+      <span class="forum-community-name">{post.author}</span>
+      <span>·</span>
+      <span>{stamp}</span>
+      {post.flair ? <span class:list={['forum-flair', `tone-${post.categoryTone}`]}>{post.flair}</span> : null}
+    </div>
+    <a href={href} class="forum-post-title">{post.title}</a>
+    <p class="forum-post-excerpt">{post.excerpt}</p>
+    {post.lastReplyLabel ? <p class="forum-source">{post.lastReplyLabel}</p> : null}
+    <div class="forum-post-actions">
+      <a href={href}>
+        <Icon name="messageCircle" size={14} aria-hidden="true" />
+        {post.flair ?? post.category} thread · {post.commentsCount} replies
+      </a>
+      <span>
+        <Icon name="users" size={14} aria-hidden="true" />
+        {post.category}
+      </span>
+    </div>
+  </div>
+</article>

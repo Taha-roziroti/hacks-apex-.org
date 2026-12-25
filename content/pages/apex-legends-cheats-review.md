@@ -10,7 +10,7 @@ This page mirrors the [homepage feature list](/) in review form. We do not publi
 
 ## Modules
 
-ESP splits into player, weapon, health, distance, box, skeleton, and loot. **Advanced Aimbot** and **No Recoil** are separate toggles. Support is 24/7.
+ESP splits into player, weapon, health, distance, box, skeleton, and loot. **Advanced Aimbot** and **No Recoil** are separate toggles.
 
 ## PC requirements
 

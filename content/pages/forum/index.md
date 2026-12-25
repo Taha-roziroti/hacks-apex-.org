@@ -1,16 +1,11 @@
 ---
 title: "Apex Forum | Setup & Enforcement"
-description: "Community threads on Cloud DMA specs, Javelin news, HWID wording, and EA account appeals—cite sources, stay on topic."
+description: "Archived community threads on Javelin sources, Cloud DMA specs, HWID tables, and EA appeals—with blunt replies and real timestamps."
 slug: "/forum/"
 ---
 
-# Forum
+## About these lanes
 
-Threads match our product areas. Post sources when you talk about EA policy; name our listing when you talk about modules.
+Four long-running threads below. They are **read-only snapshots**: votes stick in your browser, not on a server. Dates and reply order are intentional so you can see when a topic was active.
 
-- [Anti-cheat & detection](/forum/apex-cheat-detection-reports/)
-- [Cloud DMA compatibility](/forum/apex-cloud-dma-compatibility/)
-- [HWID spoofer labels](/forum/apex-hwid-spoofer-compatibility/)
-- [Account / ban questions](/forum/apex-ban-appeal-questions/)
-
-Unverified claims about detection status are not product specs—keep that distinction clear.
+Pick a lane that matches your question—post sources for anti-cheat claims, quote our product pages for specs, and keep account appeals grounded in what EA actually publishes.

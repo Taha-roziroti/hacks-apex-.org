@@ -14,7 +14,6 @@ const dist = path.join(projectRoot, 'dist');
 const AUDIT_HTML_ROUTES = new Set([
   ...INDEXABLE_MONEY_ROUTES,
   '/about/',
-  '/support/',
   '/privacy/',
   '/terms/',
   '/faq/',
@@ -122,7 +121,7 @@ function auditPage(route, html, file) {
   const noindex = /noindex/i.test(html);
   const indexable =
     INDEXABLE_MONEY_ROUTES.includes(route) ||
-    ['/about/', '/support/', '/privacy/', '/terms/'].includes(route);
+    ['/about/', '/privacy/', '/terms/'].includes(route);
 
   const title = html.match(/<title>([^<]*)<\/title>/i)?.[1] ?? '';
   const desc = html.match(/name="description" content="([^"]*)"/i)?.[1] ?? '';

@@ -17,8 +17,8 @@
   border: none;
   background: color-mix(in oklab, var(--primary) 12%, var(--card));
   box-shadow:
-    0 0 0 1px color-mix(in oklab, var(--primary) 22%, transparent),
-    0 12px 40px color-mix(in oklab, var(--primary) 18%, transparent);
+    0 0 0 1px color-mix(in oklab, var(--primary) 14%, transparent),
+    0 6px 20px color-mix(in oklab, var(--primary) 8%, transparent);
 }
 
 .brand-glow-border::before {
@@ -36,7 +36,7 @@
     transparent 330deg 360deg
   );
   animation: brand-glow-spin 5s linear infinite;
-  opacity: 0.95;
+  opacity: 0.45;
 }
 
 .brand-glow-border::after {
@@ -66,10 +66,10 @@
   border-radius: var(--brand-glow-radius);
   padding: 1px;
   overflow: hidden;
-  background: color-mix(in oklab, var(--primary) 18%, transparent);
+  background: color-mix(in oklab, var(--primary) 10%, transparent);
   box-shadow:
-    0 0 28px color-mix(in oklab, var(--primary) 28%, transparent),
-    0 8px 32px color-mix(in oklab, #000 35%, transparent);
+    0 0 12px color-mix(in oklab, var(--primary) 12%, transparent),
+    0 6px 24px color-mix(in oklab, #000 28%, transparent);
 }
 
 .site-header__glow-shell::before {
@@ -86,6 +86,7 @@
     transparent 322deg 360deg
   );
   animation: brand-glow-spin 6s linear infinite;
+  opacity: 0.4;
 }
 
 .site-header__glow-shell > .site-header__bar {

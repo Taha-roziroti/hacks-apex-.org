@@ -8,7 +8,6 @@ export const SITE_URL = CANONICAL_URL;
 
 export const SITE_NAME = PLACEHOLDER_COPY.siteName;
 export const SITE_BRAND = SITE_NAME;
-export const SUPPORT_EMAIL = `support@${SITE_HOST}`;
 
 export const PRODUCT_BASE = SITE_ROUTES.home;
 export const TITLE_PREFIX = PLACEHOLDER_COPY.title;

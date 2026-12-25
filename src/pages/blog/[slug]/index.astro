@@ -4,6 +4,7 @@ import MarkdownSeoPage from '../../../components/content/MarkdownSeoPage.astro';
 import { guideArticleSchema } from '../../../utils/schema';
 import { getPageSeoEntry } from '../../../config/pageSeo';
 import { blogPosts } from '../../../data/blog/posts';
+import { blogPostDateIso } from '../../../data/blog';
 
 export async function getStaticPaths() {
   const pages = await getCollection('pages');
@@ -25,7 +26,7 @@ const seo = getPageSeoEntry(route);
 const meta = blogPosts.find((p) => p.slug === slug);
 const title = seo?.title ?? meta?.title ?? 'Apex Legends guide';
 const description = seo?.description ?? meta?.desc ?? '';
-const datePublished = meta?.date ?? '2026-10-01';
+const datePublished = meta ? blogPostDateIso(meta.date) : '2026-10-01T12:00:00.000Z';
 
 const extraJsonLd = [
   guideArticleSchema({

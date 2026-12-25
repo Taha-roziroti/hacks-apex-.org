@@ -17,7 +17,6 @@ const ROUTES = new Set([
   '/guides/system-requirements/',
   '/guides/cloud-dma-setup/',
   '/about/',
-  '/support/',
   '/privacy/',
   '/terms/',
   '/faq/',

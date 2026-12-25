@@ -38,30 +38,40 @@ const slide = (still: (typeof PRODUCT_STILLS)[keyof typeof PRODUCT_STILLS], capt
     height: still.height,
   }) as const;
 
-/** Legends roster LCP + three product demo slides (each still used once site-wide). */
+/** Homepage hero gallery (6 slides, autoplay + fade). */
 export const HERO_SHOWCASE_SLIDES = [
   {
     src: '/images/hero/apex-legends-heroes.webp',
     alt: 'Apex Legends heroes lineup with official game logo',
     caption: 'Apex Legends PC roster',
-    captionDesc: 'Official Legends promotional artwork used on the HacksApex homepage hero.',
+    captionDesc: 'Official Legends promotional artwork on the HacksApex homepage.',
     width: 1024,
     height: 576,
   },
   slide(
-    PRODUCT_STILLS.espBoxesVending,
-    'ESP box example',
-    'Player boxes and skeleton lines beside vending machines.',
+    PRODUCT_STILLS.fpsCombatTracers,
+    'Combat overlay example',
+    'Indoor firefight with tracers and enemy markers.',
   ),
   slide(
-    PRODUCT_STILLS.espIndoorAimLine,
-    'Corridor overlay example',
-    'Distance tags and aim lines down an indoor hall.',
+    PRODUCT_STILLS.aimbotFovSnap,
+    'Aimbot FOV example',
+    'FOV ring, snap lines, and labeled enemy boxes.',
   ),
   slide(
-    PRODUCT_STILLS.espSilhouettesIndoor,
-    'Wall silhouette example',
-    'Player silhouettes shown through interior geometry.',
+    PRODUCT_STILLS.espGlowTracers,
+    'ESP glow example',
+    'Glowing enemy highlight with tracer lines on a rooftop.',
+  ),
+  slide(
+    PRODUCT_STILLS.cloudDmaDashboard,
+    'Cloud DMA dashboard',
+    'Hyper-V, TPM, and Secure Boot status in the Cloud DMA panel.',
+  ),
+  slide(
+    PRODUCT_STILLS.gameplayIndoorSquad,
+    'Squad combat scene',
+    'Indoor Apex firefight with teammates and match HUD.',
   ),
 ] as const;
 
@@ -69,4 +79,5 @@ export const PRIMARY_SHOWCASE_IMAGE = SHOWCASE_SHOTS[0]!.src;
 
 export const HERO_BRAND_IMAGE = GAMEPLAY_IMAGES.brandMark;
 
+/** Responsive preload for LCP (first hero slide). */
 export const HERO_SECTION_LCP_PRELOAD = '/images/hero/apex-legends-heroes-1920.webp';

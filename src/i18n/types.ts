@@ -202,20 +202,6 @@ export interface Translations {
     title: string;
     items: { num: string; title: string; desc: string }[];
   };
-  support: {
-    eyebrow: string;
-    title: string;
-    subtitle: string;
-    channels: {
-      icon: string;
-      title: string;
-      desc: string;
-      linkLabel: string;
-      href: string;
-    }[];
-    ticketTitle: string;
-    ticketItems: { title: string; desc: string }[];
-  };
   faq: {
     eyebrow: string;
     title: string;
@@ -226,7 +212,6 @@ export interface Translations {
     tagline: string;
     explore: string;
     exploreLinks: NavLink[];
-    support: string;
     legal: string;
     privacy: string;
     terms: string;
@@ -247,10 +232,6 @@ export interface Translations {
       title: string;
       description: string;
       sections: { heading: string; paragraphs: string[] }[];
-    };
-    support: {
-      title: string;
-      description: string;
     };
   };
   ui: {

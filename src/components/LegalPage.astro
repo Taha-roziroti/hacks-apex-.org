@@ -1,16 +1,15 @@
 ---
 import Breadcrumbs from '../components/Breadcrumbs.astro';
-import Icon from './icons/Icon.astro';
 import { Button } from '@/components/starwind/button';
 import { Prose } from '@/components/starwind/prose';
 import { ROUTES } from '../utils/path';
+import { CHECKOUT_HUB_PATH } from '../config/checkout';
 
 interface Props {
   title: string;
   description: string;
   breadcrumbLabel: string;
   sections: { heading: string; paragraphs: string[] }[];
-  supportLabel?: string;
   homeLabel?: string;
 }
 
@@ -19,7 +18,6 @@ const {
   description,
   breadcrumbLabel,
   sections,
-  supportLabel = 'Contact support',
   homeLabel = 'Back to home',
 } = Astro.props;
 ---
@@ -51,9 +49,8 @@ const {
     </Prose>
 
     <div class="mt-12 flex flex-wrap justify-center gap-3 border-t border-border pt-8">
-      <Button as="a" href={ROUTES.support} variant="primary" size="sm">
-        {supportLabel}
-        <Icon name="mail" size={16} />
+      <Button as="a" href={CHECKOUT_HUB_PATH} variant="primary" size="sm">
+        Buy now
       </Button>
       <Button as="a" href={ROUTES.home} variant="outline" size="sm">{homeLabel}</Button>
     </div>

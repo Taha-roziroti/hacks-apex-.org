@@ -1,0 +1,26 @@
+---
+import Icon from '../icons/Icon.astro';
+
+interface Props {
+  slug: string;
+  upvotes: number;
+  detail?: boolean;
+}
+
+const { slug, upvotes, detail = false } = Astro.props;
+---
+
+<div
+  class:list={['forum-vote', detail && 'forum-vote--detail']}
+  data-forum-vote
+  data-post-slug={slug}
+  data-upvotes={upvotes}
+>
+  <button type="button" data-vote-up aria-pressed="false">
+    <Icon name="chevronDown" size={16} aria-hidden="true" />
+  </button>
+  <strong data-vote-count>{upvotes}</strong>
+  <button type="button" disabled aria-hidden="true" tabindex="-1">
+    <Icon name="chevronDown" size={16} />
+  </button>
+</div>

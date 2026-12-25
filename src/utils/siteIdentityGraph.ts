@@ -4,7 +4,6 @@ import {
   SITE_NAME,
   SITE_PURPOSE,
   SITE_URL,
-  SUPPORT_EMAIL,
 } from '../data/site';
 import { getOrganizationSameAs } from '../config/seo';
 
@@ -18,7 +17,6 @@ export function siteIdentityGraph() {
       '@id': `${SITE_URL}/#organization`,
       name: SITE_NAME,
       url: SITE_URL,
-      email: SUPPORT_EMAIL,
       logo: {
         '@type': 'ImageObject',
         url: `${SITE_URL}/logo.svg`,

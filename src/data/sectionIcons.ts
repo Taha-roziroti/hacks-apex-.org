@@ -76,7 +76,7 @@ export const heroStatusPills: { icon: IconName; label: string }[] = [
   { icon: 'instantDelivery', label: 'Secure Boot' },
   { icon: 'rankedSafe', label: 'Cloud DMA' },
   { icon: 'triggerBot', label: 'HWID utility' },
-  { icon: 'boneSelect', label: '24/7 support' },
+  { icon: 'boneSelect', label: 'Loot ESP' },
   { icon: 'liveStatus', label: 'Hyper-V' },
   { icon: 'autoUpdates', label: 'Secure Boot' },
 ];

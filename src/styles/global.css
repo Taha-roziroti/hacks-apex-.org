@@ -981,6 +981,16 @@ html:not(.dark) .deployment-cta-secondary:hover {
 }
 
 
+/* Hero gallery: fade transitions (embla-carousel-fade) */
+[data-hero-embla] [data-slot='carousel-content'] {
+  overflow: hidden;
+}
+
+[data-hero-embla] [data-slot='carousel-item'] {
+  flex: 0 0 100%;
+  min-width: 0;
+}
+
 @keyframes hero-embla-progress {
   from {
     width: 0%;

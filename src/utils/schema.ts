@@ -1,5 +1,5 @@
 import type { FaqItem } from '../i18n/types';
-import { SITE_BRAND, SUPPORT_EMAIL } from '../config/site';
+import { SITE_BRAND } from '../config/site';
 import { SITE_PURPOSE } from '../data/site';
 import { SITE_ORIGIN, absoluteAssetUrl, canonicalUrl, getOrganizationSameAs } from '../config/seo';
 import type { MarkdownFaqItem } from './markdownFaq';
@@ -49,18 +49,7 @@ export function organizationSchema() {
     name: SITE_BRAND,
     url: `${SITE_ORIGIN}/`,
     logo: `${SITE_ORIGIN}/logo.svg`,
-    email: SUPPORT_EMAIL,
     ...(sameAs.length > 0 ? { sameAs } : {}),
-    contactPoint: [
-      {
-        '@type': 'ContactPoint',
-        contactType: 'customer support',
-        email: SUPPORT_EMAIL,
-        url: canonicalUrl('/about/'),
-        availableLanguage: ['English'],
-        areaServed: 'Worldwide',
-      },
-    ],
   };
 }
 
@@ -305,5 +294,7 @@ export function articleSchema(input: {
 export function parseBlogDate(date: string): string {
   const parsed = Date.parse(date);
   if (Number.isNaN(parsed)) return new Date().toISOString().slice(0, 10);
-  return new Date(parsed).toISOString().slice(0, 10);
+  const d = new Date(parsed);
+  if (/[T ]\d{1,2}:\d{2}/.test(date)) return d.toISOString();
+  return d.toISOString().slice(0, 10);
 }

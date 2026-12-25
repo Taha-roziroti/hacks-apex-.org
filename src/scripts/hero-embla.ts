@@ -1,4 +1,4 @@
-export const HERO_AUTOPLAY_MS = 4800;
+export const HERO_AUTOPLAY_MS = 5200;
 const DESKTOP_MQ = '(min-width: 1024px)';
 
 type EmblaApi = {
@@ -71,9 +71,10 @@ async function initHeroCarousels(root: ParentNode = document) {
   );
   if (!nodes.length) return;
 
-  const [{ createCarousel }, { default: Autoplay }] = await Promise.all([
+  const [{ createCarousel }, { default: Autoplay }, { default: Fade }] = await Promise.all([
     import('@starwind-ui/runtime/carousel'),
     import('embla-carousel-autoplay'),
+    import('embla-carousel-fade'),
   ]);
 
   nodes.forEach((carouselRoot) => {
@@ -91,9 +92,11 @@ async function initHeroCarousels(root: ParentNode = document) {
       stopOnMouseEnter: true,
     });
 
+    const fade = Fade();
+
     const instance = createCarousel(carouselRoot, {
-      opts: { loop: slideCount > 1, align: 'start', duration: 20 },
-      plugins: [autoplay],
+      opts: { loop: slideCount > 1, align: 'start', duration: 35 },
+      plugins: slideCount > 1 ? [fade, autoplay] : [fade],
     });
 
     bindHeroDots(wrapper as HTMLElement, instance.api as EmblaApi, autoplay);

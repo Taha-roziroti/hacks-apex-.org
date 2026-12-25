@@ -1,6 +1,6 @@
 import type { Translations } from './types';
 import { PRIMARY_CHECKOUT_PATH } from '../config/checkout';
-import { PRODUCT_BASE, SITE_DOMAIN, SUPPORT_EMAIL } from '../config/site';
+import { PRODUCT_BASE, SITE_DOMAIN } from '../config/site';
 import { PLACEHOLDER_COPY, SITE_ROUTES } from '../data/placeholders';
 import { PRIMARY_SITE_NAV } from '../data/siteNav';
 
@@ -44,14 +44,14 @@ export const en: Translations = {
     titleLine1: 'Apex Hacks',
     titleLine2: 'Cheats and add-ons for PC. Use the nav to read each product, then checkout.',
     subtitle: '',
-    ctaPrimary: 'Open checkout',
+    ctaPrimary: 'Buy now',
     ctaDiscord: 'Browse guides',
     modesLabel: 'Play modes',
     modes: ['[Mode label one]', '[Mode label two]'],
     metrics: [
       { label: 'Products', strong: '5' },
       { label: 'Updates', strong: 'Yes' },
-      { label: 'Support', strong: '24/7' },
+      { label: 'Delivery', strong: 'Digital' },
       { label: 'Guides', strong: 'Free' },
     ],
   },
@@ -211,7 +211,7 @@ export const en: Translations = {
         title: PLACEHOLDER_COPY.productName,
         subtitle: 'Private PC software',
         desc: 'ESP, aimbot, and recoil modules with Discord delivery.',
-        features: ['Named ESP groups', 'Advanced Aimbot', 'No Recoil', '24/7 support'],
+        features: ['Named ESP groups', 'Advanced Aimbot', 'No Recoil', 'Discord delivery'],
         more: 0,
         href: SITE_ROUTES.home,
       },
@@ -219,7 +219,7 @@ export const en: Translations = {
         category: 'Add-on',
         title: 'Cloud DMA',
         subtitle: 'Hyper-V stack',
-        desc: 'Single-PC Cloud DMA infrastructure required on supported builds.',
+        desc: 'Single-PC Cloud DMA infrastructure required on compatible builds.',
         features: ['Firmware checklist', 'Hyper-V role', 'Encrypted activation', 'Forum thread'],
         more: 0,
         href: SITE_ROUTES.cloudDma,
@@ -228,7 +228,7 @@ export const en: Translations = {
         category: 'Utility',
         title: 'HWID Spoofer',
         subtitle: 'Hardware cleaner',
-        desc: 'Published identifier fields, TPM 2.0 support, and compatibility table.',
+        desc: 'Published identifier fields, TPM 2.0 compatibility, and compatibility table.',
         features: ['Disk and MAC fields', 'GPU IDs', 'Cleaner included', 'Forum thread'],
         more: 0,
         href: SITE_ROUTES.hwidSpoofer,
@@ -246,8 +246,8 @@ export const en: Translations = {
         category: 'Accounts',
         title: 'Game Accounts',
         subtitle: 'Credential SKU',
-        desc: 'Account delivery with handoff support window stated on checkout.',
-        features: ['Platform line item', 'Delivery channel', 'EA policy reminder', 'Support inbox'],
+        desc: 'Account delivery with handoff window stated on checkout.',
+        features: ['Platform line item', 'Delivery channel', 'EA policy reminder', 'Receipt inbox'],
         more: 0,
         href: SITE_ROUTES.gameAccounts,
       },
@@ -326,47 +326,6 @@ export const en: Translations = {
       { num: '03', title: '[Note title three]', desc: '[Note paragraph three]' },
     ],
   },
-  support: {
-    eyebrow: 'Support',
-    title: 'Help before and after checkout',
-    subtitle: 'Self-service links first, then email for order-specific issues.',
-    channels: [
-      {
-        icon: 'users',
-        title: 'Checkout hub',
-        desc: 'Pick Apex software or Cloud DMA before the vendor checkout page.',
-        linkLabel: 'Open checkout hub',
-        href: PRIMARY_CHECKOUT_PATH,
-      },
-      {
-        icon: 'headphones',
-        title: 'Email',
-        desc: 'Order email, receipts, and license delivery questions.',
-        linkLabel: SUPPORT_EMAIL,
-        href: `mailto:${SUPPORT_EMAIL}`,
-      },
-      {
-        icon: 'navFaq',
-        title: 'Guides hub',
-        desc: 'Javelin, ban risk, ESP, aimbot, and Cloud DMA explainers.',
-        linkLabel: 'Browse guides',
-        href: '/blog/',
-      },
-      {
-        icon: 'clock',
-        title: 'Cloud DMA',
-        desc: 'Hyper-V, firmware, and separate GREENWARD, Static Server, and AWS dependencies.',
-        linkLabel: 'Cloud DMA requirements',
-        href: '/apex-legends-cloud-dma/',
-      },
-    ],
-    ticketTitle: 'Include in tickets',
-    ticketItems: [
-      { title: 'Order email', desc: 'The address used when you pay and any receipt ID you received.' },
-      { title: '[Field label] Product name', desc: '[Field help] Placeholder list of catalog SKUs.' },
-      { title: 'Windows build', desc: 'OS version, client install path, and a short description of the error text.' },
-    ],
-  },
   faq: {
     eyebrow: 'FAQ',
     title: 'Common pre-purchase questions',
@@ -397,7 +356,6 @@ export const en: Translations = {
       label,
       ariaLabel: ariaLabel ?? label,
     })),
-    support: 'Support',
     legal: 'Legal',
     privacy: 'Privacy',
     terms: 'Terms',
@@ -419,7 +377,7 @@ export const en: Translations = {
           heading: 'What we publish',
           paragraphs: [
             '[Section paragraph] Placeholder description of published guides and help center articles.',
-            'Support articles explain Windows builds, DMA add-ons when verified, and the difference between account and hardware enforcement.',
+            'Guide articles explain Windows builds, DMA add-ons when verified, and the difference between account and hardware enforcement.',
           ],
         },
         {
@@ -441,8 +399,8 @@ export const en: Translations = {
         {
           heading: 'Contact and corrections',
           paragraphs: [
-            `Email support@${SITE_DOMAIN} to report broken links, wrong product copy, or accessibility issues on money URLs.`,
-            'License resends, HWID resets, and refunds go through the inbox printed on your receipt.',
+            'Report broken links, wrong product copy, or accessibility issues using the inbox printed on your checkout receipt.',
+            'License resends, HWID resets, and refunds go through that same receipt inbox.',
           ],
         },
         {
@@ -450,7 +408,7 @@ export const en: Translations = {
           paragraphs: [
             'Copy targets PC players researching modules in English. Tax lines may appear on checkout based on your billing address.',
             'Checkout labeling on guides targets US readers; international shoppers should still read the terms for their jurisdiction.',
-            'Support hours follow US business-day patterns.',
+            'Checkout receipts are the primary channel for order-specific questions.',
           ],
         },
         {
@@ -470,7 +428,7 @@ export const en: Translations = {
           heading: 'Data collection',
           paragraphs: [
             'Anonymous analytics may record page views, referrers, and device class so we know which guides load on phones versus desktops.',
-            'Support email collects only what you send: address, subject, body, and attachments you choose to include.',
+            'If you contact us through checkout receipts, we only retain what you include in that thread.',
             `Checkout collects order data when you pay. We do not store full card numbers on ${SITE_DOMAIN}.`,
           ],
         },
@@ -479,7 +437,7 @@ export const en: Translations = {
           paragraphs: [
             'Cookie and analytics behavior is described in the on-page notice linked from the footer.',
             'Checkout may set cookies needed to finish the order. We publish how long we keep them in this policy.',
-            'We do not sell mailing lists built from support tickets or comment forms.',
+            'We do not sell mailing lists built from checkout receipts or comment forms.',
           ],
         },
         {
@@ -501,7 +459,7 @@ export const en: Translations = {
           paragraphs: [
             'You can open checkout from any product button on this site.',
             'Browser extensions and DNS filters can block analytics scripts; core guide pages remain readable without them.',
-            `Email support@${SITE_DOMAIN} to request deletion of a message you sent by mistake, subject to backup retention limits.`,
+            'Request deletion of a message you sent by mistake through the inbox on your receipt, subject to backup retention limits.',
           ],
         },
         {
@@ -516,7 +474,7 @@ export const en: Translations = {
           paragraphs: [
             'Server logs for analytics are aggregated; we do not tie anonymous page views to checkout receipts on this domain.',
             'Email threads may be kept until the correction is shipped or until you ask for deletion, whichever comes first.',
-            'Our checkout may retain order IDs longer than we keep support mail—see the privacy addendum presented when you pay.',
+            'Our checkout may retain order IDs longer than we keep receipt threads—see the privacy addendum presented when you pay.',
           ],
         },
         {
@@ -551,14 +509,14 @@ export const en: Translations = {
           heading: 'Refunds and chargebacks',
           paragraphs: [
             'Refund requests follow the policy tied to your checkout receipt.',
-            'Opening a chargeback while a support ticket is active may pause license access until the dispute closes.',
+            'Opening a chargeback while an open order thread is active may pause license access until the dispute closes.',
           ],
         },
         {
           heading: 'Acceptable use of guides',
           paragraphs: [
             'Do not scrape automated traffic through checkout bridges in ways that mimic fraud checks.',
-            `Do not imply ${SITE_DOMAIN} endorses ban evasion; read the support article for enforcement facts.`,
+            `Do not imply ${SITE_DOMAIN} endorses ban evasion; read the enforcement guide for policy facts.`,
           ],
         },
         {
@@ -571,7 +529,7 @@ export const en: Translations = {
         {
           heading: 'Contact',
           paragraphs: [
-            `Questions about these terms go to support@${SITE_DOMAIN}. Order disputes go through the inbox on your receipt.`,
+            'Questions about these terms and order disputes go through the inbox printed on your checkout receipt.',
           ],
         },
         {
@@ -612,17 +570,13 @@ export const en: Translations = {
         },
       ],
     },
-    support: {
-      title: 'Support',
-      description: `Contact and setup help for ${SITE_DOMAIN} visitors.`,
-    },
   },
   ui: {
     skipLink: 'Skip to main content',
-    browseCheats: 'Open checkout',
-    browseCheatsMobile: 'Open checkout',
+    browseCheats: 'Buy now',
+    browseCheatsMobile: 'Buy now',
     homeAria: `${PLACEHOLDER_COPY.siteName} site header`,
-    checkoutAria: 'Open checkout',
+    checkoutAria: 'Buy now',
     discordAria: 'Community link',
     menuOpen: 'Open menu',
     menuClose: 'Close menu',

@@ -138,7 +138,7 @@ function buildTierPages(): ProductPage[] {
       overview: { title: `${cheat.title} overview`, paragraphs: placeholderParagraphs },
       acquisition: acquisitionFor(cheat.title),
       goodToKnow:
-        'Placeholder good-to-know — document delivery email, patch-day expectations, and support channels when the SKU is live.',
+        'Placeholder good-to-know — document delivery email, patch-day expectations, and Discord handoff when the SKU is live.',
       limitations:
         'Placeholder limitations — describe ban risk, compatibility caveats, and refund rules from the vendor listing.',
       fullFeatures: cheat.features,

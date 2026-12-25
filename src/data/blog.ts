@@ -58,6 +58,33 @@ export function getBlogPostTimestamp(date: string) {
   return new Date(date).getTime();
 }
 
+/** Human-readable publish stamp for cards and article chrome. */
+export function formatBlogPostDate(date: string): string {
+  const parsed = Date.parse(date);
+  if (Number.isNaN(parsed)) return date;
+  const d = new Date(parsed);
+  const day = d.toLocaleDateString('en-US', {
+    month: 'short',
+    day: 'numeric',
+    year: 'numeric',
+    timeZone: 'UTC',
+  });
+  const time = d.toLocaleTimeString('en-US', {
+    hour: 'numeric',
+    minute: '2-digit',
+    timeZone: 'UTC',
+    timeZoneName: 'short',
+  });
+  return `${day} · ${time}`;
+}
+
+/** ISO-8601 instant for JSON-LD, RSS, and sitemap lastmod. */
+export function blogPostDateIso(date: string): string {
+  const parsed = Date.parse(date);
+  if (Number.isNaN(parsed)) return date;
+  return new Date(parsed).toISOString();
+}
+
 export function getBlogReadMinutes(readTime: string) {
   const match = readTime.match(/(\d+)/);
   return match ? Number(match[1]) : 0;

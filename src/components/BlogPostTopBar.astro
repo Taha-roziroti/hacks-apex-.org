@@ -3,6 +3,7 @@ import Icon from './icons/Icon.astro';
 import { ROUTES } from '../utils/path';
 import { blogTagIcons } from '../data/sectionIcons';
 import type { BlogPost } from '../i18n/types';
+import { formatBlogPostDate } from '../data/blog';
 import type { IconName } from './icons/types';
 import { Badge } from '@/components/starwind/badge';
 
@@ -12,6 +13,7 @@ interface Props {
 }
 
 const { post, class: className } = Astro.props;
+const publishedLabel = formatBlogPostDate(post.date);
 const tagIcon: IconName = blogTagIcons[post.tag] ?? 'tag';
 ---
 
@@ -29,9 +31,9 @@ const tagIcon: IconName = blogTagIcons[post.tag] ?? 'tag';
       <Icon name="clock" size={12} class="shrink-0" />
       <span class="truncate">{post.readTime}</span>
     </Badge>
-    <Badge variant="outline" size="sm" class="blog-article__toolbar-badge max-w-[8.5rem] gap-1 rounded-full" title={post.date}>
+    <Badge variant="outline" size="sm" class="blog-article__toolbar-badge max-w-[11rem] gap-1 rounded-full" title={publishedLabel}>
       <Icon name="calendar" size={12} class="shrink-0" />
-      <span class="truncate">{post.date}</span>
+      <span class="truncate">{publishedLabel}</span>
     </Badge>
   </div>
 </div>

@@ -7,7 +7,6 @@ const routes = [
   ...INDEXABLE_MONEY_ROUTES,
   '/faq/',
   '/about/',
-  '/support/',
   '/guides/system-requirements/',
   '/guides/cloud-dma-setup/',
   '/contact/',
