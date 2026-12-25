@@ -55,11 +55,6 @@
 
 .home-product-showcase__figure {
   margin: 0;
-  overflow: hidden;
-  border-radius: 1rem;
-  border: 1px solid var(--border);
-  background: color-mix(in oklab, var(--muted) 30%, transparent);
-  box-shadow: 0 12px 40px color-mix(in oklab, #000 22%, transparent);
 }
 
 .home-product-showcase__img {

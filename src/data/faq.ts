@@ -5,7 +5,7 @@ import { SITE_ROUTES } from './placeholders';
 
 export type FaqTopic =
   | 'all'
-  | 'plans'
+  | 'catalog'
   | 'esp'
   | 'scripts'
   | 'safety'

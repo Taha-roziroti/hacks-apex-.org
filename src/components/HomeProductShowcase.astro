@@ -3,6 +3,7 @@ import ResponsiveImage from './ResponsiveImage.astro';
 import { HOME_PRODUCT_SHOWCASE } from '../data/homeProductShowcase';
 import { HERO_IMAGE_SIZES, HERO_IMAGE_WIDTHS } from '../utils/responsiveImage';
 import '../styles/home-product-showcase.css';
+import '../styles/brand-glow.css';
 ---
 
 <section
@@ -12,9 +13,9 @@ import '../styles/home-product-showcase.css';
 >
   <div class="home-product-showcase__inner mx-auto max-w-6xl px-5">
     <header class="home-product-showcase__intro" data-reveal="up">
-      <h2 id="product-overview-heading" class="home-product-showcase__title">Catalog preview</h2>
+      <h2 id="product-overview-heading" class="home-product-showcase__title">Our products</h2>
       <p class="home-product-showcase__lead">
-        Compare each catalog line with a visual preview, then open the product page for feature lists and checkout options.
+        A quick look at each line we sell—open the page for details, then checkout.
       </p>
     </header>
 
@@ -28,19 +29,21 @@ import '../styles/home-product-showcase.css';
             ]}
           >
             <div class="home-product-showcase__media">
-              <figure class="home-product-showcase__figure">
-                <ResponsiveImage
-                  src={row.image}
-                  alt={row.alt}
-                  width={row.width}
-                  height={row.height}
-                  widths={HERO_IMAGE_WIDTHS}
-                  sizes={HERO_IMAGE_SIZES}
-                  direct={row.direct}
-                  loading={index === 0 ? 'eager' : 'lazy'}
-                  fetchPriority={index === 0 ? 'high' : undefined}
-                  class="home-product-showcase__img"
-                />
+              <figure class="home-product-showcase__figure brand-glow-border">
+                <div class="brand-glow-border__inner">
+                  <ResponsiveImage
+                    src={row.image}
+                    alt={row.alt}
+                    width={row.width}
+                    height={row.height}
+                    widths={HERO_IMAGE_WIDTHS}
+                    sizes={HERO_IMAGE_SIZES}
+                    direct={row.direct}
+                    loading={index === 0 ? 'eager' : 'lazy'}
+                    fetchPriority={index === 0 ? 'high' : undefined}
+                    class="home-product-showcase__img"
+                  />
+                </div>
               </figure>
             </div>
             <div class="home-product-showcase__copy">

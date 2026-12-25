@@ -42,6 +42,8 @@ export const en: Translations = {
     { href: '/apex-legends-hwid-spoofer/', label: 'HWID Spoofer' },
     { href: '/apex-legends-skin-changer/', label: 'Skin Changer' },
     { href: '/apex-legends-game-accounts/', label: 'Game Accounts' },
+    { href: '/blog/', label: 'Guides' },
+    { href: '/forum/', label: 'Forum' },
   ],
   hero: {
     status: 'US · PC',
@@ -433,7 +435,7 @@ export const en: Translations = {
           heading: 'Proof we show shoppers',
           paragraphs: [
             'Screenshot slots stay empty until a verified still exists. Alt text will describe that still, not a feature the image does not show.',
-            'Checkout totals appear on our payment page, not as binding quotes in guides.',
+            'Guides describe features only; billing details stay on checkout.',
             'When the game publisher ships a lighting or UI change, we replace stills and adjust copy instead of leaving outdated claims live.',
           ],
         },
@@ -499,8 +501,8 @@ export const en: Translations = {
         {
           heading: 'Guides versus checkout',
           paragraphs: [
-            'Guides describe modules and requirements only; they do not quote checkout totals.',
-            'Payment instruments, billing ZIP, and tax lines are collected on the checkout page.',
+            'Guides describe modules and requirements only.',
+            'Billing details are collected on the checkout page.',
           ],
         },
         {
@@ -548,10 +550,10 @@ export const en: Translations = {
           ],
         },
         {
-          heading: 'Checkout totals',
+          heading: 'Guides and checkout',
           paragraphs: [
-            'Guide copy is not a binding quote until checkout displays the total.',
-            'Optional DMA or HWID utilities bill separately when listed in your cart. Refunds follow that product’s policy.',
+            'Guide copy describes products; checkout handles billing.',
+            'Optional DMA or HWID utilities may checkout separately. Refunds follow that product’s policy.',
           ],
         },
         {
@@ -584,7 +586,7 @@ export const en: Translations = {
         {
           heading: 'Proof on guides',
           paragraphs: [
-            'Money pages pair showcase stills with feature lists; they are not invoices.',
+            'Money pages pair showcase stills with feature lists.',
             'Optional DMA or HWID SKUs carry separate refund windows—read the cart line before you pay.',
           ],
         },
@@ -598,8 +600,8 @@ export const en: Translations = {
         {
           heading: 'Checkout references in guides',
           paragraphs: [
-            'Guides link to checkout; they do not display dollar amounts or billing periods.',
-            'Coupons, bundles, and regional tax are applied on checkout when you pay.',
+            'Guides link to checkout; they do not list billing periods or amounts.',
+            'Checkout handles bundles and regional rules when you pay.',
             'Optional SKUs (DMA, HWID utilities) are governed by the refund paragraph on that line item.',
           ],
         },

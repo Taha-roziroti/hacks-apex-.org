@@ -1,0 +1,115 @@
+/* Animated brand-purple borders (glint travels around the frame). */
+
+@keyframes brand-glow-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.brand-glow-border {
+  --brand-glow-radius: 1rem;
+  --brand-glow-pad: 2px;
+  position: relative;
+  isolation: isolate;
+  border-radius: var(--brand-glow-radius);
+  padding: var(--brand-glow-pad);
+  overflow: hidden;
+  border: none;
+  background: color-mix(in oklab, var(--primary) 12%, var(--card));
+  box-shadow:
+    0 0 0 1px color-mix(in oklab, var(--primary) 22%, transparent),
+    0 12px 40px color-mix(in oklab, var(--primary) 18%, transparent);
+}
+
+.brand-glow-border::before {
+  content: '';
+  position: absolute;
+  inset: -80%;
+  z-index: 0;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg 250deg,
+    color-mix(in oklab, var(--primary) 35%, transparent) 265deg,
+    var(--primary) 285deg,
+    color-mix(in oklab, var(--primary) 65%, white) 300deg,
+    var(--primary) 315deg,
+    transparent 330deg 360deg
+  );
+  animation: brand-glow-spin 5s linear infinite;
+  opacity: 0.95;
+}
+
+.brand-glow-border::after {
+  content: '';
+  position: absolute;
+  inset: var(--brand-glow-pad);
+  z-index: 1;
+  border-radius: calc(var(--brand-glow-radius) - var(--brand-glow-pad));
+  background: color-mix(in oklab, var(--card) 94%, transparent);
+  pointer-events: none;
+}
+
+.brand-glow-border__inner {
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+  border-radius: calc(var(--brand-glow-radius) - var(--brand-glow-pad));
+  background: #000;
+}
+
+/* Floating nav shell — traveling glint on the header pill */
+.site-header__glow-shell {
+  --brand-glow-radius: 0.75rem;
+  position: relative;
+  width: 100%;
+  max-width: 92rem;
+  border-radius: var(--brand-glow-radius);
+  padding: 1px;
+  overflow: hidden;
+  background: color-mix(in oklab, var(--primary) 18%, transparent);
+  box-shadow:
+    0 0 28px color-mix(in oklab, var(--primary) 28%, transparent),
+    0 8px 32px color-mix(in oklab, #000 35%, transparent);
+}
+
+.site-header__glow-shell::before {
+  content: '';
+  position: absolute;
+  inset: -100%;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg 235deg,
+    color-mix(in oklab, var(--primary) 40%, transparent) 252deg,
+    var(--primary) 272deg,
+    color-mix(in oklab, var(--primary) 70%, white) 288deg,
+    var(--primary) 304deg,
+    transparent 322deg 360deg
+  );
+  animation: brand-glow-spin 6s linear infinite;
+}
+
+.site-header__glow-shell > .site-header__bar {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  border: none;
+  box-shadow: none;
+  background: color-mix(in oklab, var(--card) 96%, transparent);
+  backdrop-filter: blur(10px);
+}
+
+.brand-glow-border--hero {
+  --brand-glow-radius: 0.75rem;
+}
+
+.brand-glow-border--hero .brand-glow-border__inner {
+  background: color-mix(in oklab, var(--card) 92%, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brand-glow-border::before,
+  .site-header__glow-shell::before {
+    animation: none;
+    opacity: 0.55;
+  }
+}

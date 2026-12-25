@@ -1,4 +1,5 @@
 ---
+import '../styles/brand-glow.css';
 import ResponsiveImage from './ResponsiveImage.astro';
 import { HERO_IMAGE_SIZES, HERO_IMAGE_WIDTHS } from '../utils/responsiveImage';
 import {
@@ -33,14 +34,15 @@ const imageWidths = isHero ? HERO_IMAGE_WIDTHS : undefined;
 
 <div
   class:list={[
-    'relative w-full',
-    'rounded-xl border border-border bg-card p-2 shadow-sm',
+    'brand-glow-border relative w-full',
+    isHero && 'brand-glow-border--hero',
     desktopOnly && 'hidden lg:block',
   ]}
   id={id}
   data-hero-embla-wrap={isHero || undefined}
   data-lenis-prevent
 >
+  <div class="brand-glow-border__inner bg-card p-2">
   <Carousel
     autoInit={!isHero}
     data-hero-embla={isHero || undefined}
@@ -97,6 +99,7 @@ const imageWidths = isHero ? HERO_IMAGE_WIDTHS : undefined;
       </>
     )}
   </Carousel>
+  </div>
   {isHero && images.length > 1 && (
     <div
       class="pointer-events-none absolute inset-x-2 bottom-3 flex justify-center"
