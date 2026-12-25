@@ -18,13 +18,13 @@ We sell **Game Accounts** as a separate SKU from software licenses. This page re
 ## Buyer checklist
 
 - Use a unique email you control; we cannot recover EA passwords after delivery closes.
-- Read [EA’s gameplay rules](https://help.ea.com/en/articles/apex-legends/play-by-the-rules/)—account penalties are enforced by EA, not us.
-- Pair with our [HWID utility](/apex-legends-hwid-spoofer/) only when the listing says hardware cleanup is required.
+- Read [EA account policy article](https://help.ea.com/en/articles/apex-legends/play-by-the-rules/)—account penalties are enforced by EA, not us.
+- Pair with our [listed HWID cleanup utility](/apex-legends-hwid-spoofer/) only when the listing says hardware cleanup is required.
 
 <img src="/images/showcase/apex-gameplay-canyon-hemlok-hud.webp" alt="First-person Apex Legends rocky canyon fight with standard HUD health bars and a Hemlok rifle." width="1024" height="576" loading="lazy" decoding="async" />
 
 ## Software vs accounts
 
-Combat modules live on the [homepage](/). Cloud DMA is documented on the [Cloud DMA requirements page](/apex-legends-cloud-dma/).
+Combat modules live on the [Apex combat module hub](/). Cloud DMA is documented on the [Cloud DMA requirements page](/apex-legends-cloud-dma/).
 
 [Continue to Game Accounts checkout](CHECKOUT_LINK_PLACEHOLDER)

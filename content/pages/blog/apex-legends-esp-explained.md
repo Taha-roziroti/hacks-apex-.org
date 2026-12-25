@@ -6,7 +6,7 @@ slug: "/blog/apex-legends-esp-explained/"
 
 # ESP labels
 
-**ESP** (extra sensory perception) is a catch-all for overlays. Our Apex build uses specific names—Player ESP, Weapon ESP, and so on—listed on the [homepage](/).
+**ESP** (extra sensory perception) is a catch-all for overlays. Our Apex build uses specific names—Player ESP, Weapon ESP, and so on—listed on the [published Player ESP module list](/).
 
 <img src="/images/showcase/apex-esp-skeletons-through-doorways.webp" alt="Apex Legends hallway with colored skeleton outlines and rank labels visible through closed doors." width="1024" height="576" loading="lazy" decoding="async" />
 

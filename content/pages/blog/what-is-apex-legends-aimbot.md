@@ -10,4 +10,4 @@ Shoppers Google “aimbot”; we list **Advanced Aimbot** as a single feature na
 
 <img src="/images/showcase/apex-aimbot-fov-snap-lines.webp" alt="Apex Legends first-person view with a circular FOV ring, snap lines and labeled enemy boxes." width="1024" height="576" loading="lazy" decoding="async" />
 
-Feature names: [homepage](/). ESP labels: [ESP article](/blog/apex-legends-esp-explained/). Enforcement: [EA rules](/blog/can-you-get-banned-for-apex-legends-cheats/).
+Feature names: [advertised aimbot feature names](/). ESP labels: [ESP article](/blog/apex-legends-esp-explained/). Enforcement: [EA rules](/blog/can-you-get-banned-for-apex-legends-cheats/).

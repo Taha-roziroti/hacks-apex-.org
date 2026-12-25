@@ -20,6 +20,6 @@ Windows 10/11 with HVCI, Core Isolation, TPM, and Secure Boot enabled. Use [Clou
 
 ## Anti-cheat context
 
-EA moved Apex PC to **Javelin** on 29 September 2026. Older compatibility labels may still say Easy Anti-Cheat—verify against [EA’s gameplay rules](https://help.ea.com/en/articles/apex-legends/play-by-the-rules/) before you buy.
+EA moved Apex PC to **Javelin** on 29 September 2026. Older compatibility labels may still say Easy Anti-Cheat—verify against [EA Play by the Rules post](https://help.ea.com/en/articles/apex-legends/play-by-the-rules/) before you buy.
 
 [Open checkout](/go/)

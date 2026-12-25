@@ -16,4 +16,4 @@ These articles explain terms on our product pages—anti-cheat changes, module n
 
 **Accounts** — Account bans vs hardware bans in plain language.
 
-Product list: [homepage](/). Discussion: [community board](/forum/).
+Product list: [Apex catalog home](/). Discussion: [community board](/forum/).

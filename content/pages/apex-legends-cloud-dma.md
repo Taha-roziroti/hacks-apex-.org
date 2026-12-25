@@ -24,4 +24,4 @@ Apex modules still need the main [Apex build](/).
 
 [Continue to Cloud DMA checkout](CHECKOUT_LINK_PLACEHOLDER)
 
-More context: [Cloud DMA explainer](/blog/what-is-cloud-dma/) · [Forum thread](/forum/apex-cloud-dma-compatibility/)
+More context: [Cloud DMA explainer](/blog/what-is-cloud-dma/) · [Cloud DMA compatibility discussion](/forum/apex-cloud-dma-compatibility/)

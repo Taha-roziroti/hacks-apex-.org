@@ -16,7 +16,7 @@ slug: "/"
 
 Windows 10 or 11, 64-bit. HVCI, Core Isolation, TPM, and Secure Boot must be **ON**.
 
-[Cloud DMA product page](/apex-legends-cloud-dma/) is required for full functionality on supported builds.
+[Cloud DMA requirements write-up](/apex-legends-cloud-dma/) is required for full functionality on supported builds.
 
 <img src="/images/showcase/apex-esp-outdoor-knocked-highlight.webp" alt="Apex Legends outdoor map with an enemy highlighted in green and a knocked player outlined in blue." width="1024" height="576" loading="lazy" decoding="async" />
 

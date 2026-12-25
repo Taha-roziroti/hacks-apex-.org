@@ -14,6 +14,16 @@ function walkHtmlFiles(dir, files = []) {
   return files;
 }
 
+function walkMarkdownFiles(dir, files = []) {
+  if (!fs.existsSync(dir)) return files;
+  for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+    const p = path.join(dir, ent.name);
+    if (ent.isDirectory()) walkMarkdownFiles(p, files);
+    else if (ent.name.endsWith('.md')) files.push(p);
+  }
+  return files;
+}
+
 function routeFromDistFile(file) {
   const rel = path.relative(dist, file).replace(/\\/g, '/');
   if (rel === 'index.html') return '/';
@@ -33,7 +43,7 @@ function normalizeHref(href) {
   if (!href || href.startsWith('mailto:') || href.startsWith('javascript:')) return null;
   let p = href.split('#')[0].trim();
   if (!p) return '/';
-  if (!p.startsWith('/')) return null;
+  if (!p.startsWith('/')) return p;
   if (!p.endsWith('/') && !p.includes('.')) p = `${p}/`;
   return p;
 }
@@ -106,6 +116,7 @@ for (const file of htmlFiles) {
 
 const globalAnchorSeen = new Map();
 const globalAnchorToHrefs = new Map();
+const bodyAnchorOccurrences = new Map();
 let auditedPages = 0;
 
 for (const file of htmlFiles) {
@@ -142,6 +153,10 @@ for (const file of htmlFiles) {
     } else if (!prior) {
       globalAnchorSeen.set(link.norm, { route, text: link.text, href: link.href });
     }
+
+    const occ = bodyAnchorOccurrences.get(link.norm) ?? [];
+    occ.push({ route, href: link.href, text: link.text });
+    bodyAnchorOccurrences.set(link.norm, occ);
   }
 
   for (const [norm, hits] of byNorm) {
@@ -163,11 +178,22 @@ for (const [norm, hrefs] of globalAnchorToHrefs) {
   }
 }
 
+for (const [norm, occ] of bodyAnchorOccurrences) {
+  if (occ.length < 2) continue;
+  const routes = new Set(occ.map((o) => o.route));
+  if (routes.size > 1) {
+    errors.push(
+      `Site-wide repeated anchor "${occ[0].text}" on ${[...routes].join(', ')} (→ ${occ[0].href})`,
+    );
+  }
+}
+
 /** Markdown: unique labels per file + site-wide (internal links only). */
-const mdGlobal = new Map();
+const mdGlobalOccurrences = new Map();
 const mdDir = path.join(projectRoot, 'content', 'pages');
-for (const file of fs.readdirSync(mdDir).filter((f) => f.endsWith('.md'))) {
-  const text = fs.readFileSync(path.join(mdDir, file), 'utf8');
+for (const filePath of walkMarkdownFiles(mdDir)) {
+  const relFile = path.relative(projectRoot, filePath).replace(/\\/g, '/');
+  const text = fs.readFileSync(filePath, 'utf8');
   const mdLinks = [...text.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map((m) => ({
     text: m[1].replace(/\*\*/g, '').trim(),
     href: m[2].trim(),
@@ -180,21 +206,29 @@ for (const file of fs.readdirSync(mdDir).filter((f) => f.endsWith('.md'))) {
     hits.push(link);
     byNorm.set(link.norm, hits);
 
-    const prior = mdGlobal.get(link.norm);
-    if (prior && prior.href !== link.href) {
-      errors.push(`Markdown global duplicate "${link.text}" in ${file} and ${prior.file}`);
-    } else if (!prior) {
-      mdGlobal.set(link.norm, { file, text: link.text, href: link.href });
-    }
+    const occ = mdGlobalOccurrences.get(link.norm) ?? [];
+    occ.push({ file: relFile, href: link.href, text: link.text });
+    mdGlobalOccurrences.set(link.norm, occ);
   }
   for (const [norm, hits] of byNorm) {
     const hrefs = new Set(hits.map((h) => h.href));
     if (hrefs.size > 1) {
-      errors.push(`content/pages/${file}: "${hits[0].text}" → ${[...hrefs].join(' and ')}`);
+      errors.push(`${relFile}: "${hits[0].text}" → ${[...hrefs].join(' and ')}`);
     }
     if (hits.length > 1 && hrefs.size === 1) {
+      errors.push(`${relFile}: repeated "${hits[0].text}" (${hits.length}×) → ${[...hrefs][0]}`);
+    }
+  }
+}
+
+for (const [, occ] of mdGlobalOccurrences) {
+  if (occ.length < 2) continue;
+  const files = new Set(occ.map((o) => o.file));
+  if (files.size > 1) {
+    const hrefs = new Set(occ.map((o) => o.href));
+    if (hrefs.size === 1) {
       errors.push(
-        `content/pages/${file}: repeated "${hits[0].text}" (${hits.length}×) → ${[...hrefs][0]}`,
+        `Markdown repeated anchor "${occ[0].text}" in ${[...files].join(', ')} → ${occ[0].href}`,
       );
     }
   }

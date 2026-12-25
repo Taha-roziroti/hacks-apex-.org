@@ -16,6 +16,6 @@ Windows 10/11 64-bit, VT-x or AMD-V, Hyper-V role enabled, 8 GB RAM (16 GB recom
 
 ## Add-on SKUs
 
-GREENWARD, Static Server, and AWS appear as separate required lines—see the [Cloud DMA product page](/apex-legends-cloud-dma/) for current wording.
+GREENWARD, Static Server, and AWS appear as separate required lines—see the [official Cloud DMA specs page](/apex-legends-cloud-dma/) for current wording.
 
-Questions: [forum thread](/forum/apex-cloud-dma-compatibility/).
+Questions: [compatibility Q&A thread](/forum/apex-cloud-dma-compatibility/).

@@ -16,12 +16,12 @@ We list a **Skin Changer** utility for Apex Legends PC. This page summarizes wha
 
 ## Client requirements
 
-Windows 10 or 11, 64-bit. Run the same firmware checklist as our [Apex PC software](/) build before you pair utilities.
+Windows 10 or 11, 64-bit. Run the same firmware checklist as our [core Apex software build](/) before you pair utilities.
 
 <img src="/images/showcase/apex-esp-enemy-glow-tracers.webp" alt="Apex Legends first-person view with glowing enemy outlines and tracer fire in a dusty lane." width="1024" height="576" loading="lazy" decoding="async" />
 
 ## Related products
 
-Main combat modules: [homepage](/). Hardware utility: [HWID utility page](/apex-legends-hwid-spoofer/). Hyper-V stack: [Hyper-V infrastructure page](/apex-legends-cloud-dma/).
+Main combat modules: [main combat module hub](/). Hardware utility: [HWID utility page](/apex-legends-hwid-spoofer/). Hyper-V stack: [Hyper-V infrastructure page](/apex-legends-cloud-dma/).
 
 [Continue to Skin Changer checkout](CHECKOUT_LINK_PLACEHOLDER)

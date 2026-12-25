@@ -12,4 +12,4 @@ EA runs **Javelin Anti-Cheat** on Apex PC now. Announcement: [24 Sep 2026](https
 
 Our HWID utility still shows legacy **Easy Anti-Cheat** buckets plus a separate **Javelin** row—read that table next to EA’s post, not instead of it.
 
-Discuss updates: [detection thread](/forum/apex-cheat-detection-reports/). Product specs: [homepage](/).
+Discuss updates: [detection thread](/forum/apex-cheat-detection-reports/). Product specs: [live Apex product specifications](/).

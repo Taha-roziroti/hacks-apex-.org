@@ -10,4 +10,4 @@ EA states plainly that cheating and unfair third-party software violate Apex pol
 
 <img src="/images/showcase/apex-gameplay-indoor-squad-combat.webp" alt="Indoor Apex Legends firefight with a teammate, enemy on stairs and the standard match HUD visible." width="1024" height="577" loading="lazy" decoding="async" />
 
-Account status questions go to [EA Help](https://help.ea.com/). Anti-cheat engine details: [Javelin timeline](/blog/apex-legends-javelin-anticheat-explained/). What we sell: [review](/apex-legends-cheats-review/).
+Account status questions go to [EA customer help desk](https://help.ea.com/). Anti-cheat engine details: [Javelin timeline](/blog/apex-legends-javelin-anticheat-explained/). What we sell: [cheats review snapshot](/apex-legends-cheats-review/).
