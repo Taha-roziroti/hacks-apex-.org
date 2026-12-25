@@ -18,10 +18,8 @@
   align-items: center;
   justify-content: center;
   gap: 0.125rem;
-  overflow-x: auto;
-  overflow-y: hidden;
+  overflow: hidden;
   padding-inline: 0.25rem;
-  scrollbar-width: thin;
 }
 
 .site-header__actions {

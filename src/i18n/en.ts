@@ -2,6 +2,7 @@ import type { Translations } from './types';
 import { PRIMARY_CHECKOUT_PATH } from '../config/checkout';
 import { PRODUCT_BASE, SITE_DOMAIN, SUPPORT_EMAIL } from '../config/site';
 import { PLACEHOLDER_COPY, SITE_ROUTES } from '../data/placeholders';
+import { PRIMARY_SITE_NAV } from '../data/siteNav';
 
 /** Product detail routes (distinct from PRODUCT_BASE redirects). */
 const catalogBase = '/';
@@ -36,15 +37,7 @@ export const en: Translations = {
     description: PLACEHOLDER_COPY.subtitle,
     discord: PRIMARY_CHECKOUT_PATH,
   },
-  nav: [
-    { href: '/', label: 'Apex software' },
-    { href: '/apex-legends-cloud-dma/', label: 'Cloud DMA' },
-    { href: '/apex-legends-hwid-spoofer/', label: 'HWID Spoofer' },
-    { href: '/apex-legends-skin-changer/', label: 'Skin Changer' },
-    { href: '/apex-legends-game-accounts/', label: 'Game Accounts' },
-    { href: '/blog/', label: 'Guides' },
-    { href: '/forum/', label: 'Forum' },
-  ],
+  nav: [...PRIMARY_SITE_NAV],
   hero: {
     status: 'US · PC',
     eyebrow: 'Apex Legends',
@@ -399,13 +392,11 @@ export const en: Translations = {
   footer: {
     explore: 'Explore',
     tagline: 'United States PC research on Apex Legends software, Cloud DMA requirements, and account risks.',
-    exploreLinks: [
-      { href: '/', label: 'Apex Legends hacks', ariaLabel: 'Apex Legends software homepage' },
-      { href: '/apex-legends-cloud-dma/', label: 'Cloud DMA', ariaLabel: 'Cloud DMA for Apex Legends' },
-      { href: '/apex-legends-cheats-review/', label: 'Cheats review', ariaLabel: 'Apex Legends cheats review' },
-      { href: '/blog/', label: 'Guides', ariaLabel: 'Apex Legends guides' },
-      { href: '/forum/', label: 'Forum', ariaLabel: 'Apex Legends community forum' },
-    ],
+    exploreLinks: PRIMARY_SITE_NAV.map(({ href, label, ariaLabel }) => ({
+      href,
+      label,
+      ariaLabel: ariaLabel ?? label,
+    })),
     support: 'Support',
     legal: 'Legal',
     privacy: 'Privacy',

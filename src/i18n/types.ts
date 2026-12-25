@@ -9,6 +9,8 @@ export interface SiteConfig {
 export interface NavLink {
   href: string;
   label: string;
+  /** Shorter label for constrained header width (lg–xl). */
+  shortLabel?: string;
   ariaLabel?: string;
   /** When the target section exists on the current page, scroll instead of navigating. */
   scrollTarget?: string;

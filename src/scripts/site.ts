@@ -39,6 +39,10 @@ function initNavHighlight() {
       link.removeAttribute('aria-current');
     }
   });
+
+  document.querySelectorAll<HTMLElement>('.site-header__nav--desktop').forEach((nav) => {
+    nav.scrollLeft = 0;
+  });
 }
 
 function initInPageScroll() {
