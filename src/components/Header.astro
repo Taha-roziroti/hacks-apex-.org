@@ -1,7 +1,6 @@
 ---
 import { t } from '../i18n';
-import { CHECKOUT_HUB_PATH, checkoutPathForProductId } from '../config/checkout';
-import { checkoutPanelProductId } from '../utils/affiliateLinks';
+import { CHECKOUT_HUB_PATH } from '../config/checkout';
 import { Button } from '@/components/starwind/button';
 import Icon from './icons/Icon.astro';
 import { SITE_LOGO_ALT } from '../utils/imageAlt';
@@ -19,13 +18,8 @@ const navIcons: Record<string, IconName> = {
   '/forum/': 'messageCircle',
 };
 
-const path = Astro.url.pathname;
-const normalizedPath = path.endsWith('/') || path === '' ? path || '/' : `${path}/`;
-const headerProductId = checkoutPanelProductId(normalizedPath);
-const purchaseUrl = headerProductId
-  ? checkoutPathForProductId(headerProductId)
-  : CHECKOUT_HUB_PATH;
-const purchaseRel = purchaseUrl.startsWith('http') ? 'noopener noreferrer' : undefined;
+/** One global header on every route — product-specific checkout stays in page panels. */
+const purchaseUrl = CHECKOUT_HUB_PATH;
 
 const navLinkClass =
   'nav-link flex shrink-0 items-center gap-1 rounded-lg px-2 py-2 text-xs font-medium leading-none text-muted-foreground transition-colors hover:bg-muted hover:text-foreground xl:gap-1.5 xl:px-2.5 xl:text-sm';
@@ -104,7 +98,6 @@ const navLinkClass =
         <Button
           as="a"
           href={purchaseUrl}
-          rel={purchaseRel}
           variant="primary"
           size="sm"
           class="shrink-0 rounded-lg max-[380px]:px-2.5 max-[380px]:text-xs"
