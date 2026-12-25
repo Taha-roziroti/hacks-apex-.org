@@ -49,7 +49,6 @@ export const SEO_ROUTE_INTENTS: Record<string, string> = {
   [SITE_ROUTES.forumCloudDma]: 'Apex Legends Cloud DMA compatibility',
   [SITE_ROUTES.forumHwid]: 'Apex Legends HWID spoofer compatibility',
   [SITE_ROUTES.forumAppeals]: 'Apex Legends ban appeal questions',
-  '/support/': 'HacksApex support',
 };
 
 export { INDEXABLE_MONEY_ROUTES } from '../../config/site.mjs';
@@ -72,7 +71,6 @@ export const OG_IMAGES: Record<string, string> = {
   [SITE_ROUTES.forumCloudDma]: og('default.jpg'),
   [SITE_ROUTES.forumHwid]: og('default.jpg'),
   [SITE_ROUTES.forumAppeals]: og('default.jpg'),
-  '/support/': og('default.jpg'),
   '/about/': og('default.jpg'),
   default: og('default.jpg'),
 };

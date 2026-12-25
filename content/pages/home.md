@@ -1,12 +1,8 @@
 ---
-title: "Apex PC Software | Features & Requirements"
-description: "Our Apex Legends PC build: named ESP and aim modules, Windows security requirements, Cloud DMA dependency, and monthly or lifetime access."
+title: "Apex Hacks | PC Cheats & Add-ons"
+description: "Apex Hacks sells PC cheats and add-ons. Read each product page, then open checkout."
 slug: "/"
 ---
-
-# Apex PC software
-
-We sell one Apex Legends PC build. Below are the exact module names, the Windows settings we require, and how access is priced.
 
 ## Features
 
@@ -24,8 +20,14 @@ Windows 10 or 11, 64-bit. HVCI, Core Isolation, TPM, and Secure Boot must be **O
 
 <img src="/images/showcase/apex-esp-outdoor-knocked-highlight.webp" alt="Apex Legends outdoor map with an enemy highlighted in green and a knocked player outlined in blue." width="1024" height="576" loading="lazy" decoding="async" />
 
-## Access
+## Catalog
 
-**Monthly:** 31 days — $35. **Lifetime:** unlimited — $150. Support is 24/7.
+- [Apex PC software](/) (core build)
+- [Cloud DMA add-on](/apex-legends-cloud-dma/)
+- [HWID utility write-up](/apex-legends-hwid-spoofer/)
+- [Skin Changer cosmetic page](/apex-legends-skin-changer/)
+- [Game Accounts listing](/apex-legends-game-accounts/)
 
-For the same facts in review layout, see the [software review write-up](/apex-legends-cheats-review/).
+## Support
+
+We provide **24/7 support** on the product listing. For a second layout of the same specs, see the [software review write-up](/apex-legends-cheats-review/).

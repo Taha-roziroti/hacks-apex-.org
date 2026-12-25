@@ -1,7 +1,7 @@
 import type { Translations } from './types';
 import { PRIMARY_CHECKOUT_PATH } from '../config/checkout';
 import { PRODUCT_BASE, SITE_DOMAIN, SUPPORT_EMAIL } from '../config/site';
-import { PLACEHOLDER_COPY } from '../data/placeholders';
+import { PLACEHOLDER_COPY, SITE_ROUTES } from '../data/placeholders';
 
 /** Product detail routes (distinct from PRODUCT_BASE redirects). */
 const catalogBase = '/';
@@ -37,28 +37,27 @@ export const en: Translations = {
     discord: PRIMARY_CHECKOUT_PATH,
   },
   nav: [
+    { href: '/', label: 'Apex software' },
     { href: '/apex-legends-cloud-dma/', label: 'Cloud DMA' },
-    { href: '/apex-legends-cheats-review/', label: 'Cheats review' },
-    { href: '/blog/', label: 'Guides' },
-    { href: '/forum/', label: 'Forum' },
-    { href: '/support/', label: 'Support' },
+    { href: '/apex-legends-hwid-spoofer/', label: 'HWID Spoofer' },
+    { href: '/apex-legends-skin-changer/', label: 'Skin Changer' },
+    { href: '/apex-legends-game-accounts/', label: 'Game Accounts' },
   ],
   hero: {
-    status: 'US · PC research',
-    eyebrow: PLACEHOLDER_COPY.eyebrow,
-    titleLine1: 'Apex PC software',
-    titleLine2:
-      'We publish the module list, Windows security bar, and Cloud DMA dependency—no hype, just what we sell.',
-    subtitle: PLACEHOLDER_COPY.subtitle,
-    ctaPrimary: PLACEHOLDER_COPY.cta,
-    ctaDiscord: 'Browse Apex guides',
+    status: 'US · PC',
+    eyebrow: 'Apex Legends',
+    titleLine1: 'Apex Hacks',
+    titleLine2: 'Cheats and add-ons for PC. Use the nav to read each product, then checkout.',
+    subtitle: '',
+    ctaPrimary: 'Open checkout',
+    ctaDiscord: 'Browse guides',
     modesLabel: 'Play modes',
     modes: ['[Mode label one]', '[Mode label two]'],
     metrics: [
-      { label: '[Metric label] Catalog modules', strong: '5+' },
-      { label: 'Post-patch build updates', strong: 'Yes' },
-      { label: 'Support channel', strong: 'Discord' },
-      { label: 'Comparison & guides', strong: 'Included' },
+      { label: 'Products', strong: '5' },
+      { label: 'Updates', strong: 'Yes' },
+      { label: 'Support', strong: '24/7' },
+      { label: 'Guides', strong: 'Free' },
     ],
   },
   features: {
@@ -157,7 +156,7 @@ export const en: Translations = {
     intro: '[Section paragraph] Setup steps placeholder intro.',
     ctaPrimary: '[Button label]',
     ctaSecondary: '[Button label two]',
-    ctaPrimaryHref: '/pricing/',
+    ctaPrimaryHref: '/go/',
     ctaSecondaryHref: '/apex-legends-cloud-dma/',
     steps: [
       { step: '[Step label]', title: '[Step title]', desc: '[Step paragraph]' },
@@ -182,7 +181,7 @@ export const en: Translations = {
   },
   cheats: {
     eyebrow: 'Tiers',
-    title: 'Core plan card',
+    title: 'Core product card',
     subtitle: 'Primary SKU shown on product detail templates.',
     viewAll: 'View tiers',
     explore: 'Explore',
@@ -207,8 +206,8 @@ export const en: Translations = {
   products: {
     eyebrow: 'Catalog',
     title: '[Section title] Catalog utilities',
-    subtitle: 'Core license plus HWID, Cloud DMA, and cosmetic add-ons linked from the header.',
-    viewAll: 'View utilities',
+    subtitle: 'All five SKUs we sell—each with its own product page before checkout.',
+    viewAll: 'Open checkout hub',
     get: 'Get',
     explore: 'Explore',
     items: [
@@ -216,29 +215,46 @@ export const en: Translations = {
         category: 'Core',
         title: PLACEHOLDER_COPY.productName,
         subtitle: 'Private PC software',
-        desc: 'ESP, aimbot, and radar modules with seller delivery through Discord.',
-        features: [
-          'Visuals and loot ESP',
-          'Aim profiles',
-          'Radar overlay',
-          'Patch-day status posts',
-        ],
+        desc: 'ESP, aimbot, and recoil modules with Discord delivery.',
+        features: ['Named ESP groups', 'Advanced Aimbot', 'No Recoil', '24/7 support'],
         more: 0,
-        href: PRIMARY_CHECKOUT_PATH,
+        href: SITE_ROUTES.home,
       },
       {
         category: 'Add-on',
-        title: 'Cloud DMA add-on',
-        subtitle: 'Virtualized environment',
-        desc: 'Optional cloud-hosted DMA line item when listed at checkout.',
-        features: [
-          '[Bullet one] Placeholder add-on line',
-          'Seller-defined activation windows',
-          'Priority slots when available',
-          'Discord support channel',
-        ],
+        title: 'Cloud DMA',
+        subtitle: 'Hyper-V stack',
+        desc: 'Single-PC Cloud DMA infrastructure required on supported builds.',
+        features: ['Firmware checklist', 'Hyper-V role', 'Encrypted activation', 'Forum thread'],
         more: 0,
-        href: '/apex-legends-cloud-dma/',
+        href: SITE_ROUTES.cloudDma,
+      },
+      {
+        category: 'Utility',
+        title: 'HWID Spoofer',
+        subtitle: 'Hardware cleaner',
+        desc: 'Published identifier fields, TPM 2.0 support, and compatibility table.',
+        features: ['Disk and MAC fields', 'GPU IDs', 'Cleaner included', 'Forum thread'],
+        more: 0,
+        href: SITE_ROUTES.hwidSpoofer,
+      },
+      {
+        category: 'Cosmetic',
+        title: 'Skin Changer',
+        subtitle: 'Visual utility',
+        desc: 'Cosmetic-only client listed separately from combat modules.',
+        features: ['Weapon skins', 'Legend previews', 'Patch notes', 'Discord alerts'],
+        more: 0,
+        href: SITE_ROUTES.skinChanger,
+      },
+      {
+        category: 'Accounts',
+        title: 'Game Accounts',
+        subtitle: 'Credential SKU',
+        desc: 'Account delivery with handoff support window stated on checkout.',
+        features: ['Platform line item', 'Delivery channel', 'EA policy reminder', 'Support inbox'],
+        more: 0,
+        href: SITE_ROUTES.gameAccounts,
       },
     ],
   },
@@ -301,8 +317,8 @@ export const en: Translations = {
       {
         num: '04',
         phase: 'Pay',
-        title: 'Choose a product, then a duration',
-        desc: 'This site asks which product. The vendor page asks monthly or lifetime.',
+        title: 'Open checkout for your product',
+        desc: 'This site links to checkout. Billing and entitlement details are handled there.',
       },
     ],
   },
@@ -351,7 +367,7 @@ export const en: Translations = {
     ],
     ticketTitle: 'Include in tickets',
     ticketItems: [
-      { title: 'Order email', desc: 'The address used at checkout and any receipt ID you received.' },
+      { title: 'Order email', desc: 'The address used when you pay and any receipt ID you received.' },
       { title: '[Field label] Product name', desc: '[Field help] Placeholder list of catalog SKUs.' },
       { title: 'Windows build', desc: 'OS version, client install path, and a short description of the error text.' },
     ],
@@ -403,7 +419,7 @@ export const en: Translations = {
           heading: 'Publisher',
           paragraphs: [
             `${PLACEHOLDER_COPY.siteName} publishes and sells the Apex Legends software listed on this site. We are not the game publisher.`,
-            'Licenses ship after you finish payment at checkout.',
+            'Licenses ship after you finish payment on checkout.',
           ],
         },
         {
@@ -417,7 +433,7 @@ export const en: Translations = {
           heading: 'Proof we show shoppers',
           paragraphs: [
             'Screenshot slots stay empty until a verified still exists. Alt text will describe that still, not a feature the image does not show.',
-            'Plan durations and totals appear on our checkout page, not as binding quotes in guides.',
+            'Checkout totals appear on our payment page, not as binding quotes in guides.',
             'When the game publisher ships a lighting or UI change, we replace stills and adjust copy instead of leaving outdated claims live.',
           ],
         },
@@ -432,14 +448,14 @@ export const en: Translations = {
         {
           heading: 'Contact and corrections',
           paragraphs: [
-            'Use the contact page to report broken links, wrong plan copy, or accessibility issues on money URLs.',
+            `Email support@${SITE_DOMAIN} to report broken links, wrong product copy, or accessibility issues on money URLs.`,
             'License resends, HWID resets, and refunds go through the inbox printed on your receipt.',
           ],
         },
         {
           heading: 'United States shoppers',
           paragraphs: [
-            'Copy targets PC players researching modules in English. Prices preview in USD; tax lines appear at checkout based on your billing address.',
+            'Copy targets PC players researching modules in English. Tax lines may appear on checkout based on your billing address.',
             'Checkout labeling on guides targets US readers; international shoppers should still read the terms for their jurisdiction.',
             'Support hours follow US business-day patterns.',
           ],
@@ -481,10 +497,10 @@ export const en: Translations = {
           ],
         },
         {
-          heading: 'Plan previews versus checkout',
+          heading: 'Guides versus checkout',
           paragraphs: [
-            'Homepage copy may cite TBD monthly or TBD lifetime figures as budgeting previews only.',
-            'Payment instruments, billing ZIP, and tax lines are collected at checkout.',
+            'Guides describe modules and requirements only; they do not quote checkout totals.',
+            'Payment instruments, billing ZIP, and tax lines are collected on the checkout page.',
           ],
         },
         {
@@ -526,15 +542,15 @@ export const en: Translations = {
         {
           heading: 'Agreement',
           paragraphs: [
-            'The license is delivered after you pay at checkout.',
+            'The license is delivered after you pay on checkout.',
             'You are responsible for complying with the game client terms in your region.',
             'Guides describe modules we screenshot on test rigs. Builds can change after patches.',
           ],
         },
         {
-          heading: 'Offers shown in copy',
+          heading: 'Checkout totals',
           paragraphs: [
-            'Plan previews are not binding quotes until checkout displays the total.',
+            'Guide copy is not a binding quote until checkout displays the total.',
             'Optional DMA or HWID utilities bill separately when listed in your cart. Refunds follow that product’s policy.',
           ],
         },
@@ -562,13 +578,13 @@ export const en: Translations = {
         {
           heading: 'Contact',
           paragraphs: [
-            'Questions about these terms go to the contact page. Order disputes go through the inbox on your receipt.',
+            `Questions about these terms go to support@${SITE_DOMAIN}. Order disputes go through the inbox on your receipt.`,
           ],
         },
         {
-          heading: 'Plan proof on guides',
+          heading: 'Proof on guides',
           paragraphs: [
-            'Money pages show monthly and lifetime previews tied to showcase stills; they are not invoices.',
+            'Money pages pair showcase stills with feature lists; they are not invoices.',
             'Optional DMA or HWID SKUs carry separate refund windows—read the cart line before you pay.',
           ],
         },
@@ -580,10 +596,10 @@ export const en: Translations = {
           ],
         },
         {
-          heading: 'Offers referenced in guides',
+          heading: 'Checkout references in guides',
           paragraphs: [
-            'Preview prices appear in the opening section and the question list only.',
-            'Coupons, bundles, and regional tax are applied at checkout. The figures here are not invoices.',
+            'Guides link to checkout; they do not display dollar amounts or billing periods.',
+            'Coupons, bundles, and regional tax are applied on checkout when you pay.',
             'Optional SKUs (DMA, HWID utilities) are governed by the refund paragraph on that line item.',
           ],
         },
@@ -595,10 +611,10 @@ export const en: Translations = {
           ],
         },
         {
-          heading: 'FAQ on subscriptions',
+          heading: 'FAQ on renewals',
           paragraphs: [
-            'Renewal timing is the period printed on the checkout receipt.',
-            'Lifetime access still has the patch window written on that plan. Read it before you treat lifetime as endless updates.',
+            'Renewal timing is printed on the checkout receipt when applicable.',
+            'Entitlement windows and patch coverage are described on the checkout line before you pay.',
           ],
         },
       ],

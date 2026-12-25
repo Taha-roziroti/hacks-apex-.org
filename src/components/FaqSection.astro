@@ -42,16 +42,16 @@ const {
 
 const topicLabels: Record<FaqTopic, string> = {
   all: 'All',
-  plans: 'Plans',
+  plans: 'Catalog',
+  products: 'Products',
   esp: 'Features',
   scripts: 'Aim & combat',
   safety: 'Safety',
-  products: 'Products',
   blog: 'Blog',
   setup: 'Setup',
 };
 
-const filters = filterTopics ?? (['all', 'plans', 'esp', 'scripts', 'safety', 'products'] as FaqTopic[]);
+const filters = filterTopics ?? (['all', 'products', 'esp', 'scripts', 'safety', 'setup'] as FaqTopic[]);
 ---
 
 <section

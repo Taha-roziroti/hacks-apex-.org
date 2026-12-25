@@ -1,8 +1,11 @@
 ---
 import Icon from '../icons/Icon.astro';
 import { Button } from '@/components/starwind/button';
-import { checkoutPathForProductId } from '../../config/checkout';
-import type { CheckoutProductId } from './CheckoutProductPicker.astro';
+import {
+  catalogProductById,
+  checkoutHrefForProductId,
+  type CheckoutProductId,
+} from '../../data/checkoutProducts';
 
 interface Props {
   product: CheckoutProductId;
@@ -12,32 +15,8 @@ interface Props {
 
 const { product, class: className, continueLabel = 'Continue to checkout' } = Astro.props;
 
-const catalog: Record<CheckoutProductId, { label: string; detail: string }> = {
-  'main-product': {
-    label: 'Apex Legends cheats',
-    detail: 'Duration and billing on checkout',
-  },
-  'cloud-dma': {
-    label: 'Cloud DMA',
-    detail: 'Billing on checkout',
-  },
-  'hwid-spoofer': {
-    label: 'HWID Spoofer',
-    detail: 'Access options at checkout',
-  },
-  'skin-changer': {
-    label: 'Skin Changer',
-    detail: 'Access options at checkout',
-  },
-  'game-accounts': {
-    label: 'Game Accounts',
-    detail: 'Access options at checkout',
-  },
-};
-
-const meta = catalog[product];
-const price = 'At checkout';
-const href = checkoutPathForProductId(product);
+const meta = catalogProductById(product);
+const href = checkoutHrefForProductId(product);
 ---
 
 <aside
@@ -49,9 +28,13 @@ const href = checkoutPathForProductId(product);
       <p class="text-sm font-medium text-muted-foreground">Purchase</p>
       <p id="checkout-direct-title" class="text-base font-semibold text-foreground">{meta.label}</p>
       <p class="mt-1 text-xs text-muted-foreground">{meta.detail}</p>
+      <p class="mt-2 text-xs">
+        <a href={meta.pagePath} class="font-medium text-primary hover:underline">
+          Open {meta.label} page
+        </a>
+      </p>
     </div>
     <div class="space-y-4 px-5 py-5">
-      <p class="text-sm font-semibold tabular-nums text-foreground">{price}</p>
       <Button as="a" href={href} variant="primary" size="lg" class="w-full rounded-xl" rel="noopener noreferrer">
         {continueLabel}
         <Icon name="arrowRight" size={17} />

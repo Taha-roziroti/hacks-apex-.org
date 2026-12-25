@@ -56,7 +56,7 @@ export function organizationSchema() {
         '@type': 'ContactPoint',
         contactType: 'customer support',
         email: SUPPORT_EMAIL,
-        url: canonicalUrl('/support/'),
+        url: canonicalUrl('/about/'),
         availableLanguage: ['English'],
         areaServed: 'Worldwide',
       },

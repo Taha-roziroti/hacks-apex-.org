@@ -51,17 +51,21 @@ const heroMarqueePills = [
           <div class="w-full max-w-xl space-y-6 text-left md:space-y-7 lg:max-w-2xl">
             <Badge variant="secondary" class="normal-case tracking-normal">{h.eyebrow}</Badge>
 
-            <p class="hero-page-title m-0 max-w-xl text-foreground">
+            <h1 class="hero-page-title m-0 max-w-xl text-foreground">
               {h.titleLine1}
-            </p>
+            </h1>
 
-            <p class="hero-page-lead max-w-xl text-sm leading-relaxed text-neutral-500 dark:text-neutral-400 md:text-base">
+            <h2 class="hero-page-lead max-w-xl text-sm font-normal leading-relaxed text-neutral-500 dark:text-neutral-400 md:text-base">
               {h.titleLine2}
-            </p>
+            </h2>
 
-            <p class="max-w-xl text-sm leading-relaxed text-neutral-500 dark:text-neutral-400 md:text-base">
-              {h.subtitle}
-            </p>
+            {
+              h.subtitle ? (
+                <p class="max-w-xl text-sm leading-relaxed text-neutral-500 dark:text-neutral-400 md:text-base">
+                  {h.subtitle}
+                </p>
+              ) : null
+            }
 
             <div class="flex flex-wrap justify-start gap-3 sm:gap-4">
               <Button

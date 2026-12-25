@@ -10,7 +10,6 @@ const errors = [];
 const AUDIT_ROUTES = new Set([
   ...INDEXABLE_MONEY_ROUTES,
   '/about/',
-  '/support/',
   '/privacy/',
   '/terms/',
   '/faq/',

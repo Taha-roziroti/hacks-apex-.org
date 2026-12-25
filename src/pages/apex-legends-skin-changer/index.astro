@@ -1,0 +1,15 @@
+---
+import MarkdownSeoPage from '../../components/content/MarkdownSeoPage.astro';
+
+const extraJsonLd = [];
+---
+
+<MarkdownSeoPage
+  id="/apex-legends-skin-changer/"
+  breadcrumbs={[
+    { name: 'Home', path: '/' },
+    { name: 'Skin Changer', path: '/apex-legends-skin-changer/' },
+  ]}
+  checkoutProduct="skin-changer"
+  extraJsonLd={extraJsonLd}
+/>

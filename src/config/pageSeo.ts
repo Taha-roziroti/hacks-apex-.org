@@ -11,8 +11,8 @@ const t = (title: string, description: string): PageSeoEntry => ({ title, descri
 
 export const PAGE_SEO: Record<string, PageSeoEntry> = {
   '/': t(
-    'Apex PC Software | Features & Requirements',
-    'Our Apex Legends PC build: named ESP and aim modules, Windows security requirements, Cloud DMA dependency, and monthly or lifetime access.',
+    'Apex Hacks | PC Cheats & Add-ons',
+    'Apex Hacks sells PC cheats and add-ons. Read each product page, then open checkout.',
   ),
   '/apex-legends-cloud-dma/': t(
     'Cloud DMA for Apex Legends: Product Details',
@@ -20,11 +20,19 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   ),
   '/apex-legends-hwid-spoofer/': t(
     'Apex Legends HWID Spoofer: Product Details',
-    'Review the published Apex Legends HWID spoofer information, hardware cleaner, TPM 2.0 support and access options.',
+    'Review our Apex HWID utility information, hardware cleaner, TPM 2.0 support, and compatibility categories.',
+  ),
+  '/apex-legends-skin-changer/': t(
+    'Apex Legends Skin Changer | Product Details',
+    'Our Apex cosmetic utility: published skin and charm modules, client requirements, and checkout delivery notes.',
+  ),
+  '/apex-legends-game-accounts/': t(
+    'Apex Legends Game Accounts | Product Details',
+    'Our Apex account listings: delivery format, credentials handoff, and support windows—read before checkout.',
   ),
   '/apex-legends-cheats-review/': t(
-    'Apex Software Review | Plans & Specs',
-    'Straight summary of our Apex PC modules, $35 monthly and $150 lifetime access, Windows requirements, and Cloud DMA dependency.',
+    'Apex Software Review | Features & Specs',
+    'Summary of our Apex PC modules, Windows requirements, and Cloud DMA dependency—what we publish on this site.',
   ),
   '/blog/': t(
     'Apex Guides | Anti-Cheat & Setup',
@@ -73,10 +81,6 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   '/forum/apex-ban-appeal-questions/': t(
     'Account Actions & EA Appeals | Forum',
     'Community thread for account-ban wording—EA handles appeals; we only sell software and document EA links.',
-  ),
-  '/support/': t(
-    'HacksApex Support | Contact Us',
-    'Report site bugs or wrong product copy. License resets, billing, and refunds use the support channel on your checkout receipt.',
   ),
   '/about/': t(
     'About HacksApex | Publisher Info',

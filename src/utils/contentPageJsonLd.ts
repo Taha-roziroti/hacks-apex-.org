@@ -20,7 +20,19 @@ export function breadcrumbsForRoute(route: string): BreadcrumbItem[] {
   if (route === '/apex-legends-hwid-spoofer/') {
     return [
       { name: 'Home', path: '/' },
-      { name: 'HWID spoofer (draft)', path: '/apex-legends-hwid-spoofer/' },
+      { name: 'HWID Spoofer', path: '/apex-legends-hwid-spoofer/' },
+    ];
+  }
+  if (route === '/apex-legends-skin-changer/') {
+    return [
+      { name: 'Home', path: '/' },
+      { name: 'Skin Changer', path: '/apex-legends-skin-changer/' },
+    ];
+  }
+  if (route === '/apex-legends-game-accounts/') {
+    return [
+      { name: 'Home', path: '/' },
+      { name: 'Game Accounts', path: '/apex-legends-game-accounts/' },
     ];
   }
   if (route === '/apex-legends-cheats-review/') {

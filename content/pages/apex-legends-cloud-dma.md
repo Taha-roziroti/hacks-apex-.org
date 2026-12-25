@@ -1,6 +1,6 @@
 ---
 title: "Cloud DMA for Apex | Hyper-V Requirements"
-description: "Our Cloud DMA layer: single-PC Hyper-V, Windows and firmware requirements, GREENWARD and server add-ons, and lifetime access pricing."
+description: "Our Cloud DMA layer: single-PC Hyper-V, Windows and firmware requirements, and GREENWARD or server add-ons listed in checkout."
 slug: "/apex-legends-cloud-dma/"
 ---
 
@@ -18,11 +18,9 @@ Cloud DMA is our Hyper-V infrastructure on **one Windows PC**. The installer bui
 
 ## Bundled product names
 
-We also list **GREENWARD**, **Static Server**, and **AWS** as separate required lines in the cart—Static Server and AWS are distinct SKUs, not duplicates.
+We also list **GREENWARD**, **Static Server**, and **AWS** as separate required lines in checkout—Static Server and AWS are distinct SKUs, not duplicates.
 
-## Pricing
-
-Lifetime Cloud DMA is **$50** (unlimited per our listing). Apex modules still need the main [Apex build](/).
+Apex modules still need the main [Apex build](/).
 
 [Continue to Cloud DMA checkout](CHECKOUT_LINK_PLACEHOLDER)
 

@@ -5,7 +5,7 @@ export const PUBLISHER_DISCLAIMER =
   'Placeholder disclaimer — replace with publisher independence and risk language before taking traffic.';
 
 export const FEATURE_TOOL_DISCLAIMER =
-  'Placeholder disclaimer — confirm feature names and prices on the vendor listing before checkout.';
+  'Placeholder disclaimer — confirm feature names on the checkout listing before you pay.';
 
 export const CLOUD_DMA_ADDITIONAL_SERVICES = [
   {
@@ -26,22 +26,19 @@ export const MAIN_PRODUCT_CHECKOUT = checkoutPath('mainProduct');
 export const CLOUD_DMA_CHECKOUT = checkoutPath('cloudDma');
 export const HWID_SPOOFER_CHECKOUT = checkoutPath('hwidSpoofer');
 
-export const mainProductOffers = [
-  { name: '31 days', priceUsd: 35, url: MAIN_PRODUCT_CHECKOUT },
-  { name: 'Lifetime', priceUsd: 150, url: MAIN_PRODUCT_CHECKOUT },
-] as const;
+export const mainProductOffers = [{ name: 'Apex Legends software', priceUsd: 0, url: MAIN_PRODUCT_CHECKOUT }] as const;
 
 export const mainProductOfferSet = mainProductOffers;
 
 export const cloudDmaOffer = {
-  name: 'Lifetime',
-  priceUsd: 50,
+  name: 'Cloud DMA',
+  priceUsd: 0,
   url: CLOUD_DMA_CHECKOUT,
 } as const;
 
 export const hwidSpooferOffer = {
-  name: '31 days',
-  priceUsd: 50,
+  name: 'HWID Spoofer',
+  priceUsd: 0,
   url: HWID_SPOOFER_CHECKOUT,
 } as const;
 

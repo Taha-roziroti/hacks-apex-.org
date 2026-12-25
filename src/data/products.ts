@@ -95,7 +95,7 @@ const placeholderParagraphs = [
 
 const acquisitionSteps: AcquisitionStep[] = [
   { num: '01', title: 'Review requirements', desc: 'Placeholder step — confirm OS and hardware prerequisites.' },
-  { num: '02', title: 'Choose a plan', desc: 'Placeholder step — pick monthly, lifetime, or utility checkout.' },
+  { num: '02', title: 'Choose a product', desc: 'Placeholder step — pick software, Cloud DMA, or utility checkout.' },
   { num: '03', title: 'Complete checkout', desc: 'Placeholder step — configure external partner URLs first.' },
   { num: '04', title: 'Follow delivery notes', desc: 'Placeholder step — document onboarding after purchase.' },
 ];

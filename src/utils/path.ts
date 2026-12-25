@@ -23,8 +23,8 @@ export const LEGACY_PATH_MAP: Record<string, string> = {
   '/hwid-spoofer/': SITE_ROUTES.hwidSpoofer,
   '/faq': SITE_ROUTES.blog,
   '/faq/': SITE_ROUTES.blog,
-  '/contact': '/support/',
-  '/contact/': '/support/',
+  '/contact': '/go/',
+  '/contact/': '/go/',
 };
 
 export function normalizeInternalPath(href: string): string {
@@ -51,7 +51,6 @@ export const ROUTES = {
   products: SITE_ROUTES.home,
   terms: '/terms/',
   about: '/about/',
-  support: '/support/',
   privacy: '/privacy/',
 } as const;
 

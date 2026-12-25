@@ -78,6 +78,9 @@ const previewHeight = previewShot?.height ?? 1080;
 const checkoutChooserIntro = useCheckoutChooser ? checkoutChooserIntroForSlug(slug) : undefined;
 const CONTINUE_LABELS: Record<string, string> = {
   '/apex-legends-cloud-dma/': 'Continue to Cloud DMA checkout',
+  '/apex-legends-hwid-spoofer/': 'Continue to HWID checkout',
+  '/apex-legends-skin-changer/': 'Continue to Skin Changer checkout',
+  '/apex-legends-game-accounts/': 'Continue to Game Accounts checkout',
 };
 const continueLabel = CONTINUE_LABELS[slug] ?? 'Continue to checkout';
 ---

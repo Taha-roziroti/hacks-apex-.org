@@ -103,7 +103,6 @@ export function sitemapSerialize(item: SitemapItem): SitemapItem | undefined {
 
   if (
     path === '/about/' ||
-    path === '/support/' ||
     path === '/privacy/' ||
     path === '/terms/' ||
     path === '/faq/'

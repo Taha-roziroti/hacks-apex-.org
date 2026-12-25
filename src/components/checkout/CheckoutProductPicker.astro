@@ -2,14 +2,13 @@
 import Icon from '../icons/Icon.astro';
 import { Button } from '@/components/starwind/button';
 import { RadioGroup, RadioGroupItem } from '@/components/starwind/radio-group';
-import { checkoutPathForProductId } from '../../config/checkout';
+import {
+  CHECKOUT_CATALOG_PRODUCTS,
+  checkoutHrefForProductId,
+  type CheckoutProductId,
+} from '../../data/checkoutProducts';
 
-export type CheckoutProductId =
-  | 'main-product'
-  | 'cloud-dma'
-  | 'hwid-spoofer'
-  | 'skin-changer'
-  | 'game-accounts';
+export type { CheckoutProductId };
 
 interface Props {
   defaultProduct?: CheckoutProductId;
@@ -19,28 +18,10 @@ interface Props {
 
 const { defaultProduct = 'main-product', class: className, continueLabel = 'Continue to checkout' } = Astro.props;
 
-const products: {
-  id: CheckoutProductId;
-  label: string;
-  detail: string;
-  price: string;
-  href: string;
-}[] = [
-  {
-    id: 'main-product',
-    label: 'Apex Legends cheats',
-    detail: 'Duration and billing on checkout',
-    price: 'At checkout',
-    href: checkoutPathForProductId('main-product'),
-  },
-  {
-    id: 'cloud-dma',
-    label: 'Cloud DMA',
-    detail: 'Billing on checkout',
-    price: 'At checkout',
-    href: checkoutPathForProductId('cloud-dma'),
-  },
-];
+const products = CHECKOUT_CATALOG_PRODUCTS.map((item) => ({
+  ...item,
+  href: checkoutHrefForProductId(item.id),
+}));
 
 const initial = products.find((p) => p.id === defaultProduct) ?? products[0]!;
 ---
@@ -73,11 +54,21 @@ const initial = products.find((p) => p.id === defaultProduct) ?? products[0]!;
               <span class="flex min-w-0 items-start gap-3">
                 <RadioGroupItem value={product.id} variant="primary" class="mt-0.5" aria-label={product.label} />
                 <span class="min-w-0">
-                  <span class="block text-sm font-medium text-foreground">{product.label}</span>
+                  <a
+                    href={product.pagePath}
+                    class="block text-sm font-medium text-foreground hover:text-primary"
+                    data-checkout-product-page-link
+                  >
+                    {product.label}
+                    <span class="sr-only"> product page</span>
+                    <span aria-hidden="true" class="font-normal text-muted-foreground">
+                      {' '}
+                      · page
+                    </span>
+                  </a>
                   <span class="block text-xs text-muted-foreground">{product.detail}</span>
                 </span>
               </span>
-              <span class="shrink-0 text-sm font-semibold tabular-nums text-foreground">{product.price}</span>
             </label>
           ))
         }
@@ -115,7 +106,13 @@ const initial = products.find((p) => p.id === defaultProduct) ?? products[0]!;
         if (product) continueBtn.href = product.href;
       };
 
-      group.addEventListener('click', () => window.setTimeout(sync, 0));
+      group.addEventListener('click', (event) => {
+        const target = event.target;
+        if (target instanceof Element && target.closest('[data-checkout-product-page-link]')) {
+          return;
+        }
+        window.setTimeout(sync, 0);
+      });
       const observer = new MutationObserver(sync);
       observer.observe(group, { attributes: true, attributeFilter: ['data-value'] });
       sync();

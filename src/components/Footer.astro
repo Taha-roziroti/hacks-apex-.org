@@ -14,9 +14,11 @@ const footerLogoAlt = logoAlt?.trim() ? logoAlt : SITE_LOGO_ALT;
 const resourceLinks = [
   { href: '/', label: 'Apex Legends software', ariaLabel: 'Apex Legends software homepage' },
   { href: '/apex-legends-cloud-dma/', label: 'Cloud DMA requirements', ariaLabel: 'Cloud DMA product page' },
+  { href: '/apex-legends-hwid-spoofer/', label: 'HWID Spoofer utility', ariaLabel: 'HWID Spoofer product page' },
+  { href: '/apex-legends-skin-changer/', label: 'Skin Changer utility', ariaLabel: 'Skin Changer product page' },
+  { href: '/apex-legends-game-accounts/', label: 'Game Accounts SKU', ariaLabel: 'Game Accounts product page' },
   { href: '/blog/', label: 'Apex guides', ariaLabel: 'Apex Legends guides' },
   { href: '/forum/', label: 'Community forum', ariaLabel: 'Apex community forum' },
-  { href: '/support/', label: 'Support', ariaLabel: 'Support' },
 ];
 
 const legalLinks = [
@@ -56,8 +58,8 @@ const legalLinks = [
         </ul>
       </nav>
 
-      <nav aria-label={t.footer.support}>
-        <p class="text-sm font-medium text-muted-foreground">{t.footer.support}</p>
+      <nav aria-label="Product pages">
+        <p class="text-sm font-medium text-muted-foreground">Products</p>
         <ul class="mt-3 space-y-2">
           {resourceLinks.map((link) => (
             <li>

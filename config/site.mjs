@@ -12,6 +12,8 @@ export const INDEXABLE_MONEY_ROUTES = ['/'];
 export const INDEXABLE_SEO_ROUTES = [
   '/',
   '/apex-legends-cloud-dma/',
+  '/apex-legends-skin-changer/',
+  '/apex-legends-game-accounts/',
   '/apex-legends-cheats-review/',
   '/blog/',
   '/blog/apex-legends-javelin-anticheat-explained/',
@@ -25,7 +27,6 @@ export const INDEXABLE_SEO_ROUTES = [
   '/forum/apex-cloud-dma-compatibility/',
   '/forum/apex-hwid-spoofer-compatibility/',
   '/forum/apex-ban-appeal-questions/',
-  '/support/',
   '/about/',
 ];
 
@@ -36,6 +37,8 @@ const PLACEHOLDER_16x9 = `${SHOWCASE}/placeholder-16x9.webp`;
 const SITEMAP_IMAGE_FILES = {
   '/': `${SHOWCASE}/apex-fps-combat-tracers-indoor.webp`,
   '/apex-legends-cloud-dma/': `${SHOWCASE}/apex-cloud-dma-dashboard-overlay.webp`,
+  '/apex-legends-skin-changer/': `${SHOWCASE}/apex-esp-enemy-glow-tracers.webp`,
+  '/apex-legends-game-accounts/': `${SHOWCASE}/apex-gameplay-canyon-hemlok-hud.webp`,
   '/apex-legends-cheats-review/': `${SHOWCASE}/apex-esp-flatline-skeleton-labels.webp`,
   '/blog/apex-legends-javelin-anticheat-explained/': `${SHOWCASE}/apex-gameplay-canyon-hemlok-hud.webp`,
   '/blog/can-you-get-banned-for-apex-legends-cheats/': `${SHOWCASE}/apex-gameplay-indoor-squad-combat.webp`,
@@ -49,7 +52,6 @@ const SITEMAP_IMAGE_FILES = {
   '/forum/apex-cloud-dma-compatibility/': `${SHOWCASE}/apex-esp-indoor-corridor-aim-line.webp`,
   '/forum/apex-hwid-spoofer-compatibility/': `${SHOWCASE}/apex-fps-combat-tracers-indoor.webp`,
   '/forum/apex-ban-appeal-questions/': `${SHOWCASE}/apex-gameplay-indoor-squad-combat.webp`,
-  '/support/': `${SHOWCASE}/apex-esp-enemy-glow-tracers.webp`,
   '/about/': '/images/hero/apex-legends-heroes.webp',
 };
 
@@ -57,6 +59,10 @@ const SITEMAP_IMAGE_TITLES = {
   '/': 'Apex Legends indoor combat view with match HUD elements',
   '/apex-legends-cloud-dma/':
     'Cloud DMA dashboard overlay on Apex Legends gameplay showing Hyper-V and firmware status',
+  '/apex-legends-skin-changer/':
+    'Apex Legends first-person view with glowing enemy outlines and tracer fire',
+  '/apex-legends-game-accounts/':
+    'First-person Apex Legends rocky canyon fight with standard match HUD',
   '/apex-legends-cheats-review/':
     'Apex Legends down-sights view with skeleton ESP labels and distance tags',
   '/blog/': 'Apex Legends guide hub with software explainers',
@@ -77,7 +83,6 @@ const SITEMAP_IMAGE_TITLES = {
   '/forum/apex-cloud-dma-compatibility/': 'Cloud DMA compatibility discussion preview',
   '/forum/apex-hwid-spoofer-compatibility/': 'Apex HWID spoofer compatibility discussion preview',
   '/forum/apex-ban-appeal-questions/': 'Apex Legends account appeal discussion preview',
-  '/support/': 'HacksApex support page',
   '/about/': 'About HacksApex editorial policy',
 };
 

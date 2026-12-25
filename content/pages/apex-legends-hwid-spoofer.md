@@ -1,6 +1,6 @@
 ---
 title: "Apex Legends HWID Spoofer: Product Details"
-description: "Review the published Apex Legends HWID spoofer information, hardware cleaner, TPM 2.0 support and access options."
+description: "Review our Apex HWID utility: hardware cleaner, identifier fields, TPM 2.0 support, and compatibility categories."
 slug: "/apex-legends-hwid-spoofer/"
 robots: "noindex, follow"
 ---
@@ -50,20 +50,6 @@ Its system requirements specify:
 TPM 2.0 support is also listed as a product feature.
 
 <img src="/images/showcase/apex-esp-outdoor-knocked-highlight.webp" alt="Apex Legends outdoor map with an enemy highlighted in green and a knocked player outlined in blue." width="1024" height="576" loading="lazy" decoding="async" />
-
-## Available access options
-
-We list two HWID Spoofer access options.
-
-**Monthly**
-
-31 days of access, listed at $50.
-
-**Lifetime**
-
-Unlimited access, listed at $150.
-
-The product page also describes its Hardware Spoofer as including a cleaner.
 
 [View our HWID Spoofer listing](CHECKOUT_LINK_PLACEHOLDER)
 

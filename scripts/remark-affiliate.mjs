@@ -3,15 +3,18 @@ function normalizeSlug(slug) {
   return slug.endsWith('/') ? slug : `${slug}/`;
 }
 
+const DIRECT_CHECKOUT_PAGE = /\/apex-legends-(cloud-dma|hwid-spoofer|skin-changer|game-accounts)\//;
+
 function isDirectCheckoutSlug(slug) {
-  const normalized = normalizeSlug(slug);
-  return normalized.includes('/apex-legends-cloud-dma/');
+  return DIRECT_CHECKOUT_PAGE.test(normalizeSlug(slug));
 }
 
 function checkoutProductForSlug(slug) {
   const normalized = normalizeSlug(slug);
   if (normalized.includes('cloud-dma')) return 'cloudDma';
   if (normalized.includes('hwid-spoofer')) return 'hwidSpoofer';
+  if (normalized.includes('skin-changer')) return 'skinChanger';
+  if (normalized.includes('game-accounts')) return 'ugc';
   return 'mainProduct';
 }
 

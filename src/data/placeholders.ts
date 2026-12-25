@@ -5,12 +5,11 @@ export const CHECKOUT_LINK_PLACEHOLDER = 'CHECKOUT_LINK_PLACEHOLDER';
 export const DISCORD_LINK_PLACEHOLDER = 'DISCORD_LINK_PLACEHOLDER';
 
 export const PLACEHOLDER_COPY = {
-  title: 'Apex PC Software | Features & Requirements',
-  eyebrow: 'Apex Legends · PC software',
-  subtitle:
-    'Feature list, firmware requirements, and checkout options for our Apex PC build—read the specs before you pay.',
+  title: 'Apex Hacks | PC Cheats & Add-ons',
+  eyebrow: 'Apex Legends',
+  subtitle: 'Cheats and add-ons for PC—read each product page, then open checkout.',
   feature: 'Apex Legends software overview',
-  cta: 'View checkout options',
+  cta: 'Open checkout',
   productName: 'Apex Legends software',
   siteName: 'HacksApex',
 } as const;
@@ -19,6 +18,8 @@ export const SITE_ROUTES = {
   home: '/',
   cloudDma: '/apex-legends-cloud-dma/',
   hwidSpoofer: '/apex-legends-hwid-spoofer/',
+  skinChanger: '/apex-legends-skin-changer/',
+  gameAccounts: '/apex-legends-game-accounts/',
   review: '/apex-legends-cheats-review/',
   blog: '/blog/',
   blogJavelin: '/blog/apex-legends-javelin-anticheat-explained/',
@@ -32,6 +33,5 @@ export const SITE_ROUTES = {
   forumCloudDma: '/forum/apex-cloud-dma-compatibility/',
   forumHwid: '/forum/apex-hwid-spoofer-compatibility/',
   forumAppeals: '/forum/apex-ban-appeal-questions/',
-  support: '/support/',
   about: '/about/',
 } as const;

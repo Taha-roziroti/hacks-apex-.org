@@ -29,7 +29,7 @@ export function checkoutPartnerUrl(product: CheckoutProduct = 'mainProduct'): st
   return CHECKOUT[product] ?? CHECKOUT.mainProduct;
 }
 
-/** Hub where visitors pick the main plan, Cloud DMA, or the HWID spoofer. */
+/** Hub where visitors pick the main product, Cloud DMA, or the HWID spoofer. */
 export const CHECKOUT_HUB_PATH = '/go/';
 
 /** Generic buy buttons open the product choice. Product pages use checkoutPath instead. */
@@ -62,6 +62,11 @@ export function checkoutForSlug(slug: string): string {
   switch (slug) {
     case 'hwid-spoofer':
       return checkoutPath('hwidSpoofer');
+    case 'skin-changer':
+      return checkoutPath('skinChanger');
+    case 'ugc':
+    case 'game-accounts':
+      return checkoutPath('ugc');
     case 'cloud-dma':
       return checkoutPath('cloudDma');
     case 'main-product':

@@ -74,11 +74,11 @@ export const heroStatusPills: { icon: IconName; label: string }[] = [
   { icon: 'areaMap', label: 'Core Isolation' },
   { icon: 'support247', label: 'TPM' },
   { icon: 'instantDelivery', label: 'Secure Boot' },
-  { icon: 'rankedSafe', label: '31 days' },
-  { icon: 'triggerBot', label: 'Lifetime' },
-  { icon: 'boneSelect', label: '$35' },
-  { icon: 'liveStatus', label: '$150' },
-  { icon: 'autoUpdates', label: '$50' },
+  { icon: 'rankedSafe', label: 'Cloud DMA' },
+  { icon: 'triggerBot', label: 'HWID utility' },
+  { icon: 'boneSelect', label: '24/7 support' },
+  { icon: 'liveStatus', label: 'Hyper-V' },
+  { icon: 'autoUpdates', label: 'Secure Boot' },
 ];
 
 export const heroStatIcons: IconName[] = [

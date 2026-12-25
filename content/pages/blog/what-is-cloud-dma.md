@@ -10,7 +10,7 @@ Cloud DMA is the Hyper-V layer we run on the same Windows machine as the game. O
 
 <img src="/images/showcase/apex-esp-silhouettes-indoor-corridor.webp" alt="Indoor Apex Legends bunk room with bright player silhouettes visible through walls and a doorway." width="1024" height="576" loading="lazy" decoding="async" />
 
-## PC requirements
+## Hyper-V checklist
 
 Windows 10/11 64-bit, VT-x or AMD-V, Hyper-V role enabled, 8 GB RAM (16 GB recommended), plus HVCI, TPM, and Secure Boot on.
 

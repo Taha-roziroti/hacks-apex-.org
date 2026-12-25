@@ -3,7 +3,7 @@
 export const CHECKOUT_CHOOSER_INTRO: Record<string, string> = {};
 
 export const GO_CHECKOUT_INTRO =
-  '[Section paragraph] Select a catalog SKU. Plan length and billing are handled on the checkout site.';
+  'Select a product below, then continue to checkout for billing and delivery details.';
 
 export function checkoutChooserIntroForSlug(slug: string): string | undefined {
   return CHECKOUT_CHOOSER_INTRO[slug];
