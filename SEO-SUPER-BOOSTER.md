@@ -1,91 +1,113 @@
-# SEO Super Booster — Apex Legends Cheats (apexhacks.org)
+# SEO Super Booster — HacksApex (`hacksapex.org`)
 
-Implementation playbook for this Astro template. Every item below is **enforced in CI** via `npm run build` (`verify-seo.mjs`, `verify-redirects.mjs`).
+Implementation playbook for this Astro site. Core checks run on **`npm run build`** via `verify-seo.mjs`, `verify-redirects.mjs`, `verify-images.mjs`, and `verify-anchor-text.mjs`.
 
 ## 1. Single canonical host
 
-- `SITE_URL` / `SITE_HOST` in `src/data/site.ts` → `https://apexhacks.org` (apex, no `www`).
-- `workers/site.js` and `functions/_middleware.js` → **301** `www` → apex.
-- Every HTML page: self-referencing `rel=canonical`, `hreflang=en`, `hreflang=x-default` on the same apex URL.
+- **Canonical host:** `hacksapex.org` (apex, no `www`) in `config/site.mjs` → `SITE_URL` / `SITE_HOST`, mirrored in `src/data/site.ts` and `src/i18n` domain strings.
+- **`functions/_middleware.js`:** 301 `http` → `https`, `www.` → apex host.
+- **HTML:** self-referencing `rel=canonical` on every indexable page (`canonicalUrl()` in `src/config/seo.ts`).
+- **Language:** US English only — `lang="en-US"` on `<html>`. **No `hreflang`** tags (see `cursor-seo-audit-prompt.md`).
 
 ## 2. Page-level metadata discipline
 
-- One `<h1>` per indexed page; unique `<title>` and `meta description` sitewide (no duplicates).
-- `og:title` / `og:description` match `<title>` / description exactly.
-- `og:image` + `twitter:image` → `https://apexhacks.org/og/*.jpg` at **1200×630** (`og:image:width` / `height`).
-- `rel=image_src` on all indexable pages.
-- `robots`: `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`.
-- No `meta keywords`, no `SearchAction`, no keyword-list JSON-LD.
+- **One `<h1>`** per indexed page; unique `<title>` and meta description across `INDEXABLE_SEO_ROUTES` (enforced by `verify-seo.mjs`).
+- **`og:title` / `og:description`** must match `<title>` / description exactly.
+- **`og:image` / `twitter:image`:** absolute `https://hacksapex.org/og/*.jpg` at **1200×630** with `og:image:width` / `height` (`BaseLayout.astro`).
+- **`rel=image_src`** on indexable pages (points at the same OG asset).
+- **`robots` (indexable):** `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`. Draft routes (e.g. HWID spoofer) use frontmatter `noindex`.
+- **Disallowed:** `meta keywords`, `SearchAction` JSON-LD, invented `Review` / `AggregateRating`, `AggregateOffer`, `HowTo`.
 
 ## 3. Structured data graph
 
-- Shared `@id` `https://apexhacks.org/#product` on home, product, reviews.
-- `Organization` + `WebSite` on every page (`siteIdentityGraph()`); `SITE_PURPOSE` states **Apex Legends only**.
-- `SITE_ABOUT`: exactly **6** `knowsAbout` terms.
-- Product `FAQPage` only on `/faq` (one graph). Reviews: **8** `Review` nodes + `AggregateRating` 4.6 / 8.
-- Forums index: `BreadcrumbList`.
+- **Every page:** `Organization` + `WebSite` via `siteIdentityGraph()` in `BaseLayout.astro`.
+- **`SITE_PURPOSE` / `SITE_ABOUT`:** Apex Legends–focused copy; exactly **6** `knowsAbout` terms in `SITE_ABOUT` (`src/data/site.ts`).
+- **`Product` JSON-LD:** only on **`/`** and **`/apex-legends-cloud-dma/`** (`verify-seo.mjs`). Shared commercial context uses `PRODUCT_ID` (`https://hacksapex.org/#product`) where applicable.
+- **`FAQPage`:** from real on-page FAQ markdown on routes that include enough Q&A pairs (home, product pages) — not a duplicate sitewide FAQ graph.
+- **Forum / blog hubs:** `BreadcrumbList` + `WebPage` as wired per route in page `index.astro` files.
+- **No fake reviews** or fabricated aggregate scores.
 
-## 4. Intent map (not rendered as keywords)
+## 4. Intent map (copy planning — not rendered as keywords)
 
-Use `SEO_ROUTE_INTENTS` in `src/data/site.ts` when writing copy. Primary queries:
+Use `SEO_ROUTE_INTENTS` in `src/data/site.ts` and `keywords.json` when drafting or auditing copy.
 
 | Route | Focus |
 |-------|--------|
-| `/` | apex legends hacks, ESP, aimbot, availability |
-| `/buy-apex-legends-cheats` | buy apex legends cheats, pricing, plans |
-| `/best-apex-legends-cheats` | best apex legends cheats, 2026 comparison |
-| `/guides/apex-legends-cheats-pc` | apex legends cheats for PC, Windows requirements |
-| `/guides/apex-legends-cheats-undetected` | undetected status, EAC risk (no false guarantees) |
-| `/apex-legends-cheats` | product features, aimbot, ESP, setup |
-| `/forums` | setup, ESP, aimbot, EAC patch day |
-| `/reviews` | buyer feedback |
-| `/faq` | pricing, Windows, delivery |
+| `/` | Apex Legends hacks, ESP, aimbot, Windows requirements, provider feature names |
+| `/apex-legends-cloud-dma/` | Cloud DMA, Hyper-V, single-PC setup |
+| `/apex-legends-cheats-review/` | Commercial investigation, published feature list |
+| `/blog/*` | Javelin, ban risk, aimbot/ESP terminology, Cloud DMA explainer |
+| `/forum/*` | Detection, Cloud DMA compatibility, HWID, appeals |
+| `/support/`, `/about/` | Site support and editorial scope |
 
-## 5. Media & thumbnails
+**Commercial alias URLs** (301 only, not indexable templates):
 
-- Drop raw gameplay PNGs in `assets/gameplay/` as `images_1.png` … `images_11.png` (order = carousel 1–9).
-- Run `npm run prepare:media` → writes `public/media/apex-screenshot-*.webp`, `apex-hero-full.webp`, `apex-cover.webp`, `apex-menu.webp`, `apex-video-thumb.jpg`.
-- Self-hosted `/media/apex-*` (home hero uses `/media/apex-hero-banner.webp`); product preview uses `/videos/catalyst-apex-legends-30fps.webp`.
-- `npm run generate:seo-assets` builds all `/og/*.jpg` from those first-party screenshots (run after `prepare:media`).
-- Product page: gameplay carousel (`preview-marquee-track`, `apex-screenshot-1.webp`).
-- Alt text for each carousel frame lives in `src/data/media.ts` (`PRODUCT_PREVIEW_GALLERY`) — keep descriptions unique for image SEO.
+| Alias | Target |
+|-------|--------|
+| `/buy-apex-legends-cheats/` | `/` |
+| `/buy-apex-legends-cheat/` | `/` |
+| `/best-apex-legends-cheats/` | `/apex-legends-cheats-review/` |
+| `/apex-legends-cheats/` | `/` |
+| `/guides/apex-legends-cheats-pc/` | `/` |
+| `/guides/apex-legends-cheats-undetected/` | `/blog/apex-legends-javelin-anticheat-explained/` |
 
-## 6. Sitemap super-boost
+Legacy template paths (MW4, R6, `/cheats/`, `/pricing/`, etc.) are listed in `scripts/redirects.mjs` and `public/_redirects`.
 
-- Single `public/sitemap.xml` urlset (not an index); regenerated by `scripts/generate-sitemaps.mjs` on build.
-- Every URL includes ≥1 `image:image`; video namespace entry for `/videos/catalyst-apex-legends-30fps.webp`.
-- `<?xml-stylesheet href="/sitemap.css"?>` for human-readable view.
-- No duplicate hreflang in XML (HTML only).
+## 5. Media, OG, and thumbnails
+
+**First-party stills (this project):**
+
+- Masters live under `public/images/showcase/apex-*.webp` and `public/images/hero/apex-legends-heroes.webp` (see `src/data/productImages.ts`).
+- Responsive widths: `node scripts/optimize-images.mjs` (invoked in `npm run build`).
+- **On-page:** markdown figures in `content/pages/**`, hero carousel (`HERO_SHOWCASE_SLIDES`), and `HomeProductShowcase` — each file **once** site-wide.
+
+**Open Graph JPEGs:**
+
+```bash
+node scripts/generate-seo-assets.mjs   # also runs at start of npm run build
+```
+
+- Reads showcase/hero WebPs → writes `public/og/*.jpg` (1200×630).
+- Route mapping: `OG_IMAGES` in `src/data/site.ts` (`home.jpg`, `cloud-dma.jpg`, `cheats-review.jpg`, etc.).
+
+**Sitemap image namespace:**
+
+- `buildSitemapImages()` in `config/site.mjs` attaches `image:image` per URL in `scripts/generate-sitemaps.mjs`.
+- Prefer the same first-party still as the page when one exists; otherwise `placeholder-16x9.webp`.
+
+## 6. Sitemap
+
+- **Output:** single `dist/sitemap.xml` urlset (styled with `<?xml-stylesheet href="/sitemap.css"?>`).
+- **Regenerated** on build after Astro’s `sitemap-0.xml` is post-processed.
+- **Every indexable URL** in `INDEXABLE_SEO_ROUTES` must include ≥1 `image:image` (`verify-seo.mjs`).
+- **No hreflang** in XML.
 
 ## 7. Crawl rules
 
-- `robots.txt`: `Sitemap: https://apexhacks.org/sitemap.xml`, `Allow: /sitemap.xml`, `Allow: /videos/`, explicit `Googlebot`.
-- `_routes.json` excludes `/sitemap.xml` and `/robots.txt` from Functions.
+- **`public/robots.txt`:** `Sitemap: https://hacksapex.org/sitemap.xml`, `Allow: /sitemap.xml`, explicit `Googlebot` block.
+- **No `/videos/` tree** on this deployment (video sitemap entries not used).
+- **Checkout** paths under `/go/` are excluded from the Astro sitemap filter.
 
-## 8. Keyword URL aliases (`public/_redirects`)
+## 8. Keyword redirects
 
-301 legacy and commercial paths to money pages:
-
-- `/buy-apex-legends-cheats` → `/`
-- `/buy-apex-legends-cheat` → `/apex-legends-cheats`
-- `/apex-legends-esp`, `/apex-legends-aimbot` → relevant forum threads
-- Legacy template paths (`/abi-cheats`, `/dayz-cheats`, …) → `/apex-legends-cheats`
-- Retired sitemap filenames → `/sitemap.xml`
+- **Source of truth:** `scripts/redirects.mjs` → `PATH_REDIRECTS` (checked by `verify-redirects.mjs`).
+- **Static host copy:** `public/_redirects` (Cloudflare Pages / Netlify style).
+- **Astro dev/build:** subset in `astro.config.mjs` `redirects` for high-traffic legacy paths.
+- **Sitemap aliases:** `/sitemap-index.xml`, `/sitemap-0.xml` → `/sitemap.xml`.
 
 ## 9. Build commands
 
 ```bash
-npm run generate:forums   # refresh forum SEO content
-npm run generate:seo-assets
-npm run generate:sitemaps
-npm run build             # full pipeline + verification
+npm run build              # redirects → OG assets → images → astro → sitemaps → full verify suite
+node scripts/generate-seo-assets.mjs
+node scripts/generate-sitemaps.mjs   # requires dist/ from astro build first
+node scripts/seo-audit.mjs           # optional broader audit
 ```
 
-## 10. Rebrand checklist (new game)
+## 10. Rebrand or IA change checklist
 
-1. Edit `src/data/site.ts` (URL, name, `SEO`, `SITE_PURPOSE`, price).
-2. Edit `src/data/games.ts` (slug, feature groups).
-3. Run `scripts/generate-apex-forums.mjs` (or game-specific generator).
-4. Replace `public/media/apex-*` and hero video.
-5. Update `scripts/verify-seo.mjs` host strings if domain changes.
-6. `npm run build` until verification passes.
+1. Update `config/site.mjs` (`SITE_HOST`, `INDEXABLE_SEO_ROUTES`, sitemap image map).
+2. Update `src/data/site.ts` (`SITE_PURPOSE`, `SEO_ROUTE_INTENTS`, `OG_IMAGES`).
+3. Replace showcase/hero assets; run `optimize-images.mjs` and `generate-seo-assets.mjs`.
+4. Sync `content/pages/**`, redirects, and `keywords.json`.
+5. Run `npm run build` until all verify scripts pass.

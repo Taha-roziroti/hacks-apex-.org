@@ -1,32 +1,31 @@
 import { visit } from 'unist-util-visit';
-import { CHECKOUT_URLS } from '../src/config/checkout-redirects.mjs';
-
 function normalizeSlug(slug) {
   return slug.endsWith('/') ? slug : `${slug}/`;
 }
 
 function isDirectCheckoutSlug(slug) {
   const normalized = normalizeSlug(slug);
-  return (
-    normalized.includes('mw4-cheats') ||
-    normalized.includes('cloud-dma') ||
-    normalized.includes('hwid-spoofer') ||
-    normalized.includes('skin-changer-cheats') ||
-    normalized.includes('game-accounts')
-  );
+  return normalized.includes('/apex-legends-cloud-dma/');
 }
 
 function checkoutProductForSlug(slug) {
   const normalized = normalizeSlug(slug);
   if (normalized.includes('cloud-dma')) return 'cloudDma';
   if (normalized.includes('hwid-spoofer')) return 'hwidSpoofer';
-  if (normalized.includes('skin-changer')) return 'skinChanger';
-  if (normalized.includes('game-accounts')) return 'ugc';
   return 'mainProduct';
 }
 
+const PRODUCT_BRIDGE_SLUG = {
+  mainProduct: 'main-product',
+  cloudDma: 'cloud-dma',
+  hwidSpoofer: 'hwid-spoofer',
+  skinChanger: 'skin-changer',
+  ugc: 'ugc',
+};
+
 function checkoutPath(product) {
-  return CHECKOUT_URLS[product] ?? CHECKOUT_URLS.mainProduct;
+  const slug = PRODUCT_BRIDGE_SLUG[product] ?? PRODUCT_BRIDGE_SLUG.mainProduct;
+  return `/go/${slug}/`;
 }
 
 function affiliateHrefForContentSlug(slug) {

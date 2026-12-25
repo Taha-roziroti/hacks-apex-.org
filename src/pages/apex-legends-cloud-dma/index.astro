@@ -1,0 +1,32 @@
+---
+import MarkdownSeoPage from '../../components/content/MarkdownSeoPage.astro';
+import { productJsonLdForRoute } from '../../utils/productPageJsonLd';
+import { faqPageSchemaFromPairs } from '../../utils/schema';
+import { loadContentPage } from '../../utils/loadContentPage';
+import { faqItemsFromMarkdown } from '../../utils/markdownFaq';
+
+const entry = await loadContentPage('/apex-legends-cloud-dma/');
+const data = entry.data as { title: string; description: string };
+const faqs = faqItemsFromMarkdown(entry.body);
+const productLd = productJsonLdForRoute(
+  '/apex-legends-cloud-dma/',
+  data.title,
+  data.description,
+  'cloud-dma',
+);
+const extraJsonLd = [
+  ...(productLd ? [productLd] : []),
+  ...(faqs.length >= 2 ? [faqPageSchemaFromPairs(faqs)] : []),
+];
+---
+
+<MarkdownSeoPage
+  id="/apex-legends-cloud-dma/"
+  breadcrumbs={[
+    { name: 'Home', path: '/' },
+    { name: 'Cloud DMA for Apex', path: '/apex-legends-cloud-dma/' },
+  ]}
+  checkoutProduct="cloud-dma"
+  showAdditionalCosts={true}
+  extraJsonLd={extraJsonLd}
+/>

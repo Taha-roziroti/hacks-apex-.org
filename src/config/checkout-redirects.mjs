@@ -2,7 +2,7 @@
 export const AFFILIATE_LINK_PLACEHOLDER = 'AFFILIATE_LINK_PLACEHOLDER';
 
 export const CHECKOUT_URLS = {
-  mainProduct: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fmw4&sf=zadeyo',
+  mainProduct: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fapex-legends&sf=zadeyo',
   cloudDma: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fcloud-dma',
   hwidSpoofer: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fhwid-spoofer',
   skinChanger: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fskin-changer&sf=zadeyo',
@@ -37,6 +37,15 @@ export function checkoutDestinationForSlug(slug) {
   return CHECKOUT_URLS[product] ?? null;
 }
 
+/** 302 product bridge paths (`/go/main-product/`, etc.) to partner checkout. */
+export function resolveGoBridgeRedirect(pathname) {
+  if (!pathname.startsWith('/go/')) return null;
+  const trimmed = pathname.endsWith('/') && pathname.length > 1 ? pathname.slice(0, -1) : pathname;
+  const match = trimmed.match(/^\/go\/([^/]+)$/);
+  if (!match) return null;
+  return checkoutDestinationForSlug(match[1]);
+}
+
 function mergeSearchParams(destination, search) {
   if (!search || search === '?') return destination;
   if (!destination.startsWith('http://') && !destination.startsWith('https://')) return destination;
@@ -56,6 +65,9 @@ export function isCheckoutBridgePath(pathname) {
 }
 
 export function resolveCheckoutPathRedirect(pathname, search = '') {
+  const go = resolveGoBridgeRedirect(pathname);
+  if (go) return mergeSearchParams(go, search);
+
   const normalized = pathname.endsWith('/') ? pathname : `${pathname}/`;
   const withoutTrailing = pathname.endsWith('/') ? pathname.slice(0, -1) : pathname;
   const fromMap =

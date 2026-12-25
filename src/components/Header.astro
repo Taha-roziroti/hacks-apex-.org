@@ -9,12 +9,10 @@ import type { IconName } from './icons/types';
 import '../styles/site-header.css';
 
 const navIcons: Record<string, IconName> = {
-  '/mw4-cheats/': 'navCheats',
-  '/hwid-spoofer/': 'sidebarHwid',
-  '/cloud-dma/': 'dmaHardware',
-  '/skin-changer-cheats/': 'cosmetic',
-  '/game-accounts/': 'accountRecovery',
-  '/faq/': 'navFaq',
+  '/apex-legends-cloud-dma/': 'dmaHardware',
+  '/apex-legends-cheats-review/': 'navCheats',
+  '/blog/': 'navBlog',
+  '/forum/': 'messageCircle',
   '/support/': 'navSupport',
 };
 
@@ -40,7 +38,7 @@ const navLinkClass =
         class="site-header__brand inline-flex items-center gap-2 font-[family-name:var(--font-heading)] text-base font-normal tracking-tight lg:text-lg"
       >
         <img src="/apple-touch-icon.png" alt={SITE_LOGO_ALT} width="32" height="32" class="size-8 shrink-0 rounded-md" />
-        <span class="hidden truncate sm:inline">MW4 cheats</span>
+        <span class="hidden truncate sm:inline">[Nav label] Cheats catalog</span>
       </a>
 
       <nav

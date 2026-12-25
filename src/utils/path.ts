@@ -1,5 +1,5 @@
 import { PRODUCT_BASE } from '../config/site';
-import { MW4_ROUTES } from '../data/placeholders';
+import { SITE_ROUTES } from '../data/placeholders';
 
 /** Normalize internal paths to match trailingSlash: 'always' and canonical URLs. */
 export function withTrailingSlash(path: string): string {
@@ -11,18 +11,18 @@ export function withTrailingSlash(path: string): string {
   return hash ? `${normalized}#${hash}` : normalized;
 }
 
-/** Former /cheats/* URLs → current routes (301 targets match astro.config + scripts/redirects.mjs). */
+/** Former URLs → current routes (301 targets match astro.config + scripts/redirects.mjs). */
 export const LEGACY_PATH_MAP: Record<string, string> = {
-  '/cheats': MW4_ROUTES.home,
-  '/cheats/': MW4_ROUTES.home,
-  '/cheats/lite': MW4_ROUTES.home,
-  '/cheats/lite/': MW4_ROUTES.home,
-  '/cheats/pro': MW4_ROUTES.home,
-  '/cheats/pro/': MW4_ROUTES.home,
-  '/cheats/elite': MW4_ROUTES.home,
-  '/cheats/elite/': MW4_ROUTES.home,
-  '/cheats/compare': MW4_ROUTES.compare,
-  '/cheats/compare/': MW4_ROUTES.compare,
+  '/cheats': SITE_ROUTES.home,
+  '/cheats/': SITE_ROUTES.home,
+  '/cheats/compare': SITE_ROUTES.home,
+  '/cheats/compare/': SITE_ROUTES.home,
+  '/cloud-dma': SITE_ROUTES.cloudDma,
+  '/cloud-dma/': SITE_ROUTES.cloudDma,
+  '/hwid-spoofer': SITE_ROUTES.hwidSpoofer,
+  '/hwid-spoofer/': SITE_ROUTES.hwidSpoofer,
+  '/faq': SITE_ROUTES.blog,
+  '/faq/': SITE_ROUTES.blog,
   '/contact': '/support/',
   '/contact/': '/support/',
 };
@@ -43,15 +43,12 @@ export function normalizeInternalPath(href: string): string {
 }
 
 export const ROUTES = {
-  home: MW4_ROUTES.home,
-  blog: MW4_ROUTES.blog,
-  forum: MW4_ROUTES.forum,
-  cheats: MW4_ROUTES.cheats,
-  compare: MW4_ROUTES.compare,
-  products: MW4_ROUTES.cheats,
-  productsElite: MW4_ROUTES.cheats,
-  productsUtilities: MW4_ROUTES.faq,
-  faq: MW4_ROUTES.faq,
+  home: SITE_ROUTES.home,
+  blog: SITE_ROUTES.blog,
+  forum: SITE_ROUTES.forum,
+  cloudDma: SITE_ROUTES.cloudDma,
+  review: SITE_ROUTES.review,
+  products: SITE_ROUTES.home,
   terms: '/terms/',
   about: '/about/',
   support: '/support/',
@@ -71,5 +68,6 @@ export function cheatPath(slug: string): string {
 }
 
 export function productPath(slug: string): string {
-  return `${PRODUCT_BASE}${slug}/`;
+  if (!slug) return PRODUCT_BASE;
+  return `${PRODUCT_BASE}${slug.replace(/^\//, '')}`;
 }

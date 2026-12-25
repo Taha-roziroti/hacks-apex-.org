@@ -8,6 +8,7 @@ import {
   SUPPORT_EMAIL,
   ogImageForPath,
   INDEXABLE_MONEY_ROUTES,
+  PRODUCT_BASE,
 } from '../data/site';
 
 export {
@@ -20,9 +21,8 @@ export {
   SUPPORT_EMAIL,
   ogImageForPath,
   INDEXABLE_MONEY_ROUTES,
+  PRODUCT_BASE,
 };
 
 export const SITE_DOMAIN = SITE_HOST;
 export const SITE_BRAND = SITE_NAME;
-/** Legacy product hub path (redirected to homepage). */
-export const PRODUCT_BASE = '/';

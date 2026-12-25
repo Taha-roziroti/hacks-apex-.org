@@ -11,46 +11,22 @@ import {
 
 export function breadcrumbsForRoute(route: string): BreadcrumbItem[] {
   if (route === '/') return [{ name: 'Home', path: '/' }];
-  if (route === '/pricing/') {
+  if (route === '/apex-legends-cloud-dma/') {
     return [
       { name: 'Home', path: '/' },
-      { name: '[Pricing label]', path: '/pricing/' },
+      { name: 'Cloud DMA for Apex', path: '/apex-legends-cloud-dma/' },
     ];
   }
-  if (route === '/cloud-dma/') {
+  if (route === '/apex-legends-hwid-spoofer/') {
     return [
       { name: 'Home', path: '/' },
-      { name: '[Setup label]', path: '/cloud-dma/' },
+      { name: 'HWID spoofer (draft)', path: '/apex-legends-hwid-spoofer/' },
     ];
   }
-  if (route === '/hwid-spoofer/') {
+  if (route === '/apex-legends-cheats-review/') {
     return [
       { name: 'Home', path: '/' },
-      { name: '[Spoofer label]', path: '/hwid-spoofer/' },
-    ];
-  }
-  if (route === '/esp/') {
-    return [
-      { name: 'Home', path: '/' },
-      { name: '[ESP label]', path: '/esp/' },
-    ];
-  }
-  if (route === '/aimbot/') {
-    return [
-      { name: 'Home', path: '/' },
-      { name: '[Aim label]', path: '/aimbot/' },
-    ];
-  }
-  if (route === '/weapon-control/') {
-    return [
-      { name: 'Home', path: '/' },
-      { name: '[Weapon label]', path: '/weapon-control/' },
-    ];
-  }
-  if (route === '/review/') {
-    return [
-      { name: 'Home', path: '/' },
-      { name: '[Review label]', path: '/review/' },
+      { name: 'Apex cheats review', path: '/apex-legends-cheats-review/' },
     ];
   }
   return [{ name: 'Home', path: '/' }];
@@ -70,36 +46,24 @@ export function jsonLdForContentPage(input: {
     if (input.route === '/') {
       blocks.push(
         productSchema({
-          name: '[Product name]',
+          name: 'Apex Hacks',
           description: input.metaDescription,
           url: '/',
           offerUrl: MAIN_PRODUCT_CHECKOUT,
-          sku: 'main-product',
+          sku: 'apex-legends-software',
           productId: PRODUCT_ID,
           omitOffers: true,
         }),
       );
-    } else if (input.route === '/pricing/') {
+    } else if (input.route === '/apex-legends-cloud-dma/') {
       blocks.push(
         productSchema({
-          name: '[Product name]',
+          name: 'Cloud DMA for Apex Legends',
           description: input.metaDescription,
-          url: '/pricing/',
-          offerUrl: MAIN_PRODUCT_CHECKOUT,
-          sku: 'main-license',
-          productId: `${SITE_URL}/pricing/#product`,
-          omitOffers: true,
-        }),
-      );
-    } else if (input.route === '/cloud-dma/') {
-      blocks.push(
-        productSchema({
-          name: '[Setup product name]',
-          description: input.metaDescription,
-          url: '/cloud-dma/',
+          url: '/apex-legends-cloud-dma/',
           offerUrl: CLOUD_DMA_CHECKOUT,
           sku: 'cloud-dma',
-          productId: `${SITE_URL}/cloud-dma/#product`,
+          productId: `${SITE_URL}/apex-legends-cloud-dma/#product`,
           omitOffers: true,
         }),
       );
@@ -141,8 +105,6 @@ export function defaultEndCtaHref(
   if (checkout === 'cloud-dma') return checkoutPath('cloudDma');
   if (checkout === 'hwid-spoofer') return checkoutPath('hwidSpoofer');
   if (checkout === 'main-product') return checkoutPath('mainProduct');
-  if (route === '/pricing/') return PRIMARY_CHECKOUT_PATH;
-  if (route.includes('cloud-dma')) return checkoutPath('cloudDma');
-  if (route.includes('hwid-spoofer')) return checkoutPath('hwidSpoofer');
+  if (route.includes('apex-legends-cloud-dma')) return checkoutPath('cloudDma');
   return PRIMARY_CHECKOUT_PATH;
 }

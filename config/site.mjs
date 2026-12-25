@@ -2,78 +2,84 @@
  * Canonical site host — imported by Astro, src/data/site.ts, and Node build scripts.
  */
 
-export const SITE_HOST = 'mw4-cheat.com';
+export const SITE_HOST = 'hacksapex.org';
 export const SITE_URL = `https://${SITE_HOST}`;
 
 /** Indexable commercial URLs (verify-seo audits these). */
-export const INDEXABLE_MONEY_ROUTES = ['/', '/mw4-cheats/'];
+export const INDEXABLE_MONEY_ROUTES = ['/'];
 
-/** Canonical MW4 SEO pages included in sitemap.xml (18-page map). */
+/** Canonical SEO pages included in sitemap.xml (noindex routes omitted). */
 export const INDEXABLE_SEO_ROUTES = [
   '/',
-  '/mw4-cheats/',
-  '/hwid-spoofer/',
-  '/cloud-dma/',
-  '/skin-changer-cheats/',
-  '/game-accounts/',
-  '/blog/mw4-cheat-features/',
-  '/blog/mw4-cheat-setup-guide/',
-  '/blog/mw4-esp-explained/',
-  '/blog/mw4-ricochet-detection/',
-  '/forum/mw4-cheat-compatibility/',
-  '/forum/mw4-cheat-detection/',
-  '/forum/mw4-cheat-troubleshooting/',
-  '/faq/',
+  '/apex-legends-cloud-dma/',
+  '/apex-legends-cheats-review/',
+  '/blog/',
+  '/blog/apex-legends-javelin-anticheat-explained/',
+  '/blog/can-you-get-banned-for-apex-legends-cheats/',
+  '/blog/what-is-apex-legends-aimbot/',
+  '/blog/apex-legends-esp-explained/',
+  '/blog/what-is-cloud-dma/',
+  '/blog/apex-account-ban-vs-hwid-ban/',
+  '/forum/',
+  '/forum/apex-cheat-detection-reports/',
+  '/forum/apex-cloud-dma-compatibility/',
+  '/forum/apex-hwid-spoofer-compatibility/',
+  '/forum/apex-ban-appeal-questions/',
   '/support/',
+  '/about/',
 ];
 
-/** Unique gameplay/menu still per indexable route (sitemap image namespace). */
+const SHOWCASE = '/images/showcase';
+const PLACEHOLDER_16x9 = `${SHOWCASE}/placeholder-16x9.webp`;
+
+/** First-party stills for sitemap image namespace (matches on-page art where available). */
 const SITEMAP_IMAGE_FILES = {
-  '/': '/images/gameplay/mw4-gameplay-esp-xylo.webp',
-  '/mw4-cheats/': '/images/gameplay/mw4-gameplay-esp-xylo.webp',
-  '/hwid-spoofer/': '/images/gameplay/mw4-zadeyo-misc-menu.webp',
-  '/cloud-dma/': '/images/gameplay/mw4-gameplay-true-fox.webp',
-  '/skin-changer-cheats/': '/images/gameplay/mw4-gameplay-xylo-2.webp',
-  '/game-accounts/': '/images/gameplay/mw4-gameplay-anyway.webp',
-  '/blog/mw4-cheat-features/': '/images/gameplay/mw4-zadeyo-visuals-menu.webp',
-  '/blog/mw4-cheat-setup-guide/': '/images/gameplay/mw4-zadeyo-misc-menu.webp',
-  '/blog/mw4-esp-explained/': '/images/gameplay/mw4-gameplay-esp-xylo.webp',
-  '/blog/mw4-ricochet-detection/': '/images/gameplay/mw4-gameplay-true-fox.webp',
-  '/forum/mw4-cheat-compatibility/': '/images/gameplay/mw4-gameplay-anyway.webp',
-  '/forum/mw4-cheat-detection/': '/images/gameplay/mw4-gameplay-true-fox.webp',
-  '/forum/mw4-cheat-troubleshooting/': '/images/gameplay/mw4-zadeyo-aimbot-menu.webp',
-  '/faq/': '/images/gameplay/mw4-zadeyo-visuals-menu.webp',
-  '/support/': '/images/gameplay/mw4-zadeyo-aimbot-menu.webp',
+  '/': `${SHOWCASE}/apex-fps-combat-tracers-indoor.webp`,
+  '/apex-legends-cloud-dma/': `${SHOWCASE}/apex-cloud-dma-dashboard-overlay.webp`,
+  '/apex-legends-cheats-review/': `${SHOWCASE}/apex-esp-flatline-skeleton-labels.webp`,
+  '/blog/apex-legends-javelin-anticheat-explained/': `${SHOWCASE}/apex-gameplay-canyon-hemlok-hud.webp`,
+  '/blog/can-you-get-banned-for-apex-legends-cheats/': `${SHOWCASE}/apex-gameplay-indoor-squad-combat.webp`,
+  '/blog/what-is-apex-legends-aimbot/': `${SHOWCASE}/apex-aimbot-fov-snap-lines.webp`,
+  '/blog/apex-legends-esp-explained/': `${SHOWCASE}/apex-esp-skeletons-through-doorways.webp`,
+  '/forum/apex-cheat-detection-reports/': `${SHOWCASE}/apex-hud-ring-warning-distance-tags.webp`,
 };
 
-/** Unique image:title per indexable route (sitemap image namespace). */
 const SITEMAP_IMAGE_TITLES = {
-  '/': 'MW4 gameplay and MW4 cheat provider showcase',
-  '/mw4-cheats/': 'MW4 cheats gameplay screenshot showing product overview',
-  '/hwid-spoofer/': 'HWID Spoofer product artwork representing hardware identifiers',
-  '/cloud-dma/': 'Cloud DMA virtualized software environment illustration',
-  '/skin-changer-cheats/': 'Game cosmetic customization artwork showing weapon skins',
-  '/game-accounts/': 'Ready-made gaming account product artwork',
-  '/blog/mw4-cheat-features/': 'MW4 feature overview showing aiming and player visual elements',
-  '/blog/mw4-cheat-setup-guide/': 'MW4 configuration artwork for 6v6 and DMZ profiles',
-  '/blog/mw4-esp-explained/': 'MW4 player ESP illustration with boxes and health indicators',
-  '/blog/mw4-ricochet-detection/': 'RICOCHET anti-cheat informational guide artwork',
-  '/forum/mw4-cheat-compatibility/': 'MW4 cheats compatibility discussion artwork',
-  '/forum/mw4-cheat-detection/': 'MW4 cheat detection community thread artwork',
-  '/forum/mw4-cheat-troubleshooting/': 'MW4 troubleshooting community thread artwork',
-  '/faq/': 'Gaming software frequently asked questions illustration',
-  '/support/': 'Gaming software customer support illustration',
+  '/': 'Apex Legends indoor combat view with match HUD elements',
+  '/apex-legends-cloud-dma/':
+    'Cloud DMA dashboard overlay on Apex Legends gameplay showing Hyper-V and firmware status',
+  '/apex-legends-cheats-review/':
+    'Apex Legends down-sights view with skeleton ESP labels and distance tags',
+  '/blog/': 'Apex Legends guide hub with software explainers',
+  '/blog/apex-legends-javelin-anticheat-explained/':
+    'Apex Legends canyon firefight with standard match HUD',
+  '/blog/can-you-get-banned-for-apex-legends-cheats/':
+    'Indoor Apex Legends squad firefight with teammate HUD',
+  '/blog/what-is-apex-legends-aimbot/':
+    'Apex Legends first-person view with FOV ring and enemy snap lines',
+  '/blog/apex-legends-esp-explained/':
+    'Apex Legends hallway with skeleton outlines visible through doors',
+  '/blog/what-is-cloud-dma/': 'Cloud DMA single-PC Hyper-V environment illustration',
+  '/blog/apex-account-ban-vs-hwid-ban/':
+    'Apex account ban versus hardware restriction comparison graphic',
+  '/forum/': 'Apex Legends community forum discussion preview',
+  '/forum/apex-cheat-detection-reports/':
+    'Apex Legends match HUD with ring warning and enemy distance tags',
+  '/forum/apex-cloud-dma-compatibility/': 'Cloud DMA compatibility discussion preview',
+  '/forum/apex-hwid-spoofer-compatibility/': 'Apex HWID spoofer compatibility discussion preview',
+  '/forum/apex-ban-appeal-questions/': 'Apex Legends account appeal discussion preview',
+  '/support/': 'HacksApex support page',
+  '/about/': 'About HacksApex editorial policy',
 };
 
-/** Google sitemap image namespace entries — every INDEXABLE_SEO_ROUTES URL gets ≥1 image. */
 export function buildSitemapImages(siteUrl = SITE_URL) {
   const image = (file, title) => ({ loc: `${siteUrl}${file}`, title });
   const out = {};
   for (const route of INDEXABLE_SEO_ROUTES) {
     const title =
       SITEMAP_IMAGE_TITLES[route] ??
-      `MW4 cheat provider page at ${route.replace(/\//g, ' ').trim()}`;
-    const file = SITEMAP_IMAGE_FILES[route] ?? '/images/gameplay/mw4-gameplay-esp-xylo.webp';
+      'Apex Legends software documentation illustration';
+    const file = SITEMAP_IMAGE_FILES[route] ?? PLACEHOLDER_16x9;
     out[route] = [image(file, title)];
   }
   return out;

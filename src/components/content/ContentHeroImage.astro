@@ -22,6 +22,7 @@ const srcSet = isRaster && !useMaster ? responsiveSrcSet(src, HERO_IMAGE_WIDTHS)
 const imgSrc = useMaster || !isRaster ? src : defaultWebpSrc(src, HERO_IMAGE_WIDTHS);
 const imgWidth = width ?? (useMaster ? 1024 : 960);
 const imgHeight = height ?? (useMaster ? 576 : 540);
+const containUi = src.includes('cloud-dma-dashboard');
 ---
 
 <figure class={`overflow-hidden rounded-2xl border border-border bg-muted/20 ${className}`}>
@@ -35,7 +36,10 @@ const imgHeight = height ?? (useMaster ? 576 : 540);
     loading={priority ? 'eager' : 'lazy'}
     decoding={priority ? 'sync' : 'async'}
     fetchpriority={priority ? 'high' : 'auto'}
-    class="aspect-video w-full bg-black object-cover object-center"
+    class:list={[
+      'aspect-video w-full bg-black object-center',
+      containUi ? 'object-contain' : 'object-cover',
+    ]}
   />
   <figcaption class="border-t border-border px-4 py-2 text-xs text-muted-foreground">{alt}</figcaption>
 </figure>

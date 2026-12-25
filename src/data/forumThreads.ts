@@ -1,8 +1,8 @@
-/** Static forum thread slugs (SEO markdown under content/pages/forum-*.md). */
 export const FORUM_THREAD_SLUGS = [
-  'mw4-cheat-compatibility',
-  'mw4-cheat-detection',
-  'mw4-cheat-troubleshooting',
+  'apex-cheat-detection-reports',
+  'apex-cloud-dma-compatibility',
+  'apex-hwid-spoofer-compatibility',
+  'apex-ban-appeal-questions',
 ] as const;
 
 export type ForumThreadSlug = (typeof FORUM_THREAD_SLUGS)[number];

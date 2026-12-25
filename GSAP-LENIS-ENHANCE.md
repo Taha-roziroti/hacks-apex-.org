@@ -2,6 +2,22 @@
 
 You are enhancing the design of this existing website with smooth scrolling (Lenis) and scroll-based animation (GSAP). Read this entire file before changing anything. Work in Agent mode, make the changes yourself, and report back in plain English.
 
+## HacksApex (`hacksapex.org`) — current implementation
+
+| Item | Status |
+|------|--------|
+| Dependencies | `gsap`, `lenis` in `package.json` |
+| Motion entry | `src/scripts/motion.ts` — Lenis + ScrollTrigger reveals, stagger, markdown H2/H3/images, optional parallax |
+| Wired in layout | `BaseLayout.astro` bundled `<script>` → `initMotion()` (no `<ClientRouter />`) |
+| Anchor scroll | `setupAnchorNavigation()` + `scroll-target.ts` / `window.__lenis` |
+| Lenis prevent | Starwind dialog/sheet/dropdown/scroll-area, `ImageSlider`, FAQ accordion, markdown tables/pre |
+| LCP / hero guard | `isProtected()` skips `#hero`, `h1`, header, footer; `isInitiallyVisible()` skips above-the-fold |
+| Reduced motion | `prefers-reduced-motion: reduce` → no Lenis, no GSAP |
+| E2E | `npm run test:e2e:motion` (`e2e/motion.spec.ts`) after `npm run build` + `npm run preview` |
+| SplitText | **Not used** (skipped — headings stay plain in static HTML) |
+
+**Homepage motion:** hero slider unchanged; `HomeProductShowcase` uses `data-reveal` / `data-reveal-stagger`; markdown block uses `[data-content-body]` auto motion. Blog/forum hubs use `data-reveal-stagger` on card grids.
+
 ---
 
 ## 0. Priorities (in order)

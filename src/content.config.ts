@@ -6,6 +6,7 @@ const marketingPage = z.object({
   seo_title: z.string().optional(),
   description: z.string(),
   slug: z.string(),
+  robots: z.string().optional(),
 });
 
 const legacyPage = z.object({

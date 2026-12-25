@@ -1,7 +1,7 @@
 import type { IconName } from '../components/icons/types';
 import { SITE_DOMAIN } from '../config/site';
 import { normalizeInternalPath } from '../utils/path';
-import { MW4_ROUTES } from './placeholders';
+import { SITE_ROUTES } from './placeholders';
 
 export type FaqTopic =
   | 'all'
@@ -36,48 +36,41 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'features-meaning',
     topic: 'products',
     icon: 'faqStatus',
-    q: 'What do aimbot and ESP mean on an MW4 listing?',
+    q: '[FAQ question] What do feature labels mean?',
     a: a(
-      `They are general labels for aim assistance and player visuals. Read ${link('MW4 cheat features explained', MW4_ROUTES.blogFeatures)} before you compare checkout pages.`,
+      `[FAQ answer] Placeholder answer with a link to ${link('Javelin anti-cheat explainer', SITE_ROUTES.blogJavelin)}.`,
     ),
   },
   {
     id: 'requirements',
     topic: 'setup',
     icon: 'faqDiscordHelp',
-    q: 'Where should I check MW4 PC requirements?',
+    q: '[FAQ question] Where are PC requirements listed?',
     a: a(
-      `Use the seller checklist, our ${link('MW4 PC setup requirements guide', MW4_ROUTES.blogSetup)}, and the ${link('compatibility forum', MW4_ROUTES.forumCompatibility)}.`,
+      `[FAQ answer] Placeholder answer linking to ${link('Cloud DMA explainer', SITE_ROUTES.blogCloudDma)} and the ${link('Cloud DMA compatibility thread', SITE_ROUTES.forumCloudDma)}.`,
     ),
   },
   {
     id: 'detection',
     topic: 'safety',
     icon: 'faqComparePlans',
-    q: 'Are MW4 cheats detected or ban-proof?',
+    q: '[FAQ question] Are third-party tools detected?',
     a: a(
-      `No third-party tool is ban-proof. Read ${link('how RICOCHET detects cheats', MW4_ROUTES.blogRicochet)} and discuss experiences in the ${link('detection forum', MW4_ROUTES.forumDetection)}.`,
+      `[FAQ answer] Placeholder safety answer with ${link('[Link label] anti-cheat guide', SITE_ROUTES.blogAntiCheat)} and ${link('[Link label] detection thread', SITE_ROUTES.forumDetection)}.`,
     ),
-  },
-  {
-    id: 'support',
-    topic: 'setup',
-    icon: 'faqDiscordHelp',
-    q: 'How do I contact support about this website?',
-    a: a(`Email support@${SITE_DOMAIN} for site corrections. Order issues belong to the inbox on your checkout receipt.`),
   },
 ];
 
 export const SITE_FAQ_SECTION_COPY = {
   eyebrow: 'FAQ',
-  title: 'MW4 cheats frequently asked questions',
-  subtitle: 'Short answers with links to guides, product pages, and community threads.',
+  title: '[Section title] Frequently asked questions',
+  subtitle: '[Section paragraph] Placeholder FAQ intro with links to guides and community threads.',
 } as const;
 
 export const CONTEXTUAL_FAQ_SECTION_COPY = {
   eyebrow: 'FAQ',
-  title: 'Questions on this page',
-  subtitle: 'Filtered to topics that match the guide you are reading.',
+  title: '[Section title] Questions on this page',
+  subtitle: '[Section paragraph] Placeholder contextual FAQ intro.',
 } as const;
 
 export const SITE_FAQ_FILTER_TOPICS = ['all', 'setup', 'products', 'safety'] as const;

@@ -1,12 +1,13 @@
 import { expect, test } from '@playwright/test';
 
+/** Representative HacksApex page types for Lenis/GSAP checks. */
 const routes = [
   { name: 'home', path: '/' },
-  { name: 'product', path: '/mw4-cheats/' },
+  { name: 'cloud-dma', path: '/apex-legends-cloud-dma/' },
   { name: 'blog-hub', path: '/blog/' },
-  { name: 'article', path: '/blog/mw4-cheat-features/' },
+  { name: 'article', path: '/blog/what-is-apex-legends-aimbot/' },
+  { name: 'forum-hub', path: '/forum/' },
   { name: 'checkout-hub', path: '/go/' },
-  { name: 'faq', path: '/faq/' },
 ];
 
 function collectConsoleErrors(page: import('@playwright/test').Page) {
@@ -55,7 +56,7 @@ test.describe('motion — prefers-reduced-motion', () => {
 
   test('main content visible without animation state', async ({ page }) => {
     await page.emulateMedia({ reducedMotion: 'reduce' });
-    await page.goto('/mw4-cheats/', { waitUntil: 'networkidle' });
+    await page.goto('/apex-legends-cloud-dma/', { waitUntil: 'networkidle' });
     const h2 = page.locator('[data-content-body] h2').first();
     if ((await h2.count()) > 0) {
       await expect(h2).toBeVisible();

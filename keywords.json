@@ -1,21 +1,23 @@
 {
-  "website": "mw4-cheat.com",
+  "website": "hacksapex.org",
   "language": "en-US",
   "market": "United States",
-  "seo_strategy": "One primary keyword per page. No competing synonym URLs.",
+  "seo_strategy": "One primary keyword per page. Homepage owns Apex hacks/cheats commercial intent.",
   "pages": [
-    { "path": "/", "primary_keyword": "MW4 cheat provider", "intent": "commercial investigation" },
-    { "path": "/mw4-cheats/", "primary_keyword": "MW4 cheats", "intent": "transactional" },
-    { "path": "/best-mw4-cheats/", "primary_keyword": "best MW4 cheats", "intent": "commercial investigation" },
-    { "path": "/blog/", "primary_keyword": "MW4 cheat guides", "intent": "informational" },
-    { "path": "/blog/mw4-cheat-features/", "primary_keyword": "MW4 cheat features", "intent": "informational" },
-    { "path": "/blog/mw4-cheat-setup-guide/", "primary_keyword": "how to set up MW4 cheats", "intent": "informational" },
-    { "path": "/blog/mw4-esp-explained/", "primary_keyword": "MW4 ESP explained", "intent": "informational" },
-    { "path": "/blog/mw4-ricochet-detection/", "primary_keyword": "how RICOCHET detects cheats", "intent": "informational" },
-    { "path": "/forum/", "primary_keyword": "MW4 cheat community", "intent": "community" },
-    { "path": "/forum/mw4-cheat-compatibility/", "primary_keyword": "MW4 cheats compatibility", "intent": "community" },
-    { "path": "/forum/mw4-cheat-detection/", "primary_keyword": "are MW4 cheats detected", "intent": "community" },
-    { "path": "/forum/mw4-cheat-troubleshooting/", "primary_keyword": "MW4 cheats not working", "intent": "community" },
-    { "path": "/faq/", "primary_keyword": "MW4 cheats FAQ", "intent": "informational" }
+    { "path": "/", "primary_keyword": "Apex Legends hacks", "intent": "commercial" },
+    { "path": "/apex-legends-cloud-dma/", "primary_keyword": "Cloud DMA for Apex Legends", "intent": "commercial investigation" },
+    { "path": "/apex-legends-cheats-review/", "primary_keyword": "Apex Legends cheats review", "intent": "commercial investigation" },
+    { "path": "/blog/", "primary_keyword": "Apex Legends guides", "intent": "informational" },
+    { "path": "/blog/apex-legends-javelin-anticheat-explained/", "primary_keyword": "Apex Legends Javelin anti-cheat", "intent": "informational" },
+    { "path": "/blog/can-you-get-banned-for-apex-legends-cheats/", "primary_keyword": "Apex Legends cheat ban risk", "intent": "informational" },
+    { "path": "/blog/what-is-apex-legends-aimbot/", "primary_keyword": "Apex Legends aimbot explained", "intent": "informational" },
+    { "path": "/blog/apex-legends-esp-explained/", "primary_keyword": "Apex Legends ESP explained", "intent": "informational" },
+    { "path": "/blog/what-is-cloud-dma/", "primary_keyword": "What is Cloud DMA", "intent": "informational" },
+    { "path": "/blog/apex-account-ban-vs-hwid-ban/", "primary_keyword": "Apex account ban vs HWID ban", "intent": "informational" },
+    { "path": "/forum/", "primary_keyword": "Apex Legends cheats forum", "intent": "community" },
+    { "path": "/forum/apex-cheat-detection-reports/", "primary_keyword": "Apex Legends cheat detection reports", "intent": "community" },
+    { "path": "/forum/apex-cloud-dma-compatibility/", "primary_keyword": "Apex Legends Cloud DMA compatibility", "intent": "community" },
+    { "path": "/forum/apex-hwid-spoofer-compatibility/", "primary_keyword": "Apex Legends HWID spoofer compatibility", "intent": "community" },
+    { "path": "/forum/apex-ban-appeal-questions/", "primary_keyword": "Apex Legends ban appeal questions", "intent": "community" }
   ]
 }

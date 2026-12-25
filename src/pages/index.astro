@@ -20,14 +20,14 @@ const jsonLd = [
     url: '/',
   }),
   itemListSchema([
-    { name: 'MW4 cheats', url: '/mw4-cheats/' },
-    { name: 'MW4 help center', url: '/faq/' },
+    { name: 'Cloud DMA for Apex Legends', url: '/apex-legends-cloud-dma/' },
+    { name: 'Apex Legends cheats review', url: '/apex-legends-cheats-review/' },
   ]),
   ...jsonLdForContentPage({
     route: '/',
     seoTitle: home.title,
     metaDescription: home.description,
-    schemaTypes: ['BreadcrumbList'],
+    schemaTypes: ['BreadcrumbList', 'Product'],
   }),
   ...(homeFaqs.length >= 2 ? [faqPageSchemaFromPairs(homeFaqs)] : []),
 ];

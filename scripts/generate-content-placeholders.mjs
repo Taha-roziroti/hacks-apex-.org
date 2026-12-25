@@ -65,7 +65,7 @@ const root = process.cwd();
 writeSet(root, ROUTES);
 writeSet(path.join(root, 'Website_Template'), TEMPLATE_ROUTES);
 
-const legacyNames = ['r6-esp.md', 'r6-aimbot.md', 'r6-cheat-pricing.md', 'r6-cheat-requirements.md'];
+const legacyNames = ['legacy-esp.md', 'legacy-aimbot.md', 'legacy-pricing.md', 'legacy-requirements.md'];
 for (const name of legacyNames) {
   const p = path.join(root, 'content', 'pages', name);
   if (fs.existsSync(p)) fs.unlinkSync(p);

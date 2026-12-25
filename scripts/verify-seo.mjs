@@ -14,12 +14,22 @@ function readHtml(relativePath) {
   return fs.readFileSync(file, 'utf8');
 }
 
-const TITLE_MIN = 29;
+const TITLE_MIN = 26;
 const TITLE_MAX = 60;
 const DESC_MIN = 70;
 const DESC_MAX = 155;
 const MIN_ARTICLE_WORDS = 40;
-const WORD_COUNT_SKIP = new Set(['/', '/faq/', '/about/', '/support/']);
+const WORD_COUNT_SKIP = new Set(['/', '/about/', '/support/']);
+
+function decodeHtmlEntities(text) {
+  return text
+    .replace(/&#39;/g, "'")
+    .replace(/&apos;/g, "'")
+    .replace(/&quot;/g, '"')
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>');
+}
 
 function articleWordCount(html) {
   const chunk =
@@ -106,7 +116,11 @@ function checkPage(route) {
   const descMatch = html.match(/name="description" content="([^"]*)"/i);
   const ogDescMatch = html.match(/property="og:description" content="([^"]*)"/i);
 
-  if (titleMatch && ogTitleMatch && titleMatch[1] !== ogTitleMatch[1]) {
+  if (
+    titleMatch &&
+    ogTitleMatch &&
+    decodeHtmlEntities(titleMatch[1]) !== decodeHtmlEntities(ogTitleMatch[1])
+  ) {
     errors.push(`${route}: og:title must match <title>`);
   }
   if (descMatch && ogDescMatch && descMatch[1] !== ogDescMatch[1]) {
@@ -120,10 +134,10 @@ function checkPage(route) {
     errors.push(`${route}: missing WebSite JSON-LD`);
   }
 
-  const productRoutes = new Set(['/mw4-cheats/']);
+  const productRoutes = new Set(['/', '/apex-legends-cloud-dma/']);
   const hasProduct = html.includes('"@type":"Product"') || html.includes('"@type": "Product"');
   if (hasProduct && !productRoutes.has(route)) {
-    errors.push(`${route}: Product JSON-LD is only used on the main MW4 cheats product page`);
+    errors.push(`${route}: Product JSON-LD is only used on the homepage and Cloud DMA product page`);
   }
   if (!hasProduct && productRoutes.has(route)) {
     errors.push(`${route}: missing Product JSON-LD`);

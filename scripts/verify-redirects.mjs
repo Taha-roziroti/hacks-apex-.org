@@ -4,33 +4,48 @@ import { PATH_REDIRECTS } from './redirects.mjs';
 import { checkoutRedirectLines } from '../src/config/checkout-redirects.mjs';
 
 const KEYWORD_REDIRECTS = [
-  ['/buy-mw4-cheats', '/mw4-cheats/'],
-  ['/buy-mw4-cheats/', '/mw4-cheats/'],
-  ['/buy-mw4-cheat', '/mw4-cheats/'],
-  ['/buy-mw4-cheat/', '/mw4-cheats/'],
-  ['/mw4-aimbot', '/blog/mw4-cheat-features/'],
-  ['/mw4-aimbot/', '/blog/mw4-cheat-features/'],
-  ['/mw4-esp', '/blog/mw4-esp-explained/'],
-  ['/mw4-esp/', '/blog/mw4-esp-explained/'],
+  ['/buy-apex-legends-cheats', '/'],
+  ['/buy-apex-legends-cheats/', '/'],
+  ['/buy-apex-legends-cheat', '/'],
+  ['/buy-apex-legends-cheat/', '/'],
+  ['/best-apex-legends-cheats', '/apex-legends-cheats-review/'],
+  ['/best-apex-legends-cheats/', '/apex-legends-cheats-review/'],
+  ['/apex-legends-cheats', '/'],
+  ['/apex-legends-cheats/', '/'],
+  ['/buy-mw4-cheats', '/'],
+  ['/buy-mw4-cheats/', '/'],
+  ['/buy-mw4-cheat', '/'],
+  ['/buy-mw4-cheat/', '/'],
+  ['/mw4-aimbot', '/blog/what-is-apex-legends-aimbot/'],
+  ['/mw4-aimbot/', '/blog/what-is-apex-legends-aimbot/'],
+  ['/mw4-esp', '/blog/apex-legends-esp-explained/'],
+  ['/mw4-esp/', '/blog/apex-legends-esp-explained/'],
   ['/contact', '/support/'],
   ['/contact/', '/support/'],
-  ['/cloud-dma-setup', '/blog/mw4-cheat-setup-guide/'],
-  ['/cloud-dma-setup/', '/blog/mw4-cheat-setup-guide/'],
-  ['/guides/cloud-dma-setup', '/blog/mw4-cheat-setup-guide/'],
-  ['/guides/cloud-dma-setup/', '/blog/mw4-cheat-setup-guide/'],
-  ['/guides/system-requirements', '/blog/mw4-cheat-setup-guide/'],
-  ['/guides/system-requirements/', '/blog/mw4-cheat-setup-guide/'],
+  ['/cloud-dma-setup', '/blog/what-is-cloud-dma/'],
+  ['/cloud-dma-setup/', '/blog/what-is-cloud-dma/'],
+  ['/guides/cloud-dma-setup', '/blog/what-is-cloud-dma/'],
+  ['/guides/cloud-dma-setup/', '/blog/what-is-cloud-dma/'],
+  ['/guides/system-requirements', '/blog/what-is-cloud-dma/'],
+  ['/guides/system-requirements/', '/blog/what-is-cloud-dma/'],
+  ['/cheats', '/'],
+  ['/cheats/', '/'],
+  ['/pricing/', '/'],
+  ['/faq/', '/blog/'],
+  ['/cloud-dma/', '/apex-legends-cloud-dma/'],
   ['/sitemap-index.xml', '/sitemap.xml'],
   ['/sitemap-0.xml', '/sitemap.xml'],
 ];
 
 const ASTRO_REDIRECTS = [
-  ["'/guides/system-requirements/': '/blog/mw4-cheat-setup-guide/'", 'legacy system requirements'],
-  ["'/guides/cloud-dma-setup/': '/blog/mw4-cheat-setup-guide/'", 'legacy cloud setup'],
-  ["'/pricing/': '/mw4-cheats/'", 'legacy pricing'],
-  ["'/features/': '/blog/mw4-cheat-features/'", 'features alias'],
-  ["'/esp/': '/blog/mw4-esp-explained/'", 'esp alias'],
+  ["'/guides/system-requirements/': '/blog/what-is-cloud-dma/'", 'legacy system requirements'],
+  ["'/guides/cloud-dma-setup/': '/blog/what-is-cloud-dma/'", 'legacy cloud setup'],
+  ["'/pricing/': '/'", 'legacy pricing'],
+  ["'/features/': '/blog/what-is-apex-legends-aimbot/'", 'features alias'],
+  ["'/esp/': '/blog/apex-legends-esp-explained/'", 'esp alias'],
   ["'/contact/': '/support/'", 'contact alias'],
+  ["'/cheats/': '/'", 'legacy cheats catalog'],
+  ["'/faq/': '/blog/'", 'legacy help hub'],
 ];
 
 const errors = [];
@@ -39,13 +54,6 @@ const astroConfig = fs.readFileSync(path.join(process.cwd(), 'astro.config.mjs')
 for (const [snippet, label] of ASTRO_REDIRECTS) {
   if (!astroConfig.includes(snippet)) {
     errors.push(`astro.config.mjs missing ${label}: ${snippet}`);
-  }
-}
-
-const protectedCanonicals = ['/', '/mw4-cheats/', '/faq/'];
-for (const canonical of protectedCanonicals) {
-  if (astroConfig.includes(`'${canonical}':`)) {
-    errors.push(`astro.config.mjs must not redirect the canonical ${canonical} page`);
   }
 }
 

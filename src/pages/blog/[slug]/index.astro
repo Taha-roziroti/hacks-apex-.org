@@ -2,6 +2,8 @@
 import { getCollection } from 'astro:content';
 import MarkdownSeoPage from '../../../components/content/MarkdownSeoPage.astro';
 import { guideArticleSchema } from '../../../utils/schema';
+import { getPageSeoEntry } from '../../../config/pageSeo';
+import { blogPosts } from '../../../data/blog/posts';
 
 export async function getStaticPaths() {
   const pages = await getCollection('pages');
@@ -11,7 +13,7 @@ export async function getStaticPaths() {
       return data.slug?.startsWith('/blog/') && data.slug !== '/blog/';
     })
     .map((page) => {
-      const data = page.data as { slug: string; title: string; description: string };
+      const data = page.data as { slug: string };
       const stem = data.slug.replace(/^\/blog\//, '').replace(/\/$/, '');
       return { params: { slug: stem } };
     });
@@ -19,13 +21,18 @@ export async function getStaticPaths() {
 
 const { slug } = Astro.params;
 const route = `/blog/${slug}/`;
+const seo = getPageSeoEntry(route);
+const meta = blogPosts.find((p) => p.slug === slug);
+const title = seo?.title ?? meta?.title ?? 'Apex Legends guide';
+const description = seo?.description ?? meta?.desc ?? '';
+const datePublished = meta?.date ?? '2026-10-01';
 
 const extraJsonLd = [
   guideArticleSchema({
-    name: `MW4 blog: ${slug}`,
-    description: 'MW4 cheat guide article.',
+    name: title,
+    description,
     url: route,
-    datePublished: '2026-03-01',
+    datePublished,
     articleType: 'BlogPosting',
   }),
 ];
@@ -35,8 +42,8 @@ const extraJsonLd = [
   id={route}
   breadcrumbs={[
     { name: 'Home', path: '/' },
-    { name: 'Help center', path: '/faq/#help-guides' },
-    { name: 'Article', path: route },
+    { name: 'Apex Legends guides', path: '/blog/' },
+    { name: title, path: route },
   ]}
   useProductShell={false}
   extraJsonLd={extraJsonLd}

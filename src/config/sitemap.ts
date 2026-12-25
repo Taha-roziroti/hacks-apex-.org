@@ -46,16 +46,14 @@ export function sitemapSerialize(item: SitemapItem): SitemapItem | undefined {
     return item;
   }
 
-  if (
-    path === '/mw4-cheats/'
-  ) {
+  if (path === '/apex-legends-cloud-dma/') {
     item.priority = 0.9;
     item.changefreq = 'weekly';
     return item;
   }
 
-  if (path === '/review/' || path === '/trainer-alternatives/') {
-    item.priority = 0.8;
+  if (path === '/apex-legends-cheats-review/') {
+    item.priority = 0.85;
     item.changefreq = 'monthly';
     return item;
   }

@@ -1,34 +1,37 @@
 /** Site-wide marketing defaults. */
 
-export const PLACEHOLDER_IMAGE = '/images/gameplay/mw4-gameplay-esp-xylo.webp';
+export const PLACEHOLDER_IMAGE = '/images/showcase/placeholder-16x9.webp';
 export const AFFILIATE_LINK_PLACEHOLDER = 'AFFILIATE_LINK_PLACEHOLDER';
 export const DISCORD_LINK_PLACEHOLDER = 'DISCORD_LINK_PLACEHOLDER';
 
 export const PLACEHOLDER_COPY = {
-  title: 'MW4 Cheat Provider | Private MW4 Cheats for PC',
-  eyebrow: 'Modern Warfare 4 · PC',
+  title: 'Apex Legends Hacks for PC | Features & Details',
+  eyebrow: 'Apex Legends · PC software research',
   subtitle:
-    'Explore MW4 cheat features, PC requirements, and product details before you choose third-party software.',
-  feature: 'MW4 software overview',
-  cta: 'View MW4 cheats',
-  productName: 'MW4 cheats',
-  siteName: 'MW4 Cheat Provider',
+    'Explore published Apex Legends software details, Cloud DMA requirements, compatibility notes, and account risks before visiting the provider.',
+  feature: 'Apex Legends software overview',
+  cta: 'View checkout options',
+  productName: 'Apex Legends software',
+  siteName: 'HacksApex',
 } as const;
 
-export const MW4_ROUTES = {
+export const SITE_ROUTES = {
   home: '/',
-  cheats: '/mw4-cheats/',
-  compare: '/mw4-cheats/',
+  cloudDma: '/apex-legends-cloud-dma/',
+  hwidSpoofer: '/apex-legends-hwid-spoofer/',
+  review: '/apex-legends-cheats-review/',
   blog: '/blog/',
-  faq: '/faq/',
+  blogJavelin: '/blog/apex-legends-javelin-anticheat-explained/',
+  blogBanRisk: '/blog/can-you-get-banned-for-apex-legends-cheats/',
+  blogAimbot: '/blog/what-is-apex-legends-aimbot/',
+  blogEsp: '/blog/apex-legends-esp-explained/',
+  blogCloudDma: '/blog/what-is-cloud-dma/',
+  blogHwidBan: '/blog/apex-account-ban-vs-hwid-ban/',
   forum: '/forum/',
-  blogFeatures: '/blog/mw4-cheat-features/',
-  blogSetup: '/blog/mw4-cheat-setup-guide/',
-  blogEsp: '/blog/mw4-esp-explained/',
-  blogRicochet: '/blog/mw4-ricochet-detection/',
-  forumCompatibility: '/forum/mw4-cheat-compatibility/',
-  forumDetection: '/forum/mw4-cheat-detection/',
-  forumTroubleshooting: '/forum/mw4-cheat-troubleshooting/',
-  skinChanger: '/skin-changer-cheats/',
-  gameAccounts: '/game-accounts/',
+  forumDetection: '/forum/apex-cheat-detection-reports/',
+  forumCloudDma: '/forum/apex-cloud-dma-compatibility/',
+  forumHwid: '/forum/apex-hwid-spoofer-compatibility/',
+  forumAppeals: '/forum/apex-ban-appeal-questions/',
+  support: '/support/',
+  about: '/about/',
 } as const;

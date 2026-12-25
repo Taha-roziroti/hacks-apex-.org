@@ -1,47 +1,46 @@
 ---
-title: "Product Support | Discord Assistance"
-description: "Contact product support through Discord for assistance with the products and update-related questions."
+title: "[Page title] Customer support | [Site name]"
+description: "[Page description] Placeholder support contact page. Replace with Discord, email, and escalation steps."
 slug: "/support/"
 ---
 
-# Product Support
+# [H1 headline] support
 
-Product support is provided through Discord.
+[Section paragraph 1] Placeholder copy for **Support** (/support/). Replace before launch.
 
-Use the official support link below to contact the support team about the products.
+[Section paragraph 2] Placeholder copy for **Support** (/support/). Replace before launch.
 
-[IMAGE: Product support artwork]
-Alt text: Gaming software customer support illustration
+[Section paragraph 3] Placeholder copy for **Support** (/support/). Replace before launch.
 
-## Discord Support
+[Section paragraph 4] Placeholder copy for **Support** (/support/). Replace before launch.
 
-Discord is the support channel for the products.
+[Section paragraph 5] Placeholder copy for **Support** (/support/). Replace before launch.
 
-[CONTACT SUPPORT ON DISCORD](DISCORD_LINK_PLACEHOLDER)
+[Section paragraph 6] Placeholder copy for **Support** (/support/). Replace before launch.
 
-## Product Questions
+[Section paragraph 7] Placeholder copy for **Support** (/support/). Replace before launch.
 
-Use Discord for product-related support, including:
+[Section paragraph 8] Placeholder copy for **Support** (/support/). Replace before launch.
 
-- Order and checkout questions after you purchase
-- License activation, key delivery and account access
-- Product setup, configuration and feature questions
-- Patch-day status when MW4 or supported games update
+[Section paragraph 9] Placeholder copy for **Support** (/support/). Replace before launch.
 
-## Patch Updates
+[Section paragraph 10] Placeholder copy for **Support** (/support/). Replace before launch.
 
-Software builds are refreshed after game patches when the relevant product is affected.
+[Section paragraph 11] Placeholder copy for **Support** (/support/). Replace before launch.
 
-1. Watch the [Discord patch announcement feed](DISCORD_LINK_PLACEHOLDER) for downtime windows and go-live notes.
-2. When an update is posted, pull the latest build through the same delivery method tied to your order.
-3. For MW4-specific release timing, see the home page patch updates section and the [troubleshooting thread](/forum/mw4-cheat-troubleshooting/) on the help center.
+[Section paragraph 12] Placeholder copy for **Support** (/support/). Replace before launch.
 
-## Frequently Asked Questions
+[Section paragraph 13] Placeholder copy for **Support** (/support/). Replace before launch.
 
-The FAQ page contains answers about product features, access options, patch updates and available support.
+[Section paragraph 14] Placeholder copy for **Support** (/support/). Replace before launch.
 
-Read the [FAQ and product answers](/faq/).
+## [H2 section title]
 
-## Product Information
+[Section paragraph] Supporting detail for Support.
 
-For MW4 feature information, visit the [MW4 cheats feature list](/mw4-cheats/).
+### [H3 subsection title]
+
+[Section paragraph] Additional placeholder text for layout and SEO checks.
+
+![[Image description]](/images/showcase/placeholder-16x9.webp)
+

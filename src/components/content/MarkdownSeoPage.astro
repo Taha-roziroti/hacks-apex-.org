@@ -39,13 +39,14 @@ const {
 } = Astro.props;
 
 const entry = await loadContentPage(id);
-const data = entry.data as { title: string; description: string; slug: string };
+const data = entry.data as { title: string; description: string; slug: string; robots?: string };
 
 if (!('slug' in data) || !('title' in data) || !('description' in data)) {
   throw new Error(`MarkdownSeoPage requires title, description, and slug: ${id}`);
 }
 
 const slug = data.slug.endsWith('/') || data.slug === '/' ? data.slug : `${data.slug}/`;
+const pageNoindex = noindex || /noindex/i.test(data.robots ?? '');
 const directPanelProduct = checkoutPanelProductId(slug);
 const checkoutProduct: CheckoutProductId =
   checkoutProductProp ?? directPanelProduct ?? 'main-product';
@@ -56,11 +57,8 @@ const { Content } = await render(injectAffiliateLinksInEntry(entry, slug));
 const numberedFaqs = faqItemsFromNumberedHeadings(entry.body);
 const pageFaqs = numberedFaqs.length ? numberedFaqs : faqItemsFromMarkdown(entry.body);
 const PRODUCT_NAMES: Record<string, string> = {
-  '/mw4-cheats/': 'MW4 cheats for PC',
-  '/cloud-dma/': 'Cloud DMA',
-  '/hwid-spoofer/': 'HWID Spoofer',
-  '/skin-changer-cheats/': 'Skin Changer',
-  '/game-accounts/': 'Game Accounts',
+  '/': 'Apex Hacks',
+  '/apex-legends-cloud-dma/': 'Cloud DMA for Apex Legends',
 };
 const productName = PRODUCT_NAMES[slug] ?? data.title;
 const productLd = productJsonLdForRoute(slug, productName, data.description, checkoutProduct);
@@ -79,11 +77,7 @@ const previewWidth = previewShot?.width ?? 1920;
 const previewHeight = previewShot?.height ?? 1080;
 const checkoutChooserIntro = useCheckoutChooser ? checkoutChooserIntroForSlug(slug) : undefined;
 const CONTINUE_LABELS: Record<string, string> = {
-  '/mw4-cheats/': 'Continue to MW4 checkout',
-  '/cloud-dma/': 'Continue to Cloud DMA checkout',
-  '/hwid-spoofer/': 'Continue to HWID checkout',
-  '/skin-changer-cheats/': 'Continue to Skin Changer checkout',
-  '/game-accounts/': 'Continue to Game Accounts checkout',
+  '/apex-legends-cloud-dma/': 'Continue to Cloud DMA checkout',
 };
 const continueLabel = CONTINUE_LABELS[slug] ?? 'Continue to checkout';
 ---
@@ -93,7 +87,7 @@ const continueLabel = CONTINUE_LABELS[slug] ?? 'Continue to checkout';
   description={data.description}
   ogImage={routeOg}
   ogImageAlt={data.title}
-  noindex={noindex}
+  noindex={pageNoindex}
   jsonLd={jsonLd}
   logoAlt={`${data.title} – ${SITE_NAME}`}
 >

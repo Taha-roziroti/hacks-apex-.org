@@ -34,8 +34,8 @@ function injectImages(xml) {
         ? SITEMAP_IMAGES[pathname]
         : [
             {
-              loc: `${SITE_URL}/images/gameplay/mw4-gameplay-esp-xylo.webp`,
-              title: 'MW4 cheat provider showcase',
+              loc: `${SITE_URL}/images/showcase/placeholder-16x9.webp`,
+              title: '[Image description] Sitemap placeholder',
             },
           ];
     if (block.includes('image:image')) return block;

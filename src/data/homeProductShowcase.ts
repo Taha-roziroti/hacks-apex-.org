@@ -1,6 +1,5 @@
-/** Home page product rows: copy + 16×9 visual beside each offering. */
-
-import { GAMEPLAY_IMAGES } from './gameplayImages';
+import { PLACEHOLDER_IMAGE, SITE_ROUTES } from './placeholders';
+import { PRODUCT_STILLS } from './productImages';
 
 export interface HomeProductShowcaseRow {
   id: string;
@@ -12,74 +11,36 @@ export interface HomeProductShowcaseRow {
   alt: string;
   width: number;
   height: number;
-  /** Serve raster as-is (no width suffix srcset). */
   direct?: boolean;
 }
 
+const reviewStill = PRODUCT_STILLS.espGlowTracers;
+
 export const HOME_PRODUCT_SHOWCASE: HomeProductShowcaseRow[] = [
   {
-    id: 'mw4-cheats',
-    title: 'MW4 cheat modules',
-    description:
-      'PC game software with aimbot, triggerbot, player ESP, 2D radar, loot information and additional in-game visual functions.',
-    href: '/mw4-cheats/',
-    linkLabel: 'Explore MW4 cheat modules',
-    image: GAMEPLAY_IMAGES.espXylo,
-    alt: 'MW4 gameplay screenshot showing ESP boxes and targeting overlays',
-    width: 1920,
-    height: 1080,
-    direct: true,
-  },
-  {
-    id: 'hwid-spoofer',
-    title: 'HWID spoofer suite',
-    description:
-      'Hardware identifier tooling with spoofing for disk serials, MAC addresses, GPU IDs and an included cleaner.',
-    href: '/hwid-spoofer/',
-    linkLabel: 'View the hardware identifier tool',
-    image: GAMEPLAY_IMAGES.zadeyoMisc,
-    alt: 'MW4 software misc menu with system and utility-related toggles',
-    width: 1920,
-    height: 1080,
-    direct: true,
-  },
-  {
     id: 'cloud-dma',
-    title: 'Cloud DMA stack',
+    title: 'Cloud DMA for Apex Legends',
     description:
-      'Infrastructure built around a Hyper-V virtual environment and an encrypted activation service for remote DMA workflows.',
-    href: '/cloud-dma/',
-    linkLabel: 'Explore the Cloud DMA layer',
-    image: GAMEPLAY_IMAGES.trueFox,
-    alt: 'External MW4 client gameplay screenshot used for Cloud DMA overview',
+      'Single-PC Hyper-V infrastructure, Windows requirements, and separate GREENWARD, Static Server, and AWS dependencies described by the provider.',
+    href: SITE_ROUTES.cloudDma,
+    linkLabel: 'Open Cloud DMA specifications',
+    image: PLACEHOLDER_IMAGE,
+    alt: 'Placeholder preview for Cloud DMA specifications',
     width: 1920,
     height: 1080,
     direct: true,
   },
   {
-    id: 'skin-changer',
-    title: 'Skin changer catalog',
+    id: 'review',
+    title: 'Apex Legends cheats review',
     description:
-      'Cosmetic customization with premium weapon skins, character outfits and rare knife variants across supported titles.',
-    href: '/skin-changer-cheats/',
-    linkLabel: 'See cosmetic customization options',
-    image: GAMEPLAY_IMAGES.xylo2,
-    alt: 'MW4 gameplay screenshot highlighting in-match loadout and weapon visuals',
-    width: 1920,
-    height: 1080,
-    direct: true,
-  },
-  {
-    id: 'game-accounts',
-    title: 'Ready-made accounts',
-    description:
-      'Ready-made gaming accounts in ranked, leveled and starter options. Inventory rotates as new stock becomes available.',
-    href: '/game-accounts/',
-    linkLabel: 'Browse ready-made game accounts',
-    image: GAMEPLAY_IMAGES.anyway,
-    alt: 'MW4 match gameplay screenshot illustrating ready-to-play account sessions',
-    width: 1920,
-    height: 1080,
+      'Evaluation-focused walkthrough of advertised features, infrastructure requirements, and compatibility risks—not a duplicate sales pitch.',
+    href: SITE_ROUTES.review,
+    linkLabel: 'Read the evaluation write-up',
+    image: reviewStill.src,
+    alt: reviewStill.alt,
+    width: reviewStill.width,
+    height: reviewStill.height,
     direct: true,
   },
 ];

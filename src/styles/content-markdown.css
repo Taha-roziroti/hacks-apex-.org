@@ -124,6 +124,11 @@
   background: color-mix(in oklab, var(--muted) 25%, transparent);
 }
 
+.content-markdown :where(img[src*='cloud-dma-dashboard']) {
+  object-fit: contain;
+  background: color-mix(in oklab, var(--card) 80%, transparent);
+}
+
 .content-markdown :where(p:has(+ img)) {
   margin-bottom: 0.65rem;
 }

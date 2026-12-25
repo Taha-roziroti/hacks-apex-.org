@@ -1,29 +1,46 @@
 ---
-title: "About MW4 Cheat Provider | Independent PC guides"
-description: "Learn who publishes mw4-cheat.com, how product pages are maintained, and where to report corrections or order issues."
+title: "[Page title] About the publisher | [Site name]"
+description: "[Page description] Placeholder about page describing this independent site. Replace with legal entity details."
 slug: "/about/"
 ---
 
-# About this site
+# [H1 headline] about
 
-MW4 Cheat Provider is an independent information site for PC players researching Modern Warfare 4 third-party software. We are not Activision, Microsoft, or the checkout vendor.
+[Section paragraph 1] Placeholder copy for **About** (/about/). Replace before launch.
 
-## What we publish
+[Section paragraph 2] Placeholder copy for **About** (/about/). Replace before launch.
 
-Product pages describe MW4 cheats, HWID spoofing, Cloud DMA, skin changers, and ready-made accounts with links to the official checkout partner. Guides and community threads live in the [MW4 help center](/faq/).
+[Section paragraph 3] Placeholder copy for **About** (/about/). Replace before launch.
 
-## How we handle screenshots
+[Section paragraph 4] Placeholder copy for **About** (/about/). Replace before launch.
 
-Gameplay and menu images on this site come from supplied test captures. Alt text describes what each still shows. When a patch changes menus or UI, we replace outdated visuals and adjust copy.
+[Section paragraph 5] Placeholder copy for **About** (/about/). Replace before launch.
 
-## Checkout and pricing
+[Section paragraph 6] Placeholder copy for **About** (/about/). Replace before launch.
 
-Durations and totals are chosen on the partner checkout page. This site does not store card data or list binding prices in guides.
+[Section paragraph 7] Placeholder copy for **About** (/about/). Replace before launch.
 
-## Support boundaries
+[Section paragraph 8] Placeholder copy for **About** (/about/). Replace before launch.
 
-Email **support@mw4-cheat.com** for broken links, typos, or accessibility issues on this domain. License delivery, refunds, and HWID resets go through the inbox on your checkout receipt.
+[Section paragraph 9] Placeholder copy for **About** (/about/). Replace before launch.
 
-## Corrections
+[Section paragraph 10] Placeholder copy for **About** (/about/). Replace before launch.
 
-Report factual errors on any page through the [support hub](/support/). We update indexed guides when product listings change.
+[Section paragraph 11] Placeholder copy for **About** (/about/). Replace before launch.
+
+[Section paragraph 12] Placeholder copy for **About** (/about/). Replace before launch.
+
+[Section paragraph 13] Placeholder copy for **About** (/about/). Replace before launch.
+
+[Section paragraph 14] Placeholder copy for **About** (/about/). Replace before launch.
+
+## [H2 section title]
+
+[Section paragraph] Supporting detail for About.
+
+### [H3 subsection title]
+
+[Section paragraph] Additional placeholder text for layout and SEO checks.
+
+![[Image description]](/images/showcase/placeholder-16x9.webp)
+

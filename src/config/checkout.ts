@@ -18,8 +18,14 @@ export const CHECKOUT_SLUG_TO_PRODUCT = Object.fromEntries(
   Object.entries(CHECKOUT_SLUGS).map(([product, slug]) => [slug, product as CheckoutProduct]),
 ) as Record<string, CheckoutProduct>;
 
-/** Final checkout URL for one product. Duration is chosen on that page, not here. */
+/** Internal bridge path → instant redirect to partner checkout (see `resolveGoBridgeRedirect`). */
 export function checkoutPath(product: CheckoutProduct = 'mainProduct'): string {
+  const slug = CHECKOUT_SLUGS[product] ?? CHECKOUT_SLUGS.mainProduct;
+  return `/go/${slug}/`;
+}
+
+/** Partner URL for structured data only (not used in visible buy buttons). */
+export function checkoutPartnerUrl(product: CheckoutProduct = 'mainProduct'): string {
   return CHECKOUT[product] ?? CHECKOUT.mainProduct;
 }
 
@@ -95,6 +101,9 @@ export function resolveCheckoutHref(href: string): string {
   }
   if (href.includes('%2Fproducts%2Fugc') || href.includes('/products/ugc')) {
     return checkoutPath('ugc');
+  }
+  if (href.includes('%2Fproducts%2Fapex-legends') || href.includes('/products/apex-legends')) {
+    return checkoutPath('mainProduct');
   }
 
   return href;

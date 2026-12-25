@@ -1,3 +1,64 @@
 ---
-return Astro.redirect('/faq/', 301);
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { forumPosts } from '../../data/forum';
+import { getPageSeoEntry } from '../../config/pageSeo';
+import { loadContentPage } from '../../utils/loadContentPage';
+import { render } from 'astro:content';
+import { injectAffiliateLinksInEntry } from '../../utils/affiliateLinks';
+import {
+  breadcrumbSchema,
+  collectionPageSchema,
+  itemListSchema,
+  webPageSchema,
+} from '../../utils/schema';
+import { ogImageForPath } from '../../data/site';
+import { withTrailingSlash } from '../../utils/path';
+
+const seo = getPageSeoEntry('/forum/')!;
+const entry = await loadContentPage('/forum/');
+const data = entry.data as { title: string; description: string };
+const { Content } = await render(injectAffiliateLinksInEntry(entry, '/forum/'));
+
+const breadcrumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Apex forum', path: '/forum/' },
+];
+
+const jsonLd = [
+  webPageSchema({ name: data.title, description: data.description, url: '/forum/' }),
+  collectionPageSchema({ name: data.title, description: data.description, url: '/forum/' }),
+  itemListSchema(forumPosts.map((p) => ({ name: p.title, url: `/forum/${p.slug}/` }))),
+  breadcrumbSchema(breadcrumbs),
+];
 ---
+
+<BaseLayout title={seo.title} description={seo.description} ogImage={ogImageForPath('/forum/')} jsonLd={jsonLd}>
+  <article class="py-10 md:py-14">
+    <div class="mx-auto max-w-6xl px-5">
+      <Breadcrumbs items={breadcrumbs} class="mb-8" />
+      <header class="max-w-3xl sr-only">
+        <p>{seo.description}</p>
+      </header>
+      <article class="content-markdown mt-2 max-w-3xl" data-content-body>
+        <Content />
+      </article>
+      <ul class="mt-12 grid gap-4 sm:grid-cols-2" data-reveal-stagger>
+        {
+          forumPosts.map((post) => (
+            <li>
+              <a
+                href={withTrailingSlash(`/forum/${post.slug}`)}
+                class="block rounded-xl border border-border bg-card/50 p-5 transition-colors hover:border-primary/40"
+              >
+                <p class="text-xs font-medium uppercase tracking-wider text-muted-foreground">{post.category}</p>
+                <p class="mt-2 text-lg font-semibold text-foreground">{post.title}</p>
+                <p class="mt-2 text-sm text-muted-foreground">{post.excerpt}</p>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </article>
+</BaseLayout>

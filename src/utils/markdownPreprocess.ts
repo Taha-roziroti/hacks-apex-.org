@@ -1,18 +1,14 @@
-const IMAGE_PLACEHOLDER = '/images/gameplay/mw4-gameplay-esp-xylo.webp';
+const IMAGE_PLACEHOLDER = '/images/showcase/placeholder-16x9.webp';
 
-/** Convert [IMAGE: ...] + Alt text lines into markdown images; leave [NEEDS INFO] intact. */
-export function preprocessMarkdownBody(body: string): string {
-  let out = body.replace(
-    /\[IMAGE: [^\]]+\]\r?\nAlt text: ([^\r\n]+)/g,
-    `![$1](${IMAGE_PLACEHOLDER})`,
-  );
-  const homeHero =
-    /!\[Modern Warfare 4 gameplay artwork for MW4 cheat software\]\([^)]+\)/;
-  if (homeHero.test(out)) {
-    out = out.replace(
-      homeHero,
-      '![Modern Warfare 4 gameplay artwork for MW4 cheat software](/images/hero/mw4-cheat-provider-mark.png)',
-    );
+/** Normalize legacy markdown image tokens before render. */
+export function preprocessMarkdownBody(body: string, _pageId?: string): string {
+  if (!body) return body;
+
+  const legacyHero =
+    /!\[[^\]]*]\([^)]*gameplay[^)]*\)/i;
+  if (legacyHero.test(body)) {
+    return body.replace(legacyHero, `![[Image description]](${IMAGE_PLACEHOLDER})`);
   }
-  return out;
+
+  return body;
 }

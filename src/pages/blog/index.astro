@@ -1,3 +1,58 @@
 ---
-return Astro.redirect('/faq/', 301);
+import '../../styles/blog-pages.css';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import BlogCard from '../../components/BlogCard.astro';
+import { blogPosts } from '../../data/blog/posts';
+import { getPageSeoEntry } from '../../config/pageSeo';
+import { loadContentPage } from '../../utils/loadContentPage';
+import { render } from 'astro:content';
+import { injectAffiliateLinksInEntry } from '../../utils/affiliateLinks';
+import {
+  breadcrumbSchema,
+  collectionPageSchema,
+  itemListSchema,
+  webPageSchema,
+} from '../../utils/schema';
+import { ogImageForPath } from '../../data/site';
+
+const seo = getPageSeoEntry('/blog/')!;
+const entry = await loadContentPage('/blog/');
+const data = entry.data as { title: string; description: string };
+const { Content } = await render(injectAffiliateLinksInEntry(entry, '/blog/'));
+
+const breadcrumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Apex Legends guides', path: '/blog/' },
+];
+
+const jsonLd = [
+  webPageSchema({ name: data.title, description: data.description, url: '/blog/' }),
+  collectionPageSchema({ name: data.title, description: data.description, url: '/blog/' }),
+  itemListSchema(blogPosts.map((p) => ({ name: p.title, url: `/blog/${p.slug}/` }))),
+  breadcrumbSchema(breadcrumbs),
+];
+
+const featured = blogPosts.find((p) => p.featured) ?? blogPosts[0];
+const rest = blogPosts.filter((p) => p.slug !== featured?.slug);
 ---
+
+<BaseLayout title={seo.title} description={seo.description} ogImage={ogImageForPath('/blog/')} jsonLd={jsonLd}>
+  <article class="py-10 md:py-14">
+    <div class="mx-auto max-w-6xl px-5">
+      <Breadcrumbs items={breadcrumbs} class="mb-8" />
+      <header class="max-w-3xl sr-only">
+        <p>{seo.description}</p>
+      </header>
+      <article class="content-markdown mt-2 max-w-3xl" data-content-body>
+        <Content />
+      </article>
+      {featured ? <BlogCard post={featured} layout="featured" eager class="mt-12" /> : null}
+      <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3" data-reveal-stagger>
+        {rest.map((post) => (
+          <BlogCard post={post} />
+        ))}
+      </div>
+    </div>
+  </article>
+</BaseLayout>

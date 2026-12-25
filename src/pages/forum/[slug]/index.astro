@@ -1,6 +1,8 @@
 ---
 import MarkdownSeoPage from '../../../components/content/MarkdownSeoPage.astro';
 import { FORUM_THREAD_SLUGS } from '../../../data/forumThreads';
+import { getForumPost } from '../../../data/forum';
+import { getPageSeoEntry } from '../../../config/pageSeo';
 import { discussionForumPostingSchema } from '../../../utils/schema';
 
 export function getStaticPaths() {
@@ -9,14 +11,18 @@ export function getStaticPaths() {
 
 const { slug } = Astro.params;
 const route = `/forum/${slug}/`;
+const seo = getPageSeoEntry(route);
+const post = slug ? getForumPost(slug) : undefined;
+const title = seo?.title ?? post?.title ?? 'Forum discussion';
+const description = seo?.description ?? post?.excerpt ?? '';
 
 const extraJsonLd = [
   discussionForumPostingSchema({
-    name: `MW4 forum: ${slug}`,
-    text: 'Community discussion thread for Modern Warfare 4 cheat software topics.',
+    name: title,
+    text: description,
     url: route,
-    author: 'Community',
-    comments: 2,
+    author: post?.author ?? 'Community',
+    comments: post?.commentsCount ?? 0,
   }),
 ];
 ---
@@ -25,8 +31,8 @@ const extraJsonLd = [
   id={route}
   breadcrumbs={[
     { name: 'Home', path: '/' },
-    { name: 'Help center', path: '/faq/#help-community' },
-    { name: 'Discussion', path: route },
+    { name: 'Apex forum', path: '/forum/' },
+    { name: title, path: route },
   ]}
   useProductShell={false}
   extraJsonLd={extraJsonLd}

@@ -11,14 +11,14 @@ import '../styles/home-product-showcase.css';
   aria-labelledby="product-overview-heading"
 >
   <div class="home-product-showcase__inner mx-auto max-w-6xl px-5">
-    <header class="home-product-showcase__intro">
+    <header class="home-product-showcase__intro" data-reveal="up">
       <h2 id="product-overview-heading" class="home-product-showcase__title">Catalog preview</h2>
       <p class="home-product-showcase__lead">
         Compare each catalog line with a visual preview, then open the product page for feature lists and checkout options.
       </p>
     </header>
 
-    <ul class="home-product-showcase__list m-0 list-none p-0">
+    <ul class="home-product-showcase__list m-0 list-none p-0" data-reveal-stagger>
       {
         HOME_PRODUCT_SHOWCASE.map((row, index) => (
           <li

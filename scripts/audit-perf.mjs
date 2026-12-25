@@ -15,10 +15,10 @@ const base = `http://127.0.0.1:${port}`;
 
 const TEMPLATES = [
   { name: 'home', path: '/' },
-  { name: 'spoke', path: '/mw4-cheats/' },
-  { name: 'compare', path: '/best-mw4-cheats/' },
+  { name: 'spoke', path: '/cheats/' },
+  { name: 'compare', path: '/best-cheats/' },
   { name: 'cloud-dma', path: '/cloud-dma/' },
-  { name: 'blog', path: '/blog/mw4-cheat-setup-guide/' },
+  { name: 'blog', path: '/blog/cheat-setup-guide/' },
   { name: 'faq', path: '/faq/' },
   { name: '404', path: '/404.html' },
 ];

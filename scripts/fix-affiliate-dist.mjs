@@ -1,17 +1,16 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { CHECKOUT_URLS } from '../src/config/checkout-redirects.mjs';
 
 const dist = path.join(process.cwd(), 'dist');
 const PLACEHOLDER = 'AFFILIATE_LINK_PLACEHOLDER';
 
 function hrefForFile(file) {
   const rel = file.replace(/\\/g, '/');
-  if (rel.includes('cloud-dma')) return CHECKOUT_URLS.cloudDma;
-  if (rel.includes('hwid-spoofer')) return CHECKOUT_URLS.hwidSpoofer;
-  if (rel.includes('skin-changer')) return CHECKOUT_URLS.skinChanger;
-  if (rel.includes('game-accounts')) return CHECKOUT_URLS.ugc;
-  if (rel.includes('mw4-cheats')) return CHECKOUT_URLS.mainProduct;
+  if (rel.includes('cloud-dma')) return '/go/cloud-dma/';
+  if (rel.includes('hwid-spoofer')) return '/go/hwid-spoofer/';
+  if (rel.includes('skin-changer')) return '/go/skin-changer/';
+  if (rel.includes('game-accounts')) return '/go/ugc/';
+  if (rel.includes('/cheats/')) return '/go/main-product/';
   return '/go/';
 }
 

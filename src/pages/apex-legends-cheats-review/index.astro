@@ -1,0 +1,27 @@
+---
+import MarkdownSeoPage from '../../components/content/MarkdownSeoPage.astro';
+import { guideArticleSchema } from '../../utils/schema';
+import { getPageSeoEntry } from '../../config/pageSeo';
+
+const seo = getPageSeoEntry('/apex-legends-cheats-review/')!;
+
+const extraJsonLd = [
+  guideArticleSchema({
+    name: seo.title,
+    description: seo.description,
+    url: '/apex-legends-cheats-review/',
+    datePublished: '2026-10-01',
+    articleType: 'Article',
+  }),
+];
+---
+
+<MarkdownSeoPage
+  id="/apex-legends-cheats-review/"
+  breadcrumbs={[
+    { name: 'Home', path: '/' },
+    { name: 'Apex cheats review', path: '/apex-legends-cheats-review/' },
+  ]}
+  useProductShell={false}
+  extraJsonLd={extraJsonLd}
+/>

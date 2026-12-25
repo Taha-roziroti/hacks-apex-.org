@@ -1,7 +1,7 @@
 import type { ProductSlide } from './products';
-import { checkoutPath } from '../config/checkout';
+import { PRIMARY_CHECKOUT_PATH } from '../config/checkout';
 import type { IconName } from '../components/icons/types';
-import { PLACEHOLDER_COPY, MW4_ROUTES } from './placeholders';
+import { PLACEHOLDER_COPY, SITE_ROUTES } from './placeholders';
 import { HERO_SHOWCASE_SLIDES } from './showcaseImages';
 
 export interface LandingCatalogProduct {
@@ -22,35 +22,35 @@ export const heroSlides: ProductSlide[] = HERO_SHOWCASE_SLIDES;
 export const landingProducts: LandingCatalogProduct[] = [
   {
     slug: 'main-product',
-    label: 'MW4 listing',
+    label: '[Card label] Catalog',
     title: PLACEHOLDER_COPY.productName,
-    href: MW4_ROUTES.cheats,
-    buyUrl: checkoutPath('mainProduct'),
+    href: SITE_ROUTES.home,
+    buyUrl: PRIMARY_CHECKOUT_PATH,
     variant: 'popular',
     icon: 'coreProduct',
-    badge: 'MW4',
+    badge: '[Badge]',
     features: [
-      'Read seller feature names',
-      'Check setup requirements',
-      'Review checkout terms',
-      'Ask support before buying',
+      '[Bullet one] Placeholder feature line',
+      '[Bullet two] Placeholder feature line',
+      '[Bullet three] Placeholder feature line',
+      '[Bullet four] Placeholder feature line',
     ],
     more: 0,
   },
   {
     slug: 'guides',
-    label: 'Guides',
-    title: 'MW4 cheat guides',
-    href: MW4_ROUTES.blog,
-    buyUrl: MW4_ROUTES.blog,
+    label: '[Card label] Guides',
+    title: '[Card title] Article library',
+    href: SITE_ROUTES.blog,
+    buyUrl: SITE_ROUTES.blog,
     variant: 'essential',
     icon: 'dmaHardware',
-    badge: 'Learn',
+    badge: '[Badge]',
     features: [
-      'Feature definitions',
-      'ESP explainers',
-      'RICOCHET background',
-      'Setup requirement notes',
+      '[Bullet one] Placeholder guide topic',
+      '[Bullet two] Placeholder guide topic',
+      '[Bullet three] Placeholder guide topic',
+      '[Bullet four] Placeholder guide topic',
     ],
     more: 0,
   },
@@ -58,21 +58,21 @@ export const landingProducts: LandingCatalogProduct[] = [
 
 export const guideCards = [
   {
-    title: 'MW4 cheat features explained',
-    desc: 'Definitions for aimbot, triggerbot, ESP, and radar labels on listings.',
-    href: MW4_ROUTES.blogFeatures,
-    readLabel: 'Read the feature guide',
+    title: 'Javelin anti-cheat explained',
+    desc: '[Card paragraph] Placeholder summary for the feature article.',
+    href: SITE_ROUTES.blogJavelin,
+    readLabel: 'Read Javelin explainer',
   },
   {
-    title: 'MW4 ESP explained',
-    desc: 'How player boxes, skeletons, and 2D radar overlays are described.',
-    href: MW4_ROUTES.blogEsp,
-    readLabel: 'Read the ESP guide',
+    title: 'Apex Legends ESP explained',
+    desc: 'Player, loot, box, and skeleton ESP terminology tied to the published product listing.',
+    href: SITE_ROUTES.blogEsp,
+    readLabel: 'Read ESP guide',
   },
   {
-    title: 'How to set up MW4 cheats on PC',
-    desc: 'Windows and security topics sellers commonly list before install.',
-    href: MW4_ROUTES.blogSetup,
-    readLabel: 'Read the setup guide',
+    title: 'What is Cloud DMA?',
+    desc: 'Single-PC Hyper-V model, Windows requirements, and how it differs from external DMA hardware.',
+    href: SITE_ROUTES.blogCloudDma,
+    readLabel: 'Read Cloud DMA guide',
   },
 ] as const;

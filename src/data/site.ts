@@ -1,7 +1,7 @@
 /** Canonical SEO / site identity — host from config/site.mjs. */
 
 import { SITE_HOST as CANONICAL_HOST, SITE_URL as CANONICAL_URL, buildSitemapImages } from '../../config/site.mjs';
-import { PLACEHOLDER_COPY } from './placeholders';
+import { PLACEHOLDER_COPY, SITE_ROUTES } from './placeholders';
 
 export const SITE_HOST = CANONICAL_HOST;
 export const SITE_URL = CANONICAL_URL;
@@ -10,21 +10,21 @@ export const SITE_NAME = PLACEHOLDER_COPY.siteName;
 export const SITE_BRAND = SITE_NAME;
 export const SUPPORT_EMAIL = `support@${SITE_HOST}`;
 
-export const PRODUCT_BASE = '/mw4-cheats/';
+export const PRODUCT_BASE = SITE_ROUTES.home;
 export const TITLE_PREFIX = PLACEHOLDER_COPY.title;
 
 export const PRODUCT_ID = `${SITE_URL}/#product`;
 
 export const SITE_PURPOSE =
-  'MW4 cheat provider guides, product pages, and community discussions for US PC players researching Modern Warfare 4 software.';
+  'HacksApex publishes United States PC research on Apex Legends third-party software, Cloud DMA requirements, and account-risk explainers.';
 
 export const SITE_ABOUT = [
-  'Modern Warfare 4 cheats',
-  'MW4 setup guides',
-  'RICOCHET information',
+  'Apex Legends software overview',
+  'Cloud DMA requirements',
+  'Anti-cheat explainers',
   'Community forum',
   'Windows PC',
-  'HWID Spoofer',
+  'Account risk guides',
 ] as const;
 
 export const LISTED_PRICES = {
@@ -34,21 +34,22 @@ export const LISTED_PRICES = {
 } as const;
 
 export const SEO_ROUTE_INTENTS: Record<string, string> = {
-  '/': 'MW4 cheat provider, aimbot, ESP, radar',
-  '/mw4-cheats/': 'MW4 cheats, aimbot, ESP, DMZ loot',
-  '/hwid-spoofer/': 'HWID spoofer, hardware identifiers',
-  '/cloud-dma/': 'Cloud DMA, Hyper-V infrastructure',
-  '/skin-changer-cheats/': 'skin changer, weapon cosmetics',
-  '/game-accounts/': 'game accounts, ranked and leveled',
-  '/blog/mw4-cheat-features/': 'MW4 cheat features, aimbot and ESP',
-  '/blog/mw4-cheat-setup-guide/': 'MW4 cheat setup, saved configurations',
-  '/blog/mw4-esp-explained/': 'MW4 ESP, player visuals and radar',
-  '/blog/mw4-ricochet-detection/': 'RICOCHET detection information',
-  '/forum/mw4-cheat-compatibility/': 'MW4 cheats compatibility, game modes',
-  '/forum/mw4-cheat-detection/': 'MW4 cheat detection, RICOCHET discussion',
-  '/forum/mw4-cheat-troubleshooting/': 'MW4 cheats troubleshooting',
-  '/faq/': 'MW4 help center, FAQ, guides, community',
-  '/support/': 'product support, Discord assistance',
+  '/': 'Apex Legends hacks, Apex Legends cheats, Apex hack, Apex cheats for PC',
+  [SITE_ROUTES.cloudDma]: 'Cloud DMA for Apex Legends',
+  [SITE_ROUTES.review]: 'Apex Legends cheats review',
+  [SITE_ROUTES.blog]: 'Apex Legends guides',
+  [SITE_ROUTES.blogJavelin]: 'Apex Legends Javelin anti-cheat',
+  [SITE_ROUTES.blogBanRisk]: 'Apex Legends cheat ban risk',
+  [SITE_ROUTES.blogAimbot]: 'Apex Legends aimbot explained',
+  [SITE_ROUTES.blogEsp]: 'Apex Legends ESP explained',
+  [SITE_ROUTES.blogCloudDma]: 'What is Cloud DMA',
+  [SITE_ROUTES.blogHwidBan]: 'Apex account ban vs HWID ban',
+  [SITE_ROUTES.forum]: 'Apex Legends cheats forum',
+  [SITE_ROUTES.forumDetection]: 'Apex Legends cheat detection reports',
+  [SITE_ROUTES.forumCloudDma]: 'Apex Legends Cloud DMA compatibility',
+  [SITE_ROUTES.forumHwid]: 'Apex Legends HWID spoofer compatibility',
+  [SITE_ROUTES.forumAppeals]: 'Apex Legends ban appeal questions',
+  '/support/': 'HacksApex support',
 };
 
 export { INDEXABLE_MONEY_ROUTES } from '../../config/site.mjs';
@@ -57,21 +58,22 @@ const og = (file: string) => `/og/${file}`;
 
 export const OG_IMAGES: Record<string, string> = {
   '/': og('home.jpg'),
-  '/mw4-cheats/': og('pricing.jpg'),
-  '/hwid-spoofer/': og('requirements.jpg'),
-  '/cloud-dma/': og('cloud-dma.jpg'),
-  '/skin-changer-cheats/': og('default.jpg'),
-  '/game-accounts/': og('default.jpg'),
-  '/blog/mw4-cheat-features/': og('default.jpg'),
-  '/blog/mw4-cheat-setup-guide/': og('cloud-dma-setup.jpg'),
-  '/blog/mw4-esp-explained/': og('default.jpg'),
-  '/blog/mw4-ricochet-detection/': og('default.jpg'),
-  '/faq/': og('faq.jpg'),
-  '/forum/mw4-cheat-compatibility/': og('default.jpg'),
-  '/forum/mw4-cheat-detection/': og('default.jpg'),
-  '/forum/mw4-cheat-troubleshooting/': og('default.jpg'),
+  [SITE_ROUTES.cloudDma]: og('cloud-dma.jpg'),
+  [SITE_ROUTES.review]: og('cheats-review.jpg'),
+  [SITE_ROUTES.blog]: og('default.jpg'),
+  [SITE_ROUTES.blogJavelin]: og('default.jpg'),
+  [SITE_ROUTES.blogBanRisk]: og('default.jpg'),
+  [SITE_ROUTES.blogAimbot]: og('default.jpg'),
+  [SITE_ROUTES.blogEsp]: og('default.jpg'),
+  [SITE_ROUTES.blogCloudDma]: og('cloud-dma-setup.jpg'),
+  [SITE_ROUTES.blogHwidBan]: og('default.jpg'),
+  [SITE_ROUTES.forum]: og('default.jpg'),
+  [SITE_ROUTES.forumDetection]: og('default.jpg'),
+  [SITE_ROUTES.forumCloudDma]: og('default.jpg'),
+  [SITE_ROUTES.forumHwid]: og('default.jpg'),
+  [SITE_ROUTES.forumAppeals]: og('default.jpg'),
   '/support/': og('default.jpg'),
-  '/trainer-alternatives/': og('default.jpg'),
+  '/about/': og('default.jpg'),
   default: og('default.jpg'),
 };
 
@@ -80,17 +82,4 @@ export function ogImageForPath(pathname: string): string {
   return OG_IMAGES[path] ?? OG_IMAGES.default!;
 }
 
-export const SITEMAP_IMAGES = buildSitemapImages(SITE_URL) as Record<string, { loc: string; title: string }[]>;
-
-export const KEYWORD_REDIRECTS: [string, string][] = [
-  ['/contact', '/support/'],
-  ['/contact/', '/support/'],
-  ['/cloud-dma-setup', '/blog/mw4-cheat-setup-guide/'],
-  ['/cloud-dma-setup/', '/blog/mw4-cheat-setup-guide/'],
-  ['/guides/cloud-dma-setup', '/blog/mw4-cheat-setup-guide/'],
-  ['/guides/cloud-dma-setup/', '/blog/mw4-cheat-setup-guide/'],
-  ['/guides/system-requirements', '/blog/mw4-cheat-setup-guide/'],
-  ['/guides/system-requirements/', '/blog/mw4-cheat-setup-guide/'],
-  ['/sitemap-index.xml', '/sitemap.xml'],
-  ['/sitemap-0.xml', '/sitemap.xml'],
-];
+export const SITEMAP_IMAGES = buildSitemapImages();
