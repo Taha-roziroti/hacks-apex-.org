@@ -1,5 +1,7 @@
 /** Static path redirects (301). Keys are pathname without query/hash. */
 export const PATH_REDIRECTS = new Map([
+  ['/affiliate-disclosure', '/'],
+  ['/affiliate-disclosure/', '/'],
   ['/about', '/about/'],
   ['/contact', '/support/'],
   ['/contact/', '/support/'],

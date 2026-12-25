@@ -11,8 +11,8 @@ const t = (title: string, description: string): PageSeoEntry => ({ title, descri
 
 export const PAGE_SEO: Record<string, PageSeoEntry> = {
   '/': t(
-    'Apex Legends Hacks for PC | Features & Details',
-    'Explore Apex Legends hacks, listed features, Windows requirements and product options. Review the Apex software details.',
+    'Apex PC Software | Features & Requirements',
+    'Our Apex Legends PC build: named ESP and aim modules, Windows security requirements, Cloud DMA dependency, and monthly or lifetime access.',
   ),
   '/apex-legends-cloud-dma/': t(
     'Cloud DMA for Apex Legends: Product Details',
@@ -23,12 +23,12 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     'Review the published Apex Legends HWID spoofer information, hardware cleaner, TPM 2.0 support and access options.',
   ),
   '/apex-legends-cheats-review/': t(
-    'Apex Legends Cheats Review: Features & Details',
-    'Review Apex Legends cheat software, its published features, access options and product information from Zadeyo.',
+    'Apex Software Review | Plans & Specs',
+    'Straight summary of our Apex PC modules, $35 monthly and $150 lifetime access, Windows requirements, and Cloud DMA dependency.',
   ),
   '/blog/': t(
-    'Apex Legends Guides & Software Explainers',
-    'Read Apex Legends guides covering PC anti-cheat, software features, Cloud DMA and account-related terminology.',
+    'Apex Guides | Anti-Cheat & Setup',
+    'Short guides on Javelin, Cloud DMA, ESP and aim terminology, and account enforcement—tied to the software we sell.',
   ),
   '/blog/apex-legends-javelin-anticheat-explained/': t(
     'Apex Legends Javelin Anti-Cheat Explained',
@@ -39,47 +39,47 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     "Read EA's Apex Legends rules on third-party cheats, account enforcement and official support resources.",
   ),
   '/blog/what-is-apex-legends-aimbot/': t(
-    'Apex Legends Aimbot Explained',
-    'Understand the meaning of Apex Legends aimbot and the Advanced Aimbot terminology used in the Apex product listing.',
+    'Advanced Aimbot | What We Mean by It',
+    'Aimbot is generic third-party talk; our SKU only promises the Advanced Aimbot toggle name on the Apex product page.',
   ),
   '/blog/apex-legends-esp-explained/': t(
-    'Apex Legends ESP Explained',
-    'Learn what ESP means in Apex Legends software terminology and how the term appears in the published product feature list.',
+    'ESP Labels on Our Apex Build',
+    'ESP is industry slang for extra on-screen info; we split it into player, weapon, health, distance, box, skeleton, and loot toggles.',
   ),
   '/blog/what-is-cloud-dma/': t(
-    'What Is Cloud DMA? Apex PC Requirements',
-    'Learn what Cloud DMA means, how Zadeyo describes its Hyper-V environment and which PC requirements appear in its product listing.',
+    'What Is Cloud DMA? Hyper-V on One PC',
+    'Cloud DMA is our single-PC Hyper-V stack: installer flow, RAM and firmware requirements, and how GREENWARD fits the cart.',
   ),
   '/blog/apex-account-ban-vs-hwid-ban/': t(
     "Apex Account Ban vs HWID Ban: What's Different?",
     'Understand the terminology behind Apex account bans and hardware identification bans, with links to official EA account support.',
   ),
   '/forum/': t(
-    'Apex Legends Cheats Forum | Community Discussions',
-    'Join Apex Legends discussions about software terminology, Cloud DMA requirements, anti-cheat updates and account questions.',
+    'Apex Forum | Setup & Enforcement',
+    'Community threads on Cloud DMA specs, Javelin news, HWID wording, and EA account appeals—cite sources, stay on topic.',
   ),
   '/forum/apex-cheat-detection-reports/': t(
-    'Apex Legends Cheat Detection Reports',
-    'Discuss Apex Legends anti-cheat announcements, published software information and community observations.',
+    'Anti-Cheat News & Sources | Forum',
+    'Share dated links about Apex PC anti-cheat—especially Javelin—not unverified undetected claims.',
   ),
   '/forum/apex-cloud-dma-compatibility/': t(
-    'Apex Legends Cloud DMA Compatibility Questions',
-    'Discuss Apex Cloud DMA requirements, Windows compatibility and the Hyper-V environment described by the provider.',
+    'Cloud DMA Specs Q&A | Apex Forum',
+    'Ask about our listed Windows builds, VT-x/AMD-V, RAM, and Hyper-V wording—quote the product page when you post.',
   ),
   '/forum/apex-hwid-spoofer-compatibility/': t(
-    'Apex Legends HWID Spoofer Compatibility',
-    'Discuss Apex HWID spoofer compatibility information, Javelin references and the hardware identification terms in the provider listing.',
+    'HWID Product Labels | Apex Forum',
+    'Discuss our HWID utility categories and anti-cheat buckets—compare them to EA’s Javelin timeline before you buy.',
   ),
   '/forum/apex-ban-appeal-questions/': t(
-    'Apex Legends Ban Appeal Questions',
-    'Discuss Apex Legends account actions, EA appeal resources and questions about account-level restrictions.',
+    'Account Actions & EA Appeals | Forum',
+    'Community thread for account-ban wording—EA handles appeals; we only sell software and document EA links.',
   ),
   '/support/': t(
-    'HacksApex Support & Site Corrections',
-    'Contact HacksApex for broken links or site corrections. Order and license questions go through your checkout provider.',
+    'HacksApex Support | Contact Us',
+    'Report site bugs or wrong product copy. License resets, billing, and refunds use the support channel on your checkout receipt.',
   ),
   '/about/': t(
-    'About HacksApex',
+    'About HacksApex | Publisher Info',
     'Who publishes HacksApex.org, what product information we list, and how to request corrections.',
   ),
   '/privacy/': t(
@@ -88,7 +88,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   ),
   '/terms/': t(
     'HacksApex Terms of Service',
-    'Terms for using HacksApex.org and linked third-party checkout pages.',
+    'Terms for using HacksApex.org and completing checkout for our software.',
   ),
 };
 

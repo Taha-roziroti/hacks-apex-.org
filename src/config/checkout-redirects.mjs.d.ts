@@ -1,4 +1,4 @@
-export declare const AFFILIATE_LINK_PLACEHOLDER: string;
+export declare const CHECKOUT_LINK_PLACEHOLDER: string;
 
 export declare const CHECKOUT_URLS: {
   readonly mainProduct: string;

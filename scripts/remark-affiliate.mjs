@@ -50,7 +50,7 @@ export function remarkAffiliate() {
   return (tree, file) => {
     const href = affiliateHrefForContentSlug(slugFromFile(file));
     visit(tree, 'link', (node) => {
-      if (node.url === 'AFFILIATE_LINK_PLACEHOLDER') {
+      if (node.url === 'CHECKOUT_LINK_PLACEHOLDER') {
         node.url = href;
       }
     });

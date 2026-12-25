@@ -42,6 +42,15 @@ const SITEMAP_IMAGE_FILES = {
   '/blog/what-is-apex-legends-aimbot/': `${SHOWCASE}/apex-aimbot-fov-snap-lines.webp`,
   '/blog/apex-legends-esp-explained/': `${SHOWCASE}/apex-esp-skeletons-through-doorways.webp`,
   '/forum/apex-cheat-detection-reports/': `${SHOWCASE}/apex-hud-ring-warning-distance-tags.webp`,
+  '/blog/what-is-cloud-dma/': `${SHOWCASE}/apex-esp-silhouettes-indoor-corridor.webp`,
+  '/blog/apex-account-ban-vs-hwid-ban/': `${SHOWCASE}/apex-esp-boxes-vending-area.webp`,
+  '/blog/': `${SHOWCASE}/apex-gameplay-canyon-hemlok-hud.webp`,
+  '/forum/': `${SHOWCASE}/apex-esp-indoor-corridor-aim-line.webp`,
+  '/forum/apex-cloud-dma-compatibility/': `${SHOWCASE}/apex-esp-indoor-corridor-aim-line.webp`,
+  '/forum/apex-hwid-spoofer-compatibility/': `${SHOWCASE}/apex-fps-combat-tracers-indoor.webp`,
+  '/forum/apex-ban-appeal-questions/': `${SHOWCASE}/apex-gameplay-indoor-squad-combat.webp`,
+  '/support/': `${SHOWCASE}/apex-esp-enemy-glow-tracers.webp`,
+  '/about/': '/images/hero/apex-legends-heroes.webp',
 };
 
 const SITEMAP_IMAGE_TITLES = {

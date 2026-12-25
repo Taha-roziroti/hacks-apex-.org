@@ -6,10 +6,8 @@ export const SITE_LOGO_ALT = `${PLACEHOLDER_COPY.siteName} logo`;
 
 export const HERO_BACKGROUND_ALT = '[Image description]';
 
-export function blogFeaturedImageAlt(title: string): string {
+export function blogFeaturedImageAlt(title: string, imageAlt?: string): string {
+  if (imageAlt?.trim()) return imageAlt.trim();
   const cleaned = title.replace(/\s+/g, ' ').trim();
-  if (!cleaned) {
-    return '[Image description]';
-  }
-  return `[Image description] ${cleaned}`;
+  return cleaned || 'Apex Legends guide illustration';
 }

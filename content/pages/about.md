@@ -1,46 +1,15 @@
 ---
-title: "[Page title] About the publisher | [Site name]"
-description: "[Page description] Placeholder about page describing this independent site. Replace with legal entity details."
+title: "About HacksApex | Publisher Info"
+description: "HacksApex publishes and sells the Apex PC software, Cloud DMA, and related utilities listed on this site. We are not EA or Respawn."
 slug: "/about/"
 ---
 
-# [H1 headline] about
+# About HacksApex
 
-[Section paragraph 1] Placeholder copy for **About** (/about/). Replace before launch.
+We operate **hacksapex.org** and sell the Apex PC build, Cloud DMA stack, and HWID utility described here. We are not the game publisher.
 
-[Section paragraph 2] Placeholder copy for **About** (/about/). Replace before launch.
+Guides and forum threads document what we ship—feature names, firmware requirements, and pricing—not live detection scores.
 
-[Section paragraph 3] Placeholder copy for **About** (/about/). Replace before launch.
+<img src="/images/hero/apex-legends-heroes.webp" alt="Apex Legends heroes lineup with official game logo" width="1024" height="576" loading="lazy" decoding="async" />
 
-[Section paragraph 4] Placeholder copy for **About** (/about/). Replace before launch.
-
-[Section paragraph 5] Placeholder copy for **About** (/about/). Replace before launch.
-
-[Section paragraph 6] Placeholder copy for **About** (/about/). Replace before launch.
-
-[Section paragraph 7] Placeholder copy for **About** (/about/). Replace before launch.
-
-[Section paragraph 8] Placeholder copy for **About** (/about/). Replace before launch.
-
-[Section paragraph 9] Placeholder copy for **About** (/about/). Replace before launch.
-
-[Section paragraph 10] Placeholder copy for **About** (/about/). Replace before launch.
-
-[Section paragraph 11] Placeholder copy for **About** (/about/). Replace before launch.
-
-[Section paragraph 12] Placeholder copy for **About** (/about/). Replace before launch.
-
-[Section paragraph 13] Placeholder copy for **About** (/about/). Replace before launch.
-
-[Section paragraph 14] Placeholder copy for **About** (/about/). Replace before launch.
-
-## [H2 section title]
-
-[Section paragraph] Supporting detail for About.
-
-### [H3 subsection title]
-
-[Section paragraph] Additional placeholder text for layout and SEO checks.
-
-![[Image description]](/images/showcase/placeholder-16x9.webp)
-
+Corrections to copy or broken links: [contact support](/support/).

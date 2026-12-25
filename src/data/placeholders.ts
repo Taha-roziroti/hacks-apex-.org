@@ -1,14 +1,14 @@
 /** Site-wide marketing defaults. */
 
 export const PLACEHOLDER_IMAGE = '/images/showcase/placeholder-16x9.webp';
-export const AFFILIATE_LINK_PLACEHOLDER = 'AFFILIATE_LINK_PLACEHOLDER';
+export const CHECKOUT_LINK_PLACEHOLDER = 'CHECKOUT_LINK_PLACEHOLDER';
 export const DISCORD_LINK_PLACEHOLDER = 'DISCORD_LINK_PLACEHOLDER';
 
 export const PLACEHOLDER_COPY = {
-  title: 'Apex Legends Hacks for PC | Features & Details',
-  eyebrow: 'Apex Legends · PC software research',
+  title: 'Apex PC Software | Features & Requirements',
+  eyebrow: 'Apex Legends · PC software',
   subtitle:
-    'Explore published Apex Legends software details, Cloud DMA requirements, compatibility notes, and account risks before visiting the provider.',
+    'Feature list, firmware requirements, and checkout options for our Apex PC build—read the specs before you pay.',
   feature: 'Apex Legends software overview',
   cta: 'View checkout options',
   productName: 'Apex Legends software',

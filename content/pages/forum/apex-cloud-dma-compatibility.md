@@ -1,41 +1,11 @@
 ---
-title: "Apex Legends Cloud DMA Compatibility Questions"
-description: "Discuss Apex Cloud DMA requirements, Windows compatibility and the Hyper-V environment described by the provider."
+title: "Cloud DMA Specs Q&A | Apex Forum"
+description: "Ask about our listed Windows builds, VT-x/AMD-V, RAM, and Hyper-V wording—quote the product page when you post."
 slug: "/forum/apex-cloud-dma-compatibility/"
 ---
 
-# Apex Legends Cloud DMA Compatibility
+# Cloud DMA specs Q&A
 
-This discussion covers the Cloud DMA requirements listed by Zadeyo for its Apex-related software environment.
+Thread for **our** Cloud DMA requirements: Windows 10/11, virtualization on, 8 GB RAM (16 GB recommended), Hyper-V role. Cite [product page](/apex-legends-cloud-dma/) or [guide](/blog/what-is-cloud-dma/) when you argue specs.
 
-The provider describes a single-PC Hyper-V setup and publishes Windows and hardware requirements on its product page.
-
-## Windows and hardware questions
-
-The published Cloud DMA requirements name Windows 10 and Windows 11, 64-bit.
-
-The provider also lists Intel VT-x or AMD-V virtualization support.
-
-Use this topic for questions about the listed operating systems and virtualization terminology.
-
-## Cloud DMA memory requirements
-
-The provider specifies at least 8 GB of system RAM.
-
-The listed recommendation is 16 GB.
-
-Keep discussions about these figures tied to the published Cloud DMA product specifications.
-
-## Hyper-V compatibility discussion
-
-Hyper-V is the virtualization technology named in the Cloud DMA listing.
-
-Use this thread for questions about the provider's single-PC description and published system information.
-
-For the complete product details, visit the [Cloud DMA specification page](/apex-legends-cloud-dma/).
-
-The longer explanation is available in the [Cloud DMA technical article](/blog/what-is-cloud-dma/).
-
-Image alt-text suggestions:
-- Cloud DMA compatibility discussion header.
-- Hyper-V and Cloud DMA requirements discussion graphic.
+<img src="/images/showcase/apex-esp-indoor-corridor-aim-line.webp" alt="First-person Apex Legends corridor with red aim lines, distance labels and boxed enemies ahead." width="1024" height="576" loading="lazy" decoding="async" />

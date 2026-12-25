@@ -7,13 +7,13 @@ robots: "noindex, follow"
 
 # Apex Legends HWID Spoofer
 
-The Apex Legends HWID spoofer listing is part of Zadeyo's HWID Spoofer product page. Its published feature information covers hardware identifiers, a hardware cleaner and TPM 2.0 support.
+The Apex Legends HWID spoofer listing is part of our HWID Spoofer product page. Its published feature information covers hardware identifiers, a hardware cleaner and TPM 2.0 support.
 
-This page records the provider's listed product details and compatibility categories.
+This page records our listed product details and compatibility categories.
 
 ## Apex Legends HWID spoofer features
 
-The provider lists a Hardware Spoofer with Cleaner Included.
+We list a Hardware Spoofer with Cleaner Included.
 
 The published hardware identifier information names:
 
@@ -26,7 +26,7 @@ The product page also lists TPM 2.0 support.
 
 ## Apex HWID compatibility information
 
-The provider's compatibility list names Apex Legends in its Easy Anti-Cheat section.
+Our compatibility list names Apex Legends in our Easy Anti-Cheat section.
 
 The same product page also lists general support for Javelin Anti-Cheat under its other anti-cheat categories.
 
@@ -36,7 +36,7 @@ The two published product categories and EA's transition announcement are the re
 
 ## Windows system information
 
-The provider lists Windows 10 and Windows 11, 64-bit.
+We list Windows 10 and Windows 11, 64-bit.
 
 Its system requirements specify:
 
@@ -49,9 +49,11 @@ Its system requirements specify:
 
 TPM 2.0 support is also listed as a product feature.
 
+<img src="/images/showcase/apex-esp-outdoor-knocked-highlight.webp" alt="Apex Legends outdoor map with an enemy highlighted in green and a knocked player outlined in blue." width="1024" height="576" loading="lazy" decoding="async" />
+
 ## Available access options
 
-The provider lists two HWID Spoofer access options.
+We list two HWID Spoofer access options.
 
 **Monthly**
 
@@ -63,7 +65,7 @@ Unlimited access, listed at $150.
 
 The product page also describes its Hardware Spoofer as including a cleaner.
 
-[View the provider's HWID Spoofer listing](AFFILIATE_LINK_PLACEHOLDER)
+[View our HWID Spoofer listing](CHECKOUT_LINK_PLACEHOLDER)
 
 ## Related Apex information
 
@@ -78,7 +80,3 @@ The distinction between account-level and hardware-related bans is explained sep
 A dedicated community thread is available for compatibility questions.
 
 [Visit the HWID compatibility discussion](/forum/apex-hwid-spoofer-compatibility/).
-
-Image alt-text suggestions:
-- Zadeyo HWID Spoofer product graphic.
-- HWID Spoofer interface showing the hardware spoofer feature.

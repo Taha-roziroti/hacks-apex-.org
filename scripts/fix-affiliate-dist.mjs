@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const dist = path.join(process.cwd(), 'dist');
-const PLACEHOLDER = 'AFFILIATE_LINK_PLACEHOLDER';
+const PLACEHOLDER = 'CHECKOUT_LINK_PLACEHOLDER';
 
 function hrefForFile(file) {
   const rel = file.replace(/\\/g, '/');

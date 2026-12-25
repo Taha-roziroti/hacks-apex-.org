@@ -1,80 +1,29 @@
 ---
-title: "Cloud DMA for Apex Legends: Product Details"
-description: "Review Cloud DMA for Apex Legends, its single-PC Hyper-V setup, Windows requirements and published access details."
+title: "Cloud DMA for Apex | Hyper-V Requirements"
+description: "Our Cloud DMA layer: single-PC Hyper-V, Windows and firmware requirements, GREENWARD and server add-ons, and lifetime access pricing."
 slug: "/apex-legends-cloud-dma/"
 ---
 
-# Cloud DMA for Apex Legends
+# Cloud DMA for Apex
 
-Cloud DMA for Apex Legends is the infrastructure product listed by Zadeyo for its single-PC Hyper-V setup. The published product information describes a Windows environment with a virtual layer created through Hyper-V.
+Cloud DMA is our Hyper-V infrastructure on **one Windows PC**. The installer builds the virtual layer; activation uses an encrypted service link.
 
-This page covers the Cloud DMA software, its stated system requirements and the other products named in the setup.
+## Requirements
 
-## How Cloud DMA for Apex Legends works
+- Windows 10 or 11 (Pro, Enterprise, or Education recommended for the Hyper-V role)
+- Intel VT-x or AMD-V enabled
+- 8 GB RAM minimum, 16 GB recommended
+- Stable broadband
+- HVCI, Core Isolation, TPM, and Secure Boot **ON**
 
-Zadeyo describes Cloud DMA as an infrastructure layer for its software catalog.
+## Bundled product names
 
-The installer provisions a Hyper-V-based virtual environment on one Windows PC. Activation is completed through an encrypted service link.
+We also list **GREENWARD**, **Static Server**, and **AWS** as separate required lines in the cart—Static Server and AWS are distinct SKUs, not duplicates.
 
-The product page describes the setup as a single-PC arrangement. Its published description identifies Cloud DMA as the infrastructure layer used to deliver memory-side features across the catalog.
+## Pricing
 
-## Cloud DMA requirements
+Lifetime Cloud DMA is **$50** (unlimited per our listing). Apex modules still need the main [Apex build](/).
 
-The provider lists the following system requirements:
+[Continue to Cloud DMA checkout](CHECKOUT_LINK_PLACEHOLDER)
 
-- Windows 10 or Windows 11, 64-bit
-- CPU virtualization enabled through Intel VT-x or AMD-V
-- Ability to enable the Hyper-V role during setup
-- At least 8 GB of system RAM
-- 16 GB of RAM recommended
-- Stable broadband internet
-
-Windows Pro, Enterprise and Education are the editions recommended on the provider's page for the Hyper-V role.
-
-The product listing also specifies HVCI, Core Isolation, TPM and Secure Boot as ON.
-
-## The products listed alongside Cloud DMA
-
-The Cloud DMA product information names three other products in its setup:
-
-**GREENWARD**
-
-Listed as a separate required purchase.
-
-**Static Server**
-
-Listed as a separate required product.
-
-**AWS**
-
-Also listed as a separate required product.
-
-The provider identifies Static Server and AWS as two different products.
-
-## Cloud DMA access
-
-The provider lists lifetime access for Cloud DMA.
-
-The published lifetime option is $50 and is described as unlimited access.
-
-[View the current Cloud DMA product listing](AFFILIATE_LINK_PLACEHOLDER)
-
-## Cloud DMA software for Apex
-
-The Cloud DMA listing describes a single-PC Hyper-V environment, its Windows requirements and the products associated with the setup.
-
-For the Apex feature information, visit the main product page.
-
-[See the Apex software feature list](/).
-
-For a separate explanation of the Hyper-V arrangement, read the Cloud DMA guide.
-
-[Read the single-PC Cloud DMA explainer](/blog/what-is-cloud-dma/).
-
-Questions about the listed requirements can be discussed in the community section.
-
-[Open the technical requirements discussion](/forum/apex-cloud-dma-compatibility/).
-
-Image alt-text suggestions:
-- Cloud DMA product graphic showing the product name.
-- Cloud DMA walkthrough interface showing the Hyper-V setup.
+More context: [Cloud DMA explainer](/blog/what-is-cloud-dma/) · [Forum thread](/forum/apex-cloud-dma-compatibility/)

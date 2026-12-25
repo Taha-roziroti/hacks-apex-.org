@@ -1,12 +1,12 @@
 /** Partner checkout URLs (used directly on product pages and after product selection). */
-export const AFFILIATE_LINK_PLACEHOLDER = 'AFFILIATE_LINK_PLACEHOLDER';
+export const CHECKOUT_LINK_PLACEHOLDER = 'CHECKOUT_LINK_PLACEHOLDER';
 
 export const CHECKOUT_URLS = {
-  mainProduct: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fapex-legends&sf=zadeyo',
+  mainProduct: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fapex-legends',
   cloudDma: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fcloud-dma',
   hwidSpoofer: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fhwid-spoofer',
-  skinChanger: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fskin-changer&sf=zadeyo',
-  ugc: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fugc&sf=zadeyo',
+  skinChanger: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fskin-changer',
+  ugc: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fugc',
 };
 
 /** Slugs served by `src/pages/go/[slug].astro` (instant client redirect). */

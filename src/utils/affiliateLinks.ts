@@ -1,7 +1,7 @@
 import { checkoutPath, PRIMARY_CHECKOUT_PATH, type CheckoutProduct } from '../config/checkout';
 import { preprocessMarkdownBody } from './markdownPreprocess';
 
-const AFFILIATE_PLACEHOLDER = 'AFFILIATE_LINK_PLACEHOLDER';
+const CHECKOUT_PLACEHOLDER = 'CHECKOUT_LINK_PLACEHOLDER';
 
 function normalizeSlug(slug: string): string {
   return slug.endsWith('/') ? slug : `${slug}/`;
@@ -22,7 +22,7 @@ export function affiliateHrefForContentSlug(slug: string): string {
 
 export function injectAffiliateLinks(markdownBody: string, slug: string): string {
   const href = affiliateHrefForContentSlug(slug);
-  return preprocessMarkdownBody(markdownBody).split(AFFILIATE_PLACEHOLDER).join(href);
+  return preprocessMarkdownBody(markdownBody).split(CHECKOUT_PLACEHOLDER).join(href);
 }
 
 /** Content HTML is compiled ahead of render, so the token has to be replaced there too. */
@@ -32,7 +32,7 @@ export function injectAffiliateLinksInEntry<T extends { body?: string; rendered?
 ): T {
   const href = affiliateHrefForContentSlug(slug);
   const swap = (value: string) =>
-    preprocessMarkdownBody(value).split(AFFILIATE_PLACEHOLDER).join(href);
+    preprocessMarkdownBody(value).split(CHECKOUT_PLACEHOLDER).join(href);
   const rendered = entry.rendered?.html
     ? { ...entry.rendered, html: swap(entry.rendered.html) }
     : entry.rendered;

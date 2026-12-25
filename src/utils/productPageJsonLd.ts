@@ -1,5 +1,5 @@
 import type { CheckoutProductId } from '../components/checkout/CheckoutProductPicker.astro';
-import { checkoutPartnerUrl } from '../config/checkout';
+import { checkoutPath } from '../config/checkout';
 import { productSchema } from './schema';
 
 const LISTED_PRODUCT_PAGES = new Set(['/', '/apex-legends-cloud-dma/']);
@@ -18,7 +18,7 @@ export function productJsonLdForRoute(
     name,
     description,
     url: route,
-    offerUrl: checkoutPartnerUrl(isCloudDma ? 'cloudDma' : 'mainProduct'),
+    offerUrl: checkoutPath(isCloudDma ? 'cloudDma' : 'mainProduct'),
     sku: isCloudDma ? 'cloud-dma' : 'apex-legends-software',
     omitOffers: true,
   });

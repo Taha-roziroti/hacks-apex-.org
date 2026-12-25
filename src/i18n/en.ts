@@ -46,9 +46,9 @@ export const en: Translations = {
   hero: {
     status: 'US · PC research',
     eyebrow: PLACEHOLDER_COPY.eyebrow,
-    titleLine1: 'Apex Legends Hacks',
+    titleLine1: 'Apex PC software',
     titleLine2:
-      'Research Apex Legends cheats, published feature names, Cloud DMA dependencies, and EA account-risk information before checkout.',
+      'We publish the module list, Windows security bar, and Cloud DMA dependency—no hype, just what we sell.',
     subtitle: PLACEHOLDER_COPY.subtitle,
     ctaPrimary: PLACEHOLDER_COPY.cta,
     ctaDiscord: 'Browse Apex guides',
@@ -402,8 +402,8 @@ export const en: Translations = {
         {
           heading: 'Publisher',
           paragraphs: [
-            `${PLACEHOLDER_COPY.siteName} is an independent site. It is not the game publisher or the seller.`,
-            'We are not the game publisher. Licenses ship after you finish payment at checkout.',
+            `${PLACEHOLDER_COPY.siteName} publishes and sells the Apex Legends software listed on this site. We are not the game publisher.`,
+            'Licenses ship after you finish payment at checkout.',
           ],
         },
         {
@@ -417,7 +417,7 @@ export const en: Translations = {
           heading: 'Proof we show shoppers',
           paragraphs: [
             'Screenshot slots stay empty until a verified still exists. Alt text will describe that still, not a feature the image does not show.',
-            'Plan durations and totals appear on the partner checkout page, not as binding quotes in guides.',
+            'Plan durations and totals appear on our checkout page, not as binding quotes in guides.',
             'When the game publisher ships a lighting or UI change, we replace stills and adjust copy instead of leaving outdated claims live.',
           ],
         },
@@ -448,7 +448,7 @@ export const en: Translations = {
           heading: 'Publisher identity',
           paragraphs: [
             `${PLACEHOLDER_COPY.siteName} publishes product information and guides for visitors researching ${SITE_DOMAIN}.`,
-            'Editorial updates follow seller announcements in Discord and on indexed product pages.',
+            'Product updates are posted in Discord and on the pages indexed on this site.',
           ],
         },
       ],
@@ -507,7 +507,7 @@ export const en: Translations = {
           paragraphs: [
             'Server logs for analytics are aggregated; we do not tie anonymous page views to checkout receipts on this domain.',
             'Email threads may be kept until the correction is shipped or until you ask for deletion, whichever comes first.',
-            'Checkout providers may retain order IDs longer than we keep support mail—see their privacy addendum after you pay.',
+            'Our checkout may retain order IDs longer than we keep support mail—see the privacy addendum presented when you pay.',
           ],
         },
         {

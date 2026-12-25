@@ -56,7 +56,7 @@ export const forumPosts: ForumPost[] = [
     categoryTone: 'blue',
     title: 'Apex Legends Cloud DMA Compatibility Questions',
     excerpt:
-      'Discuss Apex Cloud DMA requirements, Windows compatibility and the Hyper-V environment described by the provider.',
+      'Discuss Apex Cloud DMA requirements, Windows compatibility and the Hyper-V environment we describe.',
     author: 'Moderator',
     age: 'Pinned',
     commentsCount: 0,
@@ -72,7 +72,7 @@ export const forumPosts: ForumPost[] = [
     categoryTone: 'blue',
     title: 'Apex Legends HWID Spoofer Compatibility',
     excerpt:
-      'Discuss Apex HWID spoofer compatibility information, Javelin references and the hardware identification terms in the provider listing.',
+      'Discuss Apex HWID spoofer compatibility information, Javelin references and the hardware identification terms in our listing.',
     author: 'Moderator',
     age: 'Pinned',
     commentsCount: 0,

@@ -1,4 +1,4 @@
-import { PLACEHOLDER_IMAGE, SITE_ROUTES } from './placeholders';
+import { SITE_ROUTES } from './placeholders';
 import { PRODUCT_STILLS } from './productImages';
 
 export interface HomeProductShowcaseRow {
@@ -14,6 +14,7 @@ export interface HomeProductShowcaseRow {
   direct?: boolean;
 }
 
+const cloudStill = PRODUCT_STILLS.cloudDmaDashboard;
 const reviewStill = PRODUCT_STILLS.espGlowTracers;
 
 export const HOME_PRODUCT_SHOWCASE: HomeProductShowcaseRow[] = [
@@ -21,13 +22,13 @@ export const HOME_PRODUCT_SHOWCASE: HomeProductShowcaseRow[] = [
     id: 'cloud-dma',
     title: 'Cloud DMA for Apex Legends',
     description:
-      'Single-PC Hyper-V infrastructure, Windows requirements, and separate GREENWARD, Static Server, and AWS dependencies described by the provider.',
+      'Single-PC Hyper-V infrastructure, Windows requirements, and separate GREENWARD, Static Server, and AWS dependencies we describe.',
     href: SITE_ROUTES.cloudDma,
     linkLabel: 'Open Cloud DMA specifications',
-    image: PLACEHOLDER_IMAGE,
-    alt: 'Placeholder preview for Cloud DMA specifications',
-    width: 1920,
-    height: 1080,
+    image: cloudStill.src,
+    alt: cloudStill.alt,
+    width: cloudStill.width,
+    height: cloudStill.height,
     direct: true,
   },
   {

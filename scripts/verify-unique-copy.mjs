@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { INDEXABLE_MONEY_ROUTES } from '../config/site.mjs';
+import { INDEXABLE_MONEY_ROUTES, INDEXABLE_SEO_ROUTES } from '../config/site.mjs';
 
 const dist = path.join(process.cwd(), 'dist');
 const MIN_CHARS = 90;
@@ -48,7 +48,9 @@ function paragraphsFromHtml(html) {
 
 const byText = new Map();
 
-for (const route of INDEXABLE_MONEY_ROUTES) {
+const ROUTES = [...new Set([...INDEXABLE_MONEY_ROUTES, ...INDEXABLE_SEO_ROUTES])];
+
+for (const route of ROUTES) {
   const html = readHtml(route);
   if (!html) continue;
 
@@ -81,4 +83,4 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log(`verify-unique-copy: OK (${INDEXABLE_MONEY_ROUTES.length} money routes)`);
+console.log(`verify-unique-copy: OK (${ROUTES.length} indexable routes)`);

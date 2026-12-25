@@ -1,46 +1,13 @@
 ---
-title: "[Page title] Customer support | [Site name]"
-description: "[Page description] Placeholder support contact page. Replace with Discord, email, and escalation steps."
+title: "HacksApex Support | Contact Us"
+description: "Report site bugs or wrong product copy. License resets, billing, and refunds use the support channel on your checkout receipt."
 slug: "/support/"
 ---
 
-# [H1 headline] support
+# Support
 
-[Section paragraph 1] Placeholder copy for **Support** (/support/). Replace before launch.
+**Site issues** — Broken links, wrong prices in our copy, or accessibility problems on this domain. Email **support@hacksapex.org** with the URL and a short description.
 
-[Section paragraph 2] Placeholder copy for **Support** (/support/). Replace before launch.
+**Orders** — Keys, HWID resets, and refunds go through the inbox on your payment receipt, not this general mailbox.
 
-[Section paragraph 3] Placeholder copy for **Support** (/support/). Replace before launch.
-
-[Section paragraph 4] Placeholder copy for **Support** (/support/). Replace before launch.
-
-[Section paragraph 5] Placeholder copy for **Support** (/support/). Replace before launch.
-
-[Section paragraph 6] Placeholder copy for **Support** (/support/). Replace before launch.
-
-[Section paragraph 7] Placeholder copy for **Support** (/support/). Replace before launch.
-
-[Section paragraph 8] Placeholder copy for **Support** (/support/). Replace before launch.
-
-[Section paragraph 9] Placeholder copy for **Support** (/support/). Replace before launch.
-
-[Section paragraph 10] Placeholder copy for **Support** (/support/). Replace before launch.
-
-[Section paragraph 11] Placeholder copy for **Support** (/support/). Replace before launch.
-
-[Section paragraph 12] Placeholder copy for **Support** (/support/). Replace before launch.
-
-[Section paragraph 13] Placeholder copy for **Support** (/support/). Replace before launch.
-
-[Section paragraph 14] Placeholder copy for **Support** (/support/). Replace before launch.
-
-## [H2 section title]
-
-[Section paragraph] Supporting detail for Support.
-
-### [H3 subsection title]
-
-[Section paragraph] Additional placeholder text for layout and SEO checks.
-
-![[Image description]](/images/showcase/placeholder-16x9.webp)
-
+<img src="/images/showcase/apex-esp-enemy-glow-tracers.webp" alt="Apex Legends first-person view with glowing enemy outlines and tracer fire in a dusty lane." width="1024" height="576" loading="lazy" decoding="async" />

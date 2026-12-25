@@ -1,4 +1,4 @@
-/** Provider-supplied product stills (each file used once site-wide). */
+/** Product product stills (each file used once site-wide). */
 
 export interface ProductStill {
   src: string;

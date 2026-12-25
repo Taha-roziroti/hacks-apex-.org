@@ -175,7 +175,7 @@ for (const file of fs.readdirSync(mdDir).filter((f) => f.endsWith('.md'))) {
   }));
   const byNorm = new Map();
   for (const link of mdLinks) {
-    if (link.href.includes('AFFILIATE')) continue;
+    if (link.href.includes('CHECKOUT_LINK_PLACEHOLDER')) continue;
     const hits = byNorm.get(link.norm) ?? [];
     hits.push(link);
     byNorm.set(link.norm, hits);

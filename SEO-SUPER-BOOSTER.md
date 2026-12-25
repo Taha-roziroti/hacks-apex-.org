@@ -33,7 +33,7 @@ Use `SEO_ROUTE_INTENTS` in `src/data/site.ts` and `keywords.json` when drafting 
 
 | Route | Focus |
 |-------|--------|
-| `/` | Apex Legends hacks, ESP, aimbot, Windows requirements, provider feature names |
+| `/` | Apex Legends hacks, ESP, aimbot, Windows requirements, our feature names |
 | `/apex-legends-cloud-dma/` | Cloud DMA, Hyper-V, single-PC setup |
 | `/apex-legends-cheats-review/` | Commercial investigation, published feature list |
 | `/blog/*` | Javelin, ban risk, aimbot/ESP terminology, Cloud DMA explainer |

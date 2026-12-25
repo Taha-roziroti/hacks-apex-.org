@@ -1,53 +1,21 @@
 ---
-title: "What Is Cloud DMA? Apex PC Requirements"
-description: "Learn what Cloud DMA means, how Zadeyo describes its Hyper-V environment and which PC requirements appear in its product listing."
+title: "What Is Cloud DMA? Hyper-V on One PC"
+description: "Cloud DMA is our single-PC Hyper-V stack: installer flow, RAM and firmware requirements, and how GREENWARD fits the cart."
 slug: "/blog/what-is-cloud-dma/"
 ---
 
-# What Is Cloud DMA?
+# What is Cloud DMA?
 
-Cloud DMA is the name Zadeyo uses for a software-based infrastructure product associated with its gaming software catalog.
+Cloud DMA is the Hyper-V layer we run on the same Windows machine as the game. One installer provisions the VM; activation finishes through an encrypted link.
 
-The provider describes its Cloud DMA product as a single-PC setup built around Hyper-V. This article explains the terminology used in that product description.
+<img src="/images/showcase/apex-esp-silhouettes-indoor-corridor.webp" alt="Indoor Apex Legends bunk room with bright player silhouettes visible through walls and a doorway." width="1024" height="576" loading="lazy" decoding="async" />
 
-## What is Cloud DMA?
+## PC requirements
 
-Cloud DMA is the product name used by Zadeyo for its infrastructure offering.
+Windows 10/11 64-bit, VT-x or AMD-V, Hyper-V role enabled, 8 GB RAM (16 GB recommended), plus HVCI, TPM, and Secure Boot on.
 
-Its product listing describes a virtual environment created through Hyper-V on one Windows PC.
+## Add-on SKUs
 
-The product information also identifies activation through an encrypted service link.
+GREENWARD, Static Server, and AWS appear as separate required lines—see the [Cloud DMA product page](/apex-legends-cloud-dma/) for current wording.
 
-## Cloud DMA and Hyper-V
-
-Hyper-V is the virtualization technology named in the product description.
-
-Zadeyo describes its setup as a single-PC environment, with the installer provisioning the virtual environment.
-
-The provider's product page contains the published description of this arrangement.
-
-## Cloud DMA PC requirements
-
-The provider's listed requirements include Windows 10 or Windows 11 in 64-bit form.
-
-The CPU must support virtualization through Intel VT-x or AMD-V.
-
-The product listing specifies a minimum of 8 GB RAM, with 16 GB recommended.
-
-These are the system figures published on the Cloud DMA product page.
-
-## Additional Cloud DMA product information
-
-The Cloud DMA listing names GREENWARD, Static Server and AWS as separate products required for the setup.
-
-The dedicated product page contains the published information about these items.
-
-[Read the Cloud DMA provider listing](/apex-legends-cloud-dma/).
-
-For the Apex product feature information, visit the [main Apex software page](/).
-
-Questions about the published PC requirements can be discussed in the [Cloud DMA compatibility topic](/forum/apex-cloud-dma-compatibility/).
-
-Image alt-text suggestions:
-- Cloud DMA product graphic with the product name.
-- Hyper-V virtual environment diagram representing the Cloud DMA product description.
+Questions: [forum thread](/forum/apex-cloud-dma-compatibility/).

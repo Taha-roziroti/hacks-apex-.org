@@ -1,31 +1,19 @@
 ---
-title: "Apex Legends Guides & Software Explainers"
-description: "Read Apex Legends guides covering PC anti-cheat, software features, Cloud DMA and account-related terminology."
+title: "Apex Guides | Anti-Cheat & Setup"
+description: "Short guides on Javelin, Cloud DMA, ESP and aim terminology, and account enforcement—tied to the software we sell."
 slug: "/blog/"
 ---
 
-# Apex Legends Guides
+# Guides
 
-The Apex Legends guides section covers the specific software terms and PC information connected to the products listed on this site.
+These articles explain terms on our product pages—anti-cheat changes, module names, and Cloud DMA—not generic SEO filler.
 
-The articles focus on Apex feature terminology, the Javelin Anti-Cheat transition, Cloud DMA and account-related topics.
+**Javelin** — EA’s September 2026 PC switch and what it means for old labels.
 
-## Apex Legends guides by topic
+**Features** — What we mean by Advanced Aimbot and each ESP toggle.
 
-The Javelin guide covers EA's September 2026 PC anti-cheat announcement and the September 29 transition date.
+**Cloud DMA** — Hyper-V on one machine and the RAM/firmware bar.
 
-The feature articles explain the terminology used on the provider's Apex product page, including Advanced Aimbot and the separate ESP categories.
+**Accounts** — Account bans vs hardware bans in plain language.
 
-The Cloud DMA article covers Zadeyo's single-PC Hyper-V product description and its published Windows requirements.
-
-## Current Apex PC information
-
-Apex Legends PC switched to EA Javelin Anti-Cheat on September 29, 2026.
-
-The [Apex product feature page](/) contains the provider's published feature list.
-
-For questions and community discussions, visit the [Apex community forum](/forum/).
-
-Image alt-text suggestions:
-- Apex Legends guide page graphic showing the Apex Legends title.
-- Apex Legends anti-cheat guide graphic showing the Javelin topic.
+Product list: [homepage](/). Discussion: [community board](/forum/).

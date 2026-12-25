@@ -46,27 +46,27 @@ function purge(dir, prefix = '') {
 
 purge(pagesDir);
 
-const buy = '[AFFILIATE_LINK_PLACEHOLDER]';
+const buy = '[CHECKOUT_LINK_PLACEHOLDER]';
 
 write(
   'home.md',
   `---
 title: "Apex Legends Hacks & Cheat Software | HacksApex"
-description: "Explore Apex Legends software, published feature details, compatibility notes and account-risk information. Review the product details before visiting the provider."
+description: "Explore Apex Legends software, published feature details, compatibility notes and account-risk information. Review the product details before checkout."
 slug: "/"
 ---
 
 ## Apex Legends Software Overview
 
-HacksApex documents the **Apex Legends hacks** product listing for United States PC shoppers researching third-party software. This homepage is the primary destination for **Apex Legends cheats** research. We summarize only what the provider publishes—feature names, infrastructure requirements, and checkout paths—without claiming undetected status, ban protection, or guaranteed safety.
+HacksApex documents the **Apex Legends hacks** product listing for United States PC shoppers researching third-party software. This homepage is the primary destination for **Apex Legends cheats** research. We summarize only what we publishes—feature names, infrastructure requirements, and checkout paths—without claiming undetected status, ban protection, or guaranteed safety.
 
-The listed Apex SKU is positioned as PC software that depends on the provider's **Cloud DMA** stack on a single Windows machine. Treat compatibility statements as marketing copy until you verify them against current EA Javelin information.
+The listed Apex SKU is positioned as PC software that depends on our **Cloud DMA** stack on a single Windows machine. Treat compatibility statements as marketing copy until you verify them against current EA Javelin information.
 
 ![Apex Legends cheat software feature screenshot showing player ESP overview](/images/showcase/placeholder-16x9.webp)
 
 ## Listed Apex Legends Features
 
-The provider advertises the following modules on the Apex product page:
+We advertises the following modules on the Apex product page:
 
 - **Player ESP** — player visibility overlays described in the listing  
 - **Weapon ESP** — weapon information overlays  
@@ -78,11 +78,11 @@ The provider advertises the following modules on the Apex product page:
 - **Advanced Aimbot** — automated aiming features (third-party; violates EA rules)  
 - **No Recoil** — recoil compensation features (third-party; violates EA rules)  
 
-We do not add features that are absent from the provider page, and screenshots on this site use placeholders until verified assets are supplied.
+We do not add features that are absent from our product page, and screenshots on this site use placeholders until verified assets are supplied.
 
 ## Cloud DMA and Windows Requirements
 
-Apex access is described as requiring **Cloud DMA**: a Hyper-V-based virtual environment on the same PC, plus separate purchases such as **GREENWARD**, **Static Server**, and **AWS** where the provider lists them. This is not the same as traditional external DMA hardware with a second gaming PC. Read [Cloud DMA product details](/apex-legends-cloud-dma/) before you consider checkout.
+Apex access is described as requiring **Cloud DMA**: a Hyper-V-based virtual environment on the same PC, plus separate purchases such as **GREENWARD**, **Static Server**, and **AWS** where we lists them. This is not the same as traditional external DMA hardware with a second gaming PC. Read [Cloud DMA product details](/apex-legends-cloud-dma/) before you consider checkout.
 
 ## Product Compatibility and Account Risks
 
@@ -93,13 +93,13 @@ EA enforces rules against unauthorized third-party software. Apex PC moved to **
 ## Questions
 
 **Does this site sell Apex Legends hacks directly?**  
-No. HacksApex publishes research copy and links to the provider checkout. Payment and plan duration are completed on the partner site.
+No. HacksApex publishes research copy and links to our checkout. Payment and plan duration are completed at checkout.
 
 **Is the software undetected or ban-proof?**  
 We do not make detection or safety guarantees. Account enforcement is described in EA's rules and help articles.
 
 **Where are Cloud DMA requirements listed?**  
-See [Cloud DMA for Apex Legends](/apex-legends-cloud-dma/) for Hyper-V, firmware, and dependency notes copied from provider documentation.
+See [Cloud DMA for Apex Legends](/apex-legends-cloud-dma/) for Hyper-V, firmware, and dependency notes copied from our documentation.
 
 **How do I open checkout?**  
 Use the checkout button: ${buy} (product choice: Apex software or Cloud DMA).
@@ -119,11 +119,11 @@ slug: "/apex-legends-cloud-dma/"
 
 ## What Is Cloud DMA?
 
-Zadeyo describes **Cloud DMA** as a software infrastructure layer that runs a Hyper-V virtual environment on **one Windows PC**. It is not marketed here as a conventional external DMA card paired with a second gaming computer.
+We describe **Cloud DMA** as a software infrastructure layer that runs a Hyper-V virtual environment on **one Windows PC**. It is not marketed here as a conventional external DMA card paired with a second gaming computer.
 
 ## How the Single-PC Hyper-V Environment Is Described
 
-The provider states that Cloud DMA creates an isolated Hyper-V partition on the same machine that runs Windows 10 or 11. Intel VT-x or AMD-V virtualization must be available. Minimum **8 GB RAM** is listed, with **16 GB recommended**, plus a stable internet connection.
+We states that Cloud DMA creates an isolated Hyper-V partition on the same machine that runs Windows 10 or 11. Intel VT-x or AMD-V virtualization must be available. Minimum **8 GB RAM** is listed, with **16 GB recommended**, plus a stable internet connection.
 
 ## Windows and Hardware Requirements
 
@@ -132,8 +132,8 @@ Published requirements include:
 - Windows 10/11 64-bit  
 - Hyper-V enabled  
 - Intel VT-x or AMD-V  
-- HVCI / Core Isolation configuration as listed by the provider  
-- TPM and Secure Boot settings as listed by the provider  
+- HVCI / Core Isolation configuration as we list  
+- TPM and Secure Boot settings as we list  
 
 ## Additional Products Required
 
@@ -146,7 +146,7 @@ The listing identifies **GREENWARD**, **Static Server**, and **AWS** as **separa
 ## Questions
 
 **Can I use Cloud DMA without Hyper-V?**  
-Provider documentation targets Hyper-V on a single PC. Verify firmware settings against their checklist.
+Our documentation targets Hyper-V on a single PC. Verify firmware settings against their checklist.
 
 **Does Cloud DMA include GREENWARD or AWS?**  
 No—those are called out as separate products.
@@ -154,7 +154,7 @@ No—those are called out as separate products.
 **Where is Apex software described?**  
 See [Apex Legends software](/apex-legends-cloud-dma/) overview on the [homepage](/) and [how Cloud DMA works](/blog/what-is-cloud-dma/).
 
-[AFFILIATE_LINK_PLACEHOLDER]
+[CHECKOUT_LINK_PLACEHOLDER]
 
 Related: [Apex Javelin anti-cheat information](/blog/apex-legends-javelin-anticheat-explained/).
 `,
@@ -170,7 +170,7 @@ slug: "/apex-legends-hwid-spoofer/"
 
 # Apex Legends HWID Spoofer
 
-**Draft / not indexed:** HacksApex keeps this page noindex until the provider confirms **Apex Legends on EA Javelin** support in writing.
+**Draft / not indexed:** HacksApex keeps this page noindex until we confirms **Apex Legends on EA Javelin** support in writing.
 
 ## HWID Spoofer Product Overview
 
@@ -178,15 +178,15 @@ The HWID spoofer is a hardware-identifier product sold separately from the Apex 
 
 ## Published Anti-Cheat Compatibility
 
-Provider marketing may still list Apex under **Easy Anti-Cheat** even though Apex PC transitioned to **EA Javelin Anti-Cheat** on **September 29, 2026**. Treat that mismatch as a red flag for shoppers.
+our marketing may still list Apex under **Easy Anti-Cheat** even though Apex PC transitioned to **EA Javelin Anti-Cheat** on **September 29, 2026**. Treat that mismatch as a red flag for shoppers.
 
 ## Apex Javelin Compatibility Status
 
-A broad “Javelin compatible” claim is **not** the same as documented **Apex PC** support. We will remove the noindex flag only after Apex-specific confirmation is published by the provider.
+A broad “Javelin compatible” claim is **not** the same as documented **Apex PC** support. We will remove the noindex flag only after Apex-specific confirmation is we publish.
 
 ## Windows Requirements
 
-Follow the provider's Windows 10/11 checklist. HVCI, TPM, and Secure Boot guidance on their store page should be copied exactly—do not improvise technical requirements here.
+Follow our Windows 10/11 checklist. HVCI, TPM, and Secure Boot guidance on their store page should be copied exactly—do not improvise technical requirements here.
 
 ## Important Product Limitations
 
@@ -212,7 +212,7 @@ This **Apex Legends cheats review** evaluates published information—it is not 
 
 ## Apex Product Overview
 
-The provider positions one Apex PC SKU with ESP, aim automation, and recoil-related features. Compare against the [homepage](/) feature list rather than treating this page as a second sales landing URL.
+We positions one Apex PC SKU with ESP, aim automation, and recoil-related features. Compare against the [homepage](/) feature list rather than treating this page as a second sales landing URL.
 
 ## Advertised Features and Specifications
 
@@ -220,7 +220,7 @@ Documented modules include Player, Weapon, Loot, Box, and Skeleton ESP, Health B
 
 ## Cloud DMA Requirements
 
-Apex is tied to **Cloud DMA** on a single Hyper-V host. Budget for **GREENWARD**, **Static Server**, and **AWS** when the provider marks them required. Details: [Cloud DMA for Apex](/apex-legends-cloud-dma/).
+Apex is tied to **Cloud DMA** on a single Hyper-V host. Budget for **GREENWARD**, **Static Server**, and **AWS** when we marks them required. Details: [Cloud DMA for Apex](/apex-legends-cloud-dma/).
 
 ## Compatibility and Account Risks
 
@@ -286,7 +286,7 @@ Pinned threads cover detection reports, Cloud DMA questions, HWID compatibility,
 
 ## Product Compatibility Questions
 
-Link to [Cloud DMA details](/apex-legends-cloud-dma/) when citing provider specs.
+Link to [Cloud DMA details](/apex-legends-cloud-dma/) when citing product specs.
 
 ## Anti-Cheat and Detection Discussions
 
@@ -381,7 +381,7 @@ Use EA Help for appeals. Community thread: [Apex ban questions](/forum/apex-ban-
 
 ## What Does Aimbot Mean?
 
-Marketing uses "Advanced Aimbot" on the provider SKU; that describes third-party behavior, not a Respawn menu option.
+Marketing uses "Advanced Aimbot" on the Apex SKU; that describes third-party behavior, not a Respawn menu option.
 
 ## How Aimbot Differs From Normal Aim Assistance
 
@@ -411,7 +411,7 @@ See [ESP explained](/blog/apex-legends-esp-explained/) and the [homepage](/).
 
 ## What Does ESP Mean in Apex Legends?
 
-Each label maps to a provider toggle—we do not claim every match displays all overlays simultaneously.
+Each label maps to a product toggle—we do not claim every match displays all overlays simultaneously.
 
 ## Player ESP Explained
 
@@ -443,7 +443,7 @@ Unauthorized overlays remain prohibited under EA policy.
 
 ## What Does Cloud DMA Mean?
 
-Virtualized isolation for provider tooling per Zadeyo documentation.
+Virtualized isolation for our tooling per the published product documentation.
 
 ## Cloud DMA and Traditional DMA Hardware
 
@@ -530,7 +530,7 @@ Attach links to sources. Rumors without evidence may be removed.
 
 ## Product Status Discussions
 
-Distinguish provider marketing from player anecdotes.
+Distinguish our marketing from player anecdotes.
 
 ## Recent Game Update Discussions
 
@@ -580,7 +580,7 @@ Speculation must be labeled as such.
     'forum/apex-hwid-spoofer-compatibility.md',
     '/forum/apex-hwid-spoofer-compatibility/',
     'Apex Legends HWID Spoofer Compatibility',
-    'Discuss current provider compatibility statements, Apex Javelin changes and unresolved HWID spoofer questions.',
+    'Discuss current product compatibility statements, Apex Javelin changes and unresolved HWID spoofer questions.',
     'Apex Legends HWID Spoofer Compatibility',
     `Focus on documented claims vs Apex Javelin realities.
 
@@ -588,7 +588,7 @@ Speculation must be labeled as such.
 
 Cite dates when referencing EAC-only charts.
 
-## Published Provider Claims
+## Published product claims
 
 Copy exact wording—do not upgrade "Javelin" to "Apex verified."
 
